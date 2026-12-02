@@ -123,6 +123,12 @@ def test_title_carries_keywords(tmp_path, monkeypatch):
     assert 'property="og:title"' in html and "VPS 优惠 · 黑五 2026" in html
 
 
+def test_default_title_keywords_have_no_black_friday():
+    # 2026-12-02：黑五窗口结束，首页默认 title 不得再挂已过期的黑五字样。
+    assert "黑五" not in config.TITLE_KEYWORDS
+    assert "低价年付" in config.TITLE_KEYWORDS
+
+
 def test_index_links_feed_and_bf_page(tmp_path):
     html = _build(tmp_path)
     assert 'rel="alternate" type="application/rss+xml"' in html
