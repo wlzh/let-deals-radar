@@ -1,10 +1,10 @@
 {
   "source": "LowEndTalk Offers + LowEndBox",
-  "generated_at": "2026-12-02T06:57:02+00:00",
+  "generated_at": "2026-12-02T06:59:59+00:00",
   "count": 238,
   "by_source": {
-    "leb": 53,
-    "let": 185
+    "let": 185,
+    "leb": 53
   },
   "deduped": 0,
   "source_failures": [],
@@ -23,13 +23,13 @@
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 31,
+        "reply_count": 33,
         "vendor_reply_count": 3,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:28+00:00"
+        "fetched_at": "2026-12-02T06:58:26+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -124,7 +124,7 @@
       "annual_eur": 8.73,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-19T21:01:32+00:00"
       }
     },
@@ -148,7 +148,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:29+00:00"
+        "fetched_at": "2026-12-02T06:58:28+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -245,7 +245,7 @@
       "annual_eur": 551.45,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -269,7 +269,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:30+00:00"
+        "fetched_at": "2026-12-02T06:58:29+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -361,7 +361,7 @@
       "annual_eur": 11.95,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       }
     },
@@ -385,7 +385,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:31+00:00"
+        "fetched_at": "2026-12-02T06:58:30+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -473,7 +473,7 @@
       "annual_eur": 10.07,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -497,7 +497,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:33+00:00"
+        "fetched_at": "2026-12-02T06:58:31+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -579,7 +579,7 @@
       "annual_eur": 26.68,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -603,7 +603,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:35+00:00"
+        "fetched_at": "2026-12-02T06:58:33+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -693,7 +693,7 @@
       "annual_eur": 7.07,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -717,7 +717,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:36+00:00"
+        "fetched_at": "2026-12-02T06:58:34+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -802,7 +802,7 @@
       "annual_eur": 6.18,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -826,7 +826,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:37+00:00"
+        "fetched_at": "2026-12-02T06:58:35+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -921,7 +921,7 @@
       "annual_eur": 69.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -945,7 +945,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:38+00:00"
+        "fetched_at": "2026-12-02T06:58:36+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1046,7 +1046,7 @@
       "annual_eur": 11.85,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -1070,7 +1070,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:39+00:00"
+        "fetched_at": "2026-12-02T06:58:37+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1155,7 +1155,7 @@
       "annual_eur": 6.44,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-12-01T21:01:50+00:00"
       }
     },
@@ -1179,7 +1179,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:40+00:00"
+        "fetched_at": "2026-12-02T06:58:38+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1272,7 +1272,7 @@
       "annual_eur": 1.84,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -1326,7 +1326,7 @@
             "offset": 0
           }
         ],
-        "fetched_at": "2026-12-02T06:55:41+00:00"
+        "fetched_at": "2026-12-02T06:58:39+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1415,7 +1415,7 @@
       "annual_eur": 463.68,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-08T21:01:41+00:00"
       }
     },
@@ -1439,7 +1439,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:42+00:00"
+        "fetched_at": "2026-12-02T06:58:40+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1529,7 +1529,7 @@
       "annual_eur": 6.44,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       }
     },
@@ -1553,7 +1553,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:43+00:00"
+        "fetched_at": "2026-12-02T06:58:41+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1623,7 +1623,7 @@
       "annual_eur": 9.2,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -1647,7 +1647,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:44+00:00"
+        "fetched_at": "2026-12-02T06:58:42+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1708,7 +1708,7 @@
       "annual_eur": 5.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -1732,7 +1732,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:45+00:00"
+        "fetched_at": "2026-12-02T06:58:43+00:00"
       },
       "event_type": "restock",
       "discount": {
@@ -1819,7 +1819,7 @@
       "annual_eur": 36.76,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -1843,7 +1843,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:47+00:00"
+        "fetched_at": "2026-12-02T06:58:44+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1906,7 +1906,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T05:49:19+00:00"
       }
     },
@@ -1930,7 +1930,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:48+00:00"
+        "fetched_at": "2026-12-02T06:58:45+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2028,7 +2028,7 @@
       "annual_eur": 10.22,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-10T21:01:35+00:00"
       }
     },
@@ -2052,7 +2052,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:49+00:00"
+        "fetched_at": "2026-12-02T06:58:47+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2142,7 +2142,7 @@
       "annual_eur": 32.52,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T21:01:20+00:00"
       }
     },
@@ -2166,7 +2166,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:50+00:00"
+        "fetched_at": "2026-12-02T06:58:48+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2238,7 +2238,7 @@
       "annual_eur": 13.79,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       }
     },
@@ -2262,7 +2262,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:51+00:00"
+        "fetched_at": "2026-12-02T06:58:49+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2338,7 +2338,7 @@
       "annual_eur": 6.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-02T21:02:07+00:00"
       }
     },
@@ -2362,7 +2362,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:53+00:00"
+        "fetched_at": "2026-12-02T06:58:51+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2428,7 +2428,7 @@
       "annual_eur": 25.76,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -2452,7 +2452,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:54+00:00"
+        "fetched_at": "2026-12-02T06:58:52+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2521,7 +2521,7 @@
       "annual_eur": 55.09,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-22T21:01:34+00:00"
       }
     },
@@ -2545,7 +2545,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:54+00:00"
+        "fetched_at": "2026-12-02T06:58:53+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2674,7 +2674,7 @@
       "annual_eur": 45.08,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -2698,7 +2698,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:54+00:00"
+        "fetched_at": "2026-12-02T06:58:53+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2775,7 +2775,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-12-02T04:15:52+00:00"
       }
     },
@@ -2819,7 +2819,7 @@
             "offset": 145
           }
         ],
-        "fetched_at": "2026-12-02T06:55:58+00:00"
+        "fetched_at": "2026-12-02T06:58:56+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2895,7 +2895,7 @@
       "annual_eur": 12.5,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -2919,7 +2919,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:59+00:00"
+        "fetched_at": "2026-12-02T06:58:57+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2986,7 +2986,7 @@
       "annual_eur": 110.29,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -3010,7 +3010,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:01+00:00"
+        "fetched_at": "2026-12-02T06:58:59+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -3069,7 +3069,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-08T21:01:41+00:00"
       }
     },
@@ -3093,7 +3093,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:01+00:00"
+        "fetched_at": "2026-12-02T06:58:59+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3163,7 +3163,7 @@
       "annual_eur": 264.96,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-12-02T04:15:52+00:00"
       }
     },
@@ -3187,7 +3187,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:02+00:00"
+        "fetched_at": "2026-12-02T06:59:00+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3270,7 +3270,7 @@
       "annual_eur": 35.88,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -3294,7 +3294,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:04+00:00"
+        "fetched_at": "2026-12-02T06:59:01+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3389,7 +3389,7 @@
       "annual_eur": 18.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -3413,7 +3413,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:05+00:00"
+        "fetched_at": "2026-12-02T06:59:03+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3500,7 +3500,7 @@
       "annual_eur": 44.16,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-16T21:01:39+00:00"
       }
     },
@@ -3524,7 +3524,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:05+00:00"
+        "fetched_at": "2026-12-02T06:59:03+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3610,7 +3610,7 @@
       "annual_eur": 924.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-20T21:01:57+00:00"
       }
     },
@@ -3654,7 +3654,7 @@
             "offset": 12
           }
         ],
-        "fetched_at": "2026-12-02T06:56:07+00:00"
+        "fetched_at": "2026-12-02T06:59:04+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3751,7 +3751,7 @@
       "annual_eur": 5.06,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-08T21:01:41+00:00"
       }
     },
@@ -3775,7 +3775,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:08+00:00"
+        "fetched_at": "2026-12-02T06:59:05+00:00"
       },
       "event_type": "restock",
       "discount": {
@@ -3838,7 +3838,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -3892,7 +3892,7 @@
             "offset": 0
           }
         ],
-        "fetched_at": "2026-12-02T06:56:09+00:00"
+        "fetched_at": "2026-12-02T06:59:06+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -3983,7 +3983,7 @@
       "annual_eur": 60.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T21:01:20+00:00"
       }
     },
@@ -4007,7 +4007,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:09+00:00"
+        "fetched_at": "2026-12-02T06:59:07+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4107,7 +4107,7 @@
       "annual_eur": 6.9,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -4131,7 +4131,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:10+00:00"
+        "fetched_at": "2026-12-02T06:59:07+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4195,7 +4195,7 @@
       "annual_eur": 18.39,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-12-01T21:01:50+00:00"
       }
     },
@@ -4219,7 +4219,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:13+00:00"
+        "fetched_at": "2026-12-02T06:59:11+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4305,7 +4305,7 @@
       "annual_eur": 4.6,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       }
     },
@@ -4329,7 +4329,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:15+00:00"
+        "fetched_at": "2026-12-02T06:59:12+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -4398,7 +4398,7 @@
       "annual_eur": 7.36,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -4431,7 +4431,7 @@
           "offset": 15
         },
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:16+00:00"
+        "fetched_at": "2026-12-02T06:59:13+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4532,7 +4532,7 @@
       "annual_eur": 58.8,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-13T21:01:48+00:00"
       }
     },
@@ -4556,7 +4556,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:17+00:00"
+        "fetched_at": "2026-12-02T06:59:15+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -4632,7 +4632,7 @@
       "annual_eur": 27.59,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-12-01T21:01:50+00:00"
       }
     },
@@ -4656,7 +4656,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:18+00:00"
+        "fetched_at": "2026-12-02T06:59:16+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -4737,7 +4737,7 @@
       "annual_eur": 11.04,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-30T21:02:10+00:00"
       }
     },
@@ -4761,7 +4761,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:20+00:00"
+        "fetched_at": "2026-12-02T06:59:17+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4838,7 +4838,7 @@
       "annual_eur": 662.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-02T21:02:07+00:00"
       }
     },
@@ -4882,7 +4882,7 @@
             "offset": 26
           }
         ],
-        "fetched_at": "2026-12-02T06:56:21+00:00"
+        "fetched_at": "2026-12-02T06:59:19+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4969,7 +4969,7 @@
       "annual_eur": 44.23,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -5033,7 +5033,7 @@
             "offset": 985
           }
         ],
-        "fetched_at": "2026-12-02T06:56:23+00:00"
+        "fetched_at": "2026-12-02T06:59:20+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -5105,7 +5105,7 @@
       "annual_eur": 63.48,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-18T21:02:05+00:00"
       }
     },
@@ -5138,7 +5138,7 @@
           "offset": 239
         },
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:24+00:00"
+        "fetched_at": "2026-12-02T06:59:21+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -5238,7 +5238,7 @@
       "annual_eur": 10.01,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-13T21:01:48+00:00"
       }
     },
@@ -5282,7 +5282,7 @@
             "offset": 48
           }
         ],
-        "fetched_at": "2026-12-02T06:56:25+00:00"
+        "fetched_at": "2026-12-02T06:59:23+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5369,7 +5369,7 @@
       "annual_eur": 80.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -5423,7 +5423,7 @@
             "offset": 59
           }
         ],
-        "fetched_at": "2026-12-02T06:56:26+00:00"
+        "fetched_at": "2026-12-02T06:59:24+00:00"
       },
       "event_type": "anniversary",
       "discount": {
@@ -5507,7 +5507,7 @@
       "annual_eur": 0.92,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -5551,7 +5551,7 @@
             "offset": 34
           }
         ],
-        "fetched_at": "2026-12-02T06:56:28+00:00"
+        "fetched_at": "2026-12-02T06:59:25+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5631,7 +5631,7 @@
       "annual_eur": 7.36,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       }
     },
@@ -5655,7 +5655,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:28+00:00"
+        "fetched_at": "2026-12-02T06:59:25+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5725,7 +5725,7 @@
       "annual_eur": 38.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -5749,7 +5749,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:29+00:00"
+        "fetched_at": "2026-12-02T06:59:27+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5828,7 +5828,7 @@
       "annual_eur": 33.01,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-21T21:01:43+00:00"
       }
     },
@@ -5852,7 +5852,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:30+00:00"
+        "fetched_at": "2026-12-02T06:59:28+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -5926,7 +5926,7 @@
       "annual_eur": 11.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-18T21:02:05+00:00"
       }
     },
@@ -5950,7 +5950,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:31+00:00"
+        "fetched_at": "2026-12-02T06:59:28+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -6039,7 +6039,7 @@
       "annual_eur": 34.78,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -6063,7 +6063,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:32+00:00"
+        "fetched_at": "2026-12-02T06:59:29+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -6162,7 +6162,7 @@
       "annual_eur": 33.12,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -6186,7 +6186,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:32+00:00"
+        "fetched_at": "2026-12-02T06:59:29+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -6250,7 +6250,7 @@
       "annual_eur": 8.28,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -6294,7 +6294,7 @@
             "offset": 15
           }
         ],
-        "fetched_at": "2026-12-02T06:56:33+00:00"
+        "fetched_at": "2026-12-02T06:59:31+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -6355,7 +6355,7 @@
       "annual_eur": 12.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -6429,7 +6429,7 @@
             "offset": 62
           }
         ],
-        "fetched_at": "2026-12-02T06:56:35+00:00"
+        "fetched_at": "2026-12-02T06:59:32+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -6518,7 +6518,7 @@
       "annual_eur": 16.55,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       }
     },
@@ -6542,7 +6542,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:35+00:00"
+        "fetched_at": "2026-12-02T06:59:32+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -6633,7 +6633,7 @@
       "annual_eur": 66.24,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -6677,7 +6677,7 @@
             "offset": 49
           }
         ],
-        "fetched_at": "2026-12-02T06:56:38+00:00"
+        "fetched_at": "2026-12-02T06:59:35+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -6751,7 +6751,7 @@
       "annual_eur": 12.88,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -6775,7 +6775,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:39+00:00"
+        "fetched_at": "2026-12-02T06:59:36+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -6838,7 +6838,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -6862,7 +6862,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:42+00:00"
+        "fetched_at": "2026-12-02T06:59:39+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -6937,7 +6937,7 @@
       "annual_eur": 367.08,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -6981,7 +6981,7 @@
             "offset": 49
           }
         ],
-        "fetched_at": "2026-12-02T06:56:45+00:00"
+        "fetched_at": "2026-12-02T06:59:42+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -7042,7 +7042,7 @@
       "annual_eur": 110.29,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-20T21:01:57+00:00"
       }
     },
@@ -7066,7 +7066,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:48+00:00"
+        "fetched_at": "2026-12-02T06:59:45+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -7159,7 +7159,7 @@
       "annual_eur": 9.15,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -7183,7 +7183,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:48+00:00"
+        "fetched_at": "2026-12-02T06:59:45+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -7277,7 +7277,7 @@
       "annual_eur": 14.88,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -7331,7 +7331,7 @@
             "offset": 61
           }
         ],
-        "fetched_at": "2026-12-02T06:56:49+00:00"
+        "fetched_at": "2026-12-02T06:59:46+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -7404,7 +7404,7 @@
       "annual_eur": 105.43,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-21T21:01:43+00:00"
       }
     },
@@ -7428,7 +7428,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:51+00:00"
+        "fetched_at": "2026-12-02T06:59:47+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -7505,7 +7505,7 @@
       "annual_eur": 24.84,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -7529,7 +7529,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:52+00:00"
+        "fetched_at": "2026-12-02T06:59:49+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -7621,7 +7621,7 @@
       "annual_eur": 24.57,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-30T21:02:10+00:00"
       }
     },
@@ -7645,7 +7645,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:52+00:00"
+        "fetched_at": "2026-12-02T06:59:49+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -7722,7 +7722,7 @@
       "annual_eur": 42.95,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -7746,7 +7746,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:52+00:00"
+        "fetched_at": "2026-12-02T06:59:49+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -7816,7 +7816,7 @@
       "annual_eur": 56.16,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -7840,7 +7840,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:53+00:00"
+        "fetched_at": "2026-12-02T06:59:49+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -7916,7 +7916,7 @@
       "annual_eur": 12.13,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -7940,7 +7940,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:53+00:00"
+        "fetched_at": "2026-12-02T06:59:50+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -8003,7 +8003,7 @@
       "annual_eur": 30.36,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -8047,7 +8047,7 @@
             "offset": 32
           }
         ],
-        "fetched_at": "2026-12-02T06:56:54+00:00"
+        "fetched_at": "2026-12-02T06:59:51+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -8132,7 +8132,7 @@
       "annual_eur": 23.52,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-15T21:01:40+00:00"
       }
     },
@@ -8196,7 +8196,7 @@
             "offset": 1398
           }
         ],
-        "fetched_at": "2026-12-02T06:56:55+00:00"
+        "fetched_at": "2026-12-02T06:59:51+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -8257,7 +8257,7 @@
       "annual_eur": 1932.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-04T02:49:43+00:00"
       }
     },
@@ -8281,7 +8281,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:56+00:00"
+        "fetched_at": "2026-12-02T06:59:53+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -8346,7 +8346,7 @@
       "annual_eur": 6.62,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -8390,7 +8390,7 @@
             "offset": 50
           }
         ],
-        "fetched_at": "2026-12-02T06:56:56+00:00"
+        "fetched_at": "2026-12-02T06:59:53+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -8471,7 +8471,7 @@
       "annual_eur": 1088.54,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-25T00:57:57+00:00"
       }
     },
@@ -8495,7 +8495,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:57+00:00"
+        "fetched_at": "2026-12-02T06:59:54+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -8581,7 +8581,7 @@
       "annual_eur": 36.43,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       }
     },
@@ -8605,7 +8605,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:59+00:00"
+        "fetched_at": "2026-12-02T06:59:56+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -8661,7 +8661,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-09T21:01:39+00:00"
       }
     },
@@ -8685,7 +8685,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:57:02+00:00"
+        "fetched_at": "2026-12-02T06:59:58+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -8773,7 +8773,7 @@
       "annual_eur": 6.99,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-26T21:01:20+00:00"
       }
     },
@@ -8872,7 +8872,7 @@
       "annual_eur": 11.03,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -8952,7 +8952,7 @@
       "annual_eur": 21.53,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -9054,7 +9054,7 @@
       "annual_eur": 16.56,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -9159,7 +9159,7 @@
       "annual_eur": 8.73,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -9319,7 +9319,7 @@
       "annual_eur": 13.79,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -9420,7 +9420,7 @@
       "annual_eur": 898.56,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       }
     },
@@ -9541,7 +9541,7 @@
       "annual_eur": 80.7,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -9634,7 +9634,7 @@
       "annual_eur": 772.25,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -9732,7 +9732,7 @@
       "annual_eur": 18.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -9823,7 +9823,7 @@
       "annual_eur": 27.6,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -9909,7 +9909,7 @@
       "annual_eur": 11.04,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -9992,7 +9992,7 @@
       "annual_eur": 18.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -10089,7 +10089,7 @@
       "annual_eur": 55.2,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       }
     },
@@ -10175,7 +10175,7 @@
       "annual_eur": 40.48,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -10263,7 +10263,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -10365,7 +10365,7 @@
       "annual_eur": 1088.54,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -10445,7 +10445,7 @@
       "annual_eur": 48.36,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -10556,7 +10556,7 @@
       "annual_eur": 16.56,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -10580,7 +10580,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:55:34+00:00"
+        "fetched_at": "2026-12-02T06:58:32+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -10628,7 +10628,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-10-30T06:01:56+00:00"
       }
     },
@@ -10652,7 +10652,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:03+00:00"
+        "fetched_at": "2026-12-02T06:59:00+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -10697,7 +10697,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-12-01T21:01:50+00:00"
       }
     },
@@ -10721,7 +10721,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:35+00:00"
+        "fetched_at": "2026-12-02T06:59:32+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -10768,7 +10768,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       }
     },
@@ -10792,7 +10792,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:44+00:00"
+        "fetched_at": "2026-12-02T06:59:41+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -10837,7 +10837,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-03T21:02:11+00:00"
       }
     },
@@ -10861,7 +10861,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:45+00:00"
+        "fetched_at": "2026-12-02T06:59:41+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -10906,7 +10906,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-19T21:01:32+00:00"
       }
     },
@@ -10930,7 +10930,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:45+00:00"
+        "fetched_at": "2026-12-02T06:59:42+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -10979,7 +10979,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-23T21:01:45+00:00"
       }
     },
@@ -11003,7 +11003,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-02T06:56:53+00:00"
+        "fetched_at": "2026-12-02T06:59:50+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -11048,7 +11048,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-02T06:57:02+00:00",
+        "last_seen": "2026-12-02T06:59:59+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       }
     },
@@ -24228,7 +24228,7 @@
       "order_url": null,
       "author": "bbmmsvr4u",
       "posted": "Sat, 17 Oct 2026 06:57:08 +0000",
-      "age_days": 45,
+      "age_days": 46,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -25172,24 +25172,10 @@
     "leb": 18
   },
   "updates": {
-    "generated_at": "2026-12-02T06:57:02+00:00",
+    "generated_at": "2026-12-02T06:59:59+00:00",
     "baseline": false,
     "added": [],
-    "changed": [
-      {
-        "id": "let:223062",
-        "provider": "NetDynamics24",
-        "title": "[NetDynamics LLC Crazy Sales] Dedicated Storage Servers 24 TB up to 168 TB from $42/mo",
-        "url": "https://lowendtalk.com/discussion/223062/netdynamics-llc-crazy-sales-dedicated-storage-servers-24-tb-up-to-168-tb-from-42-mo",
-        "summary": "黑五 · $42/月 · 帖文报价，未与配置绑定 · 在售",
-        "changes": {
-          "库存": {
-            "before": "PARTIAL",
-            "after": "ON_SALE"
-          }
-        }
-      }
-    ],
+    "changed": [],
     "missing": [],
     "restored": [],
     "expired": []
