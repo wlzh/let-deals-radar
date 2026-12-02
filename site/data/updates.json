@@ -1,131 +1,91 @@
 {
   "latest": {
-    "generated_at": "2026-12-01T21:01:50+00:00",
+    "generated_at": "2026-12-02T04:15:52+00:00",
     "baseline": false,
     "added": [
       {
-        "id": "let:224304",
-        "provider": "verimin.com.tr",
-        "title": "[BLACK FRIDAY] Istanbul, Turkey – 1GB RAM / 1 Core / 30GB SSD – $19.99/YEAR + 25% OFF Other Servers",
-        "url": "https://lowendtalk.com/discussion/224304/black-friday-istanbul-turkey-1gb-ram-1-core-30gb-ssd-19-99-year-25-off-other-servers",
-        "summary": "黑五 · $19.99/年 · 帖文报价，未与配置绑定 · 待确认"
+        "id": "let:224365",
+        "provider": "D4Networks",
+        "title": "D4 Networks, December to Remember, KVM from 28 USD a year, a new deal every day (NYC, Dallas, AMS)",
+        "url": "https://lowendtalk.com/discussion/224365/d4-networks-december-to-remember-kvm-from-28-usd-a-year-a-new-deal-every-day-nyc-dallas-ams",
+        "summary": "黑五 · 到商家查价 · 价格周期待核对 · 售罄"
       },
       {
-        "id": "let:224296",
-        "provider": "hostdare.com",
-        "title": "HostDare VPS Sale - Limited Time Offer! Our New Discount coupons !",
-        "url": "https://lowendtalk.com/discussion/224296/hostdare-vps-sale-limited-time-offer-our-new-discount-coupons",
-        "summary": "常规促销 · $29.99/年 · 帖文报价，未与配置绑定 · 待确认"
-      },
-      {
-        "id": "let:224275",
-        "provider": "ionswitch.com",
-        "title": "[IonSwitch] CYBER MONDAY | $7/yr VPS | $35/yr 1TB VPS | $39/m Bare Metal | $45/m Colo | US-WEST",
-        "url": "https://lowendtalk.com/discussion/224275/ionswitch-cyber-monday-7-yr-vps-35-yr-1tb-vps-39-m-bare-metal-45-m-colo-us-west",
-        "summary": "黑五 · $7/年 · 帖文报价，未与配置绑定 · 待确认"
-      },
-      {
-        "id": "let:224320",
-        "provider": "New Virginia Location (US East)",
-        "title": "New Virginia Location (US East) | 50% OFF General Purpose VPS All December!",
-        "url": "https://lowendtalk.com/discussion/224320/new-virginia-location-us-east-50-off-general-purpose-vps-all-december",
-        "summary": "上新/回归 · 到商家查价 · 价格周期待核对 · 待确认"
+        "id": "let:224363",
+        "provider": "Sterile Networks: remote DDoS protection",
+        "title": "Sterile Networks: remote DDoS protection | From $30/month or $288/year (AS204874)",
+        "url": "https://lowendtalk.com/discussion/224363/sterile-networks-remote-ddos-protection-from-30-month-or-288-year-as204874",
+        "summary": "黑五 · $288/年 · 帖文报价，未与配置绑定 · 待确认"
       }
     ],
     "changed": [
+      {
+        "id": "let:223558",
+        "provider": "racknerd.com",
+        "title": "RackNerd’s BLACK FRIDAY TAKEOVER! NEW DEALS, NEW TECH, AdminBolt HOSTING + HUNDREDS OF GIVEAWAYS!",
+        "url": "https://lowendtalk.com/discussion/223558/racknerd-s-black-friday-takeover-new-deals-new-tech-adminbolt-hosting-hundreds-of-giveaways",
+        "summary": "黑五 · $9.49/年 · 帖文报价，未与配置绑定 · 疑似售罄",
+        "changes": {
+          "库存": {
+            "before": "UNVERIFIED",
+            "after": "LIKELY_SOLD_OUT"
+          }
+        }
+      },
       {
         "id": "let:224160",
         "provider": "centrixnodes.net",
         "title": "[US] Black Friday / Cyber Monday | VPS from $0.64/mo | 75% OFF VPS | $10/YR VPS | Dedis from $40/mo",
         "url": "https://lowendtalk.com/discussion/224160/us-black-friday-cyber-monday-vps-from-0-64-mo-75-off-vps-10-yr-vps-dedis-from-40-mo",
-        "summary": "黑五 · $0.64/月 · 帖文报价，未与配置绑定 · 售罄",
+        "summary": "黑五 · $0.64/月 · 帖文报价，未与配置绑定 · 待确认",
         "changes": {
           "库存": {
-            "before": "UNVERIFIED",
-            "after": "SOLD_OUT"
-          }
-        }
-      },
-      {
-        "id": "let:223081",
-        "provider": "KhanWebHost",
-        "title": "KhanWebHost | Brings Exclusive Deals| NZ, SE, SG, ETC",
-        "url": "https://lowendtalk.com/discussion/223081/khanwebhost-brings-exclusive-deals-nz-se-sg-etc",
-        "summary": "常规帖 · $5.5/年 · 帖文报价，未与配置绑定 · 售罄",
-        "changes": {
-          "库存": {
-            "before": "UNVERIFIED",
-            "after": "SOLD_OUT"
-          }
-        }
-      },
-      {
-        "id": "let:223445",
-        "provider": "D4 Networks",
-        "title": "D4 Networks | KVM VPS Deals from $69/yr | NVMe, IPv4 + /64 | New York, Dallas, Amsterdam",
-        "url": "https://lowendtalk.com/discussion/223445/d4-networks-kvm-vps-deals-from-69-yr-nvme-ipv4-64-new-york-dallas-amsterdam",
-        "summary": "常规帖 · $69/年 · 帖文报价，未与配置绑定 · 售罄",
-        "changes": {
-          "库存": {
-            "before": "ON_SALE",
-            "after": "SOLD_OUT"
+            "before": "SOLD_OUT",
+            "after": "UNVERIFIED"
           }
         }
       }
     ],
     "missing": [
       {
-        "id": "let:221924",
-        "provider": "SmokyHosts",
-        "title": "SmokyHosts - 10.10 Deal - 10GB VPS @ $10/month | 10 Locations",
-        "url": "https://lowendtalk.com/discussion/221924/smokyhosts-10-10-deal-10gb-vps-10-month-10-locations",
-        "summary": "常规促销 · $10/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-      },
-      {
-        "id": "let:221869",
-        "provider": "orangevps.com",
-        "title": "VPS Promo 10.10 50% OFF - Claim your bonus vCPU, RAM, or Double Transfer Data!",
-        "url": "https://lowendtalk.com/discussion/221869/vps-promo-10-10-50-off-claim-your-bonus-vcpu-ram-or-double-transfer-data",
-        "summary": "常规促销 · $19.2/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-      },
-      {
-        "id": "let:221552",
-        "provider": "svr4u.com",
-        "title": "[MY] SVR4U $15.88/Yr KVM | FREE 1Gbps + 1 TB BW Upgrade | Ryzen 5700G | P100 16GB GPU",
-        "url": "https://lowendtalk.com/discussion/221552/my-svr4u-15-88-yr-kvm-free-1gbps-1-tb-bw-upgrade-ryzen-5700g-p100-16gb-gpu",
-        "summary": "常规帖 · $15.88/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-      },
-      {
-        "id": "leb:leb-black-friday-cloudserver-has-dollar-a-month-vps-deals-in-la-and-ny-with-5tb-of-bandwidth",
-        "provider": "CloudServer Has Dollar-a-Month VPS",
-        "title": "[BLACK FRIDAY] CloudServer Has Dollar-a-Month VPS Deals in LA and NY! With 5TB of Bandwidth!",
-        "url": "https://lowendbox.com/blog/black-friday-cloudserver-has-dollar-a-month-vps-deals-in-la-and-ny-with-5tb-of-bandwidth/",
-        "summary": "黑五 · $11.99/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        "id": "let:223928",
+        "provider": "SKRIME Black Friday",
+        "title": "SKRIME Black Friday - 25% off AMD EPYC KVM VPS from 3.29€/mo - Eygelshoven, NL",
+        "url": "https://lowendtalk.com/discussion/223928/skrime-black-friday-25-off-amd-epyc-kvm-vps-from-3-29-mo-eygelshoven-nl",
+        "summary": "黑五 · €3.29/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
       }
     ],
-    "restored": [
-      {
-        "id": "let:223370",
-        "provider": "godlike.host",
-        "title": "Godlike.host KVM VPS from $4/mo | 50% off your first payment, any billing term | EPYC 75F3 / Ryzen 9",
-        "url": "https://lowendtalk.com/discussion/223370/godlike-host-kvm-vps-from-4-mo-50-off-your-first-payment-any-billing-term-epyc-75f3-ryzen-9",
-        "summary": "常规帖 · $4/月 · 帖文报价，未与配置绑定 · 待确认"
-      }
-    ],
+    "restored": [],
     "expired": [
       {
-        "id": "leb:leb-velohost-returns-with-even-cheaper-prices-get-a-4gb-vps-for-only-2-60e-month",
-        "provider": "Velohost",
-        "title": "Velohost Returns With Even Cheaper Prices! Get a 4GB VPS for Only 2.60€/month!",
-        "url": "https://lowendbox.com/blog/velohost-returns-with-even-cheaper-prices-get-a-4gb-vps-for-only-2-60e-month/",
-        "summary": "上新/回归 · €2.6/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-01T06:43:47+00:00 · 本轮未检出（非确认停售）",
+        "id": "let:221991",
+        "provider": "KhanWebHost",
+        "title": "KhanWebHost | Canada KVM 2GB $5/mo | Texas KVM $5/mo | 7+ Global Locations | NAT VPS $5.50/year",
+        "url": "https://lowendtalk.com/discussion/221991/khanwebhost-canada-kvm-2gb-5-mo-texas-kvm-5-mo-7-global-locations-nat-vps-5-50-year",
+        "summary": "常规帖 · $5.5/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "let:221711",
+        "provider": "Linceris.com",
+        "title": "Linceris.com - Frankfurt R9 5900X/5950X KVM VPS from €3.99/mo | 1Gbps | DataForest DDoS Protection",
+        "url": "https://lowendtalk.com/discussion/221711/linceris-com-frankfurt-r9-5900x-5950x-kvm-vps-from-3-99-mo-1gbps-dataforest-ddos-protection",
+        "summary": "常规促销 · €3.99/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "leb:leb-more-of-racknerd-adminbolt-heres-50-more-free-vps-10-lifetime-licenses",
+        "provider": "More of RackNerd & AdminBolt! Here’s 50 ",
+        "title": "More of RackNerd & AdminBolt! Here’s 50 More FREE VPS + 10 Lifetime Licenses!",
+        "url": "https://lowendbox.com/blog/more-of-racknerd-adminbolt-heres-50-more-free-vps-10-lifetime-licenses/",
+        "summary": "常规帖 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
         "reason": "超出保留窗口；不代表确认停售"
       }
     ]
   },
   "history": [
     {
-      "generated_at": "2026-12-01T21:01:50+00:00",
+      "generated_at": "2026-12-02T04:15:52+00:00",
       "baseline": false,
       "added": [
         {
@@ -155,6 +115,20 @@
           "title": "New Virginia Location (US East) | 50% OFF General Purpose VPS All December!",
           "url": "https://lowendtalk.com/discussion/224320/new-virginia-location-us-east-50-off-general-purpose-vps-all-december",
           "summary": "上新/回归 · 到商家查价 · 价格周期待核对 · 待确认"
+        },
+        {
+          "id": "let:224365",
+          "provider": "D4Networks",
+          "title": "D4 Networks, December to Remember, KVM from 28 USD a year, a new deal every day (NYC, Dallas, AMS)",
+          "url": "https://lowendtalk.com/discussion/224365/d4-networks-december-to-remember-kvm-from-28-usd-a-year-a-new-deal-every-day-nyc-dallas-ams",
+          "summary": "黑五 · 到商家查价 · 价格周期待核对 · 售罄"
+        },
+        {
+          "id": "let:224363",
+          "provider": "Sterile Networks: remote DDoS protection",
+          "title": "Sterile Networks: remote DDoS protection | From $30/month or $288/year (AS204874)",
+          "url": "https://lowendtalk.com/discussion/224363/sterile-networks-remote-ddos-protection-from-30-month-or-288-year-as204874",
+          "summary": "黑五 · $288/年 · 帖文报价，未与配置绑定 · 待确认"
         }
       ],
       "changed": [
@@ -163,11 +137,11 @@
           "provider": "centrixnodes.net",
           "title": "[US] Black Friday / Cyber Monday | VPS from $0.64/mo | 75% OFF VPS | $10/YR VPS | Dedis from $40/mo",
           "url": "https://lowendtalk.com/discussion/224160/us-black-friday-cyber-monday-vps-from-0-64-mo-75-off-vps-10-yr-vps-dedis-from-40-mo",
-          "summary": "黑五 · $0.64/月 · 帖文报价，未与配置绑定 · 售罄",
+          "summary": "黑五 · $0.64/月 · 帖文报价，未与配置绑定 · 待确认",
           "changes": {
             "库存": {
               "before": "UNVERIFIED",
-              "after": "SOLD_OUT"
+              "after": "UNVERIFIED"
             }
           }
         },
@@ -194,6 +168,19 @@
             "库存": {
               "before": "ON_SALE",
               "after": "SOLD_OUT"
+            }
+          }
+        },
+        {
+          "id": "let:223558",
+          "provider": "racknerd.com",
+          "title": "RackNerd’s BLACK FRIDAY TAKEOVER! NEW DEALS, NEW TECH, AdminBolt HOSTING + HUNDREDS OF GIVEAWAYS!",
+          "url": "https://lowendtalk.com/discussion/223558/racknerd-s-black-friday-takeover-new-deals-new-tech-adminbolt-hosting-hundreds-of-giveaways",
+          "summary": "黑五 · $9.49/年 · 帖文报价，未与配置绑定 · 疑似售罄",
+          "changes": {
+            "库存": {
+              "before": "UNVERIFIED",
+              "after": "LIKELY_SOLD_OUT"
             }
           }
         }
@@ -226,6 +213,13 @@
           "title": "[BLACK FRIDAY] CloudServer Has Dollar-a-Month VPS Deals in LA and NY! With 5TB of Bandwidth!",
           "url": "https://lowendbox.com/blog/black-friday-cloudserver-has-dollar-a-month-vps-deals-in-la-and-ny-with-5tb-of-bandwidth/",
           "summary": "黑五 · $11.99/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        },
+        {
+          "id": "let:223928",
+          "provider": "SKRIME Black Friday",
+          "title": "SKRIME Black Friday - 25% off AMD EPYC KVM VPS from 3.29€/mo - Eygelshoven, NL",
+          "url": "https://lowendtalk.com/discussion/223928/skrime-black-friday-25-off-amd-epyc-kvm-vps-from-3-29-mo-eygelshoven-nl",
+          "summary": "黑五 · €3.29/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
         }
       ],
       "restored": [
@@ -244,6 +238,30 @@
           "title": "Velohost Returns With Even Cheaper Prices! Get a 4GB VPS for Only 2.60€/month!",
           "url": "https://lowendbox.com/blog/velohost-returns-with-even-cheaper-prices-get-a-4gb-vps-for-only-2-60e-month/",
           "summary": "上新/回归 · €2.6/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-01T06:43:47+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "let:221991",
+          "provider": "KhanWebHost",
+          "title": "KhanWebHost | Canada KVM 2GB $5/mo | Texas KVM $5/mo | 7+ Global Locations | NAT VPS $5.50/year",
+          "url": "https://lowendtalk.com/discussion/221991/khanwebhost-canada-kvm-2gb-5-mo-texas-kvm-5-mo-7-global-locations-nat-vps-5-50-year",
+          "summary": "常规帖 · $5.5/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "let:221711",
+          "provider": "Linceris.com",
+          "title": "Linceris.com - Frankfurt R9 5900X/5950X KVM VPS from €3.99/mo | 1Gbps | DataForest DDoS Protection",
+          "url": "https://lowendtalk.com/discussion/221711/linceris-com-frankfurt-r9-5900x-5950x-kvm-vps-from-3-99-mo-1gbps-dataforest-ddos-protection",
+          "summary": "常规促销 · €3.99/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "leb:leb-more-of-racknerd-adminbolt-heres-50-more-free-vps-10-lifetime-licenses",
+          "provider": "More of RackNerd & AdminBolt! Here’s 50 ",
+          "title": "More of RackNerd & AdminBolt! Here’s 50 More FREE VPS + 10 Lifetime Licenses!",
+          "url": "https://lowendbox.com/blog/more-of-racknerd-adminbolt-heres-50-more-free-vps-10-lifetime-licenses/",
+          "summary": "常规帖 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
           "reason": "超出保留窗口；不代表确认停售"
         }
       ]
