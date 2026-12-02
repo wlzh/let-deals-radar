@@ -1,19 +1,19 @@
 {
   "latest": {
-    "generated_at": "2026-12-02T05:52:33+00:00",
+    "generated_at": "2026-12-02T06:57:02+00:00",
     "baseline": false,
     "added": [],
     "changed": [
       {
-        "id": "let:223558",
-        "provider": "racknerd.com",
-        "title": "RackNerd’s BLACK FRIDAY TAKEOVER! NEW DEALS, NEW TECH, AdminBolt HOSTING + HUNDREDS OF GIVEAWAYS!",
-        "url": "https://lowendtalk.com/discussion/223558/racknerd-s-black-friday-takeover-new-deals-new-tech-adminbolt-hosting-hundreds-of-giveaways",
-        "summary": "黑五 · $9.49/年 · 帖文报价，未与配置绑定 · 待确认",
+        "id": "let:223062",
+        "provider": "NetDynamics24",
+        "title": "[NetDynamics LLC Crazy Sales] Dedicated Storage Servers 24 TB up to 168 TB from $42/mo",
+        "url": "https://lowendtalk.com/discussion/223062/netdynamics-llc-crazy-sales-dedicated-storage-servers-24-tb-up-to-168-tb-from-42-mo",
+        "summary": "黑五 · $42/月 · 帖文报价，未与配置绑定 · 在售",
         "changes": {
           "库存": {
-            "before": "LIKELY_SOLD_OUT",
-            "after": "UNVERIFIED"
+            "before": "PARTIAL",
+            "after": "ON_SALE"
           }
         }
       }
@@ -24,7 +24,7 @@
   },
   "history": [
     {
-      "generated_at": "2026-12-02T05:52:33+00:00",
+      "generated_at": "2026-12-02T06:57:02+00:00",
       "baseline": false,
       "added": [
         {
@@ -120,6 +120,19 @@
             "库存": {
               "before": "UNVERIFIED",
               "after": "UNVERIFIED"
+            }
+          }
+        },
+        {
+          "id": "let:223062",
+          "provider": "NetDynamics24",
+          "title": "[NetDynamics LLC Crazy Sales] Dedicated Storage Servers 24 TB up to 168 TB from $42/mo",
+          "url": "https://lowendtalk.com/discussion/223062/netdynamics-llc-crazy-sales-dedicated-storage-servers-24-tb-up-to-168-tb-from-42-mo",
+          "summary": "黑五 · $42/月 · 帖文报价，未与配置绑定 · 在售",
+          "changes": {
+            "库存": {
+              "before": "PARTIAL",
+              "after": "ON_SALE"
             }
           }
         }
