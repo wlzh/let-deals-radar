@@ -27,12 +27,14 @@ BF_END_UTC = "2026-12-01T05:00:00+00:00"
 BF_PATH = "black-friday-2026"
 
 # 页面主标题（<title> 再拼上站点名；OG 标签复用同一份）。
-# 激进套餐（2026-11-04）：主词前置，贴合 Bing/GSC 已实测的“2026黑五vps / 黑五便宜vps年付”查询词。
-_TITLE = "2026 黑五便宜 VPS 年付汇总｜Black Friday 黑五 VPS 活动与低价清单"
+# 2026-12-01 黑五窗口结束：标题保留核心搜索词，前置「已结束」，
+# 排名权重（7.7 名）靠原标题结构保留，12 月 8 日季后复查再定是否留到来年。
+_TITLE = "2026 黑五便宜 VPS 年付汇总（已结束）｜Black Friday 黑五 VPS 活动与低价清单"
 
 # meta description：控制在 120 字内，覆盖核心搜索词与来源站名。
-_META_DESC = ("2026 黑五 VPS 活动汇总：Black Friday 黑五便宜 VPS 年付、优惠码与折扣力度，"
-              "LowEndTalk / LowEndBox 公开活动每日自动更新，11 月 27 日正式开始。")
+_META_DESC = ("2026 黑五 VPS 活动已于 12 月 1 日结束：本页保留已公布的黑五便宜 VPS "
+              "年付清单、优惠码与价格参考，想找现在能买的低价年付看低价年付总榜。"
+              "数据来自 LowEndTalk / LowEndBox 公开活动。")
 
 # 常见问题：只写不会过期的内容（不点名具体价格、商家或库存）。
 BF_FAQ: list[tuple[str, str]] = [
@@ -41,8 +43,8 @@ BF_FAQ: list[tuple[str, str]] = [
     # 故合并为 6 条，搜索词保留在问题与答案正文里，区别一问只留正文一节。
     ("2026黑五vps活动什么时候开始？",
      "2026 年黑色星期五是 11 月 27 日（星期五），正式开始是北京时间 "
-     "11 月 27 日 13:00（美东零点），活动到 12 月 1 日结束；但 VPS 厂商"
-     "通常 11 月上旬就陆续开跑，本页每天自动更新已公布的活动。"),
+     "11 月 27 日 13:00（美东零点），活动已于 12 月 1 日结束；本页保留"
+     "已公布的活动清单与价格参考，想找现在能买的低价年付看低价年付总榜。"),
     ("黑五便宜vps年付怎么选？",
      "判断是不是真便宜，先对比同一商家日常价与去年同期，重点看续费价"
      "而不是首期价；循环折扣（recurring）比一次性折扣更值钱。本页低价榜"
@@ -308,11 +310,9 @@ header .lead b{color:var(--ink)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
   padding:16px;margin-top:18px}
 .card h2{margin:0 0 10px;font-size:17px}
-/* 倒计时：JS 每 30 秒刷新一次；无 JS 时由 noscript 显示固定开场时间 */
-.countdown{text-align:center;padding:22px 16px}
-.countdown #cd{font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;
-  min-height:1.5em}
-.countdown noscript p{margin:0;color:var(--muted)}
+/* 已结束提示：窗口结束后替代倒计时，链接指向常青页 */
+.ended p{margin:0;font-size:14px;line-height:1.8}
+.ended b{color:var(--bad)}
 .tblwrap{overflow-x:auto;margin-top:4px}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th,td{padding:10px;text-align:left;border-bottom:1px solid var(--line);
@@ -383,18 +383,17 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);
 
 <header>
   <p class="crumb"><a href="@@HOME@@">← 返回 VPS 优惠总览</a></p>
-  <h1>2026 黑五便宜 VPS 年付汇总</h1>
-  <p class="lead">汇总 LowEndTalk / LowEndBox 公开的 2026 黑五 VPS 活动：黑五便宜年付、优惠码与折扣力度，数据每日北京时间 05:00 自动更新；11 月上旬陆续公布，11 月 27 日正式开始，共 <b>@@COUNT@@</b> 条在跟踪优惠中。</p>
+  <h1>2026 黑五便宜 VPS 年付汇总（已结束）</h1>
+  <p class="lead">2026 黑五已于 12 月 1 日结束。本页保留已公布的活动清单与价格参考；现在能买的低价年付看<a href="../cheap-yearly/">低价年付总榜</a>，按机房找看<a href="../by-region/">按地区选 VPS</a>。共 <b>@@COUNT@@</b> 条在跟踪优惠中。</p>
 </header>
 
-<div class="card countdown" data-start="@@START@@" data-end="@@END@@">
-  <noscript><p>2026 年黑五从北京时间 11 月 27 日 13:00 开始。</p></noscript>
-  <div id="cd" aria-live="polite"></div>
+<div class="card ended">
+  <p><b>2026 黑五已结束（12 月 1 日）。</b>本页保留已公布的活动清单与价格参考；现在能买的低价年付看<a href="../cheap-yearly/">低价年付总榜</a>，按机房找看<a href="../by-region/">按地区选 VPS</a>。</p>
 </div>
 
 <section class="card">
   <h2>黑五活动时间线</h2>
-  <p>11 月上旬：厂商陆续公布黑五 / 大促活动，本页每天更新已公布的活动。11 月 27 日北京时间 13:00（美东零点）：黑五正式开始。12 月 1 日：活动结束，之后本页转为已结束清单与常青低价指引。</p>
+  <p>11 月上旬：厂商陆续公布黑五 / 大促活动，本页每天更新已公布的活动。11 月 27 日北京时间 13:00（美东零点）：黑五正式开始。12 月 1 日：活动已结束，本页转为已结束清单与常青低价指引。</p>
 </section>
 
 <section class="card">
@@ -403,13 +402,13 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);
 </section>
 
 <section class="card">
-  <h2>已公布的黑五 / 大促活动</h2>
+  <h2>已公布的黑五 / 大促活动（已结束，清单保留）</h2>
 @@BF_BLOCK@@
 </section>
 
 <section class="card">
   <h2>现在就能买的低价年付</h2>
-  <p class="note">黑五前想先上车的可以看这份：全站当前年付价格最低、非售罄的优惠（按近似欧元年价排序）。</p>
+  <p class="note">黑五已结束，想现在上车的可以看这份：全站当前年付价格最低、非售罄的优惠（按近似欧元年价排序）。</p>
 @@CHEAP_BLOCK@@
 </section>
 
@@ -427,30 +426,6 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);
 
 </div>
 
-<script>
-/* 倒计时：只做展示，不改标题、不拉数据；无 JS 时上面的 noscript 兜底。 */
-(function(){
-  var box=document.querySelector('.countdown'),cd=document.getElementById('cd');
-  if(!box||!cd)return;
-  var start=Date.parse(box.getAttribute('data-start')),
-      end=Date.parse(box.getAttribute('data-end'));
-  function tick(){
-    if(!Number.isFinite(start)||!Number.isFinite(end))return;
-    var now=Date.now();
-    if(now<start){
-      var t=start-now,
-          d=Math.floor(t/864e5),h=Math.floor(t%864e5/36e5),m=Math.floor(t%36e5/6e4);
-      cd.textContent='距离黑五开始还有 '+d+' 天 '+h+' 时 '+m+' 分';
-    }else if(now<end){
-      cd.textContent='黑五进行中';
-    }else{
-      cd.textContent='黑五已结束（本页保留清单与价格参考）';
-    }
-  }
-  tick();
-  setInterval(tick,30000);
-})();
-</script>
 </body>
 </html>
 """

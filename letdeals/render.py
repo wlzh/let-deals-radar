@@ -567,10 +567,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 .bf-promo{display:block;margin-top:14px;padding:11px 14px;border:1px dashed var(--accent);
   border-radius:10px;color:var(--accent);font-weight:600;text-decoration:none}
 .bf-promo:hover{text-decoration:none;background:var(--accent-soft)}
-/* 激进套餐（2026-11-04）：首页首屏黑五横幅，黑五窗口结束后撤掉 */
-.bf-hero{display:block;margin:0 0 18px;padding:14px 16px;border-radius:12px;
-  background:var(--accent);color:#fff;font-weight:700;font-size:15px;text-decoration:none}
-.bf-hero:hover{text-decoration:none;filter:brightness(1.08)}
 .faq h2{font-size:18px;margin:0 0 6px}
 .faq-note{color:var(--muted);font-size:12px;margin:0 0 10px}
 .faq details{border-bottom:1px solid var(--line);padding:10px 0}
@@ -609,8 +605,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
   </div>
 </header>
 
-<a class="bf-hero" href="black-friday-2026/">🔥 2026 黑五便宜 VPS 年付汇总 · 已公布活动每日更新 →</a>
-
 @@UPDATES@@
 
 <section class="card intro">
@@ -619,7 +613,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
   <p>对比预算、机房与续费条件，复制优惠码，直达商家活动页。先选适合自己的，再看实际到手价。想按年付价挑，先看<a href="cheap-yearly/">低价年付总榜</a>（年化 30 欧元以内、未关闭优惠）。</p>
   <div class="aff-quick"><b>直达商家活动</b> @@AFF_SHORTCUTS@@</div>
   <div class="quick"><button type="button" data-preset="budget">找低预算年付</button><button type="button" data-preset="new">看最近发布</button><button type="button" data-preset="sale">看标注在售</button><button type="button" id="reset">重置筛选</button></div>
-  <a class="bf-promo" href="black-friday-2026/">🛒 黑五 2026 专题：倒计时 · 已公布活动 · 低价年付清单 · 常见问题</a>
+  <a class="bf-promo" href="black-friday-2026/">🛒 黑五 2026 已结束：活动清单与价格参考保留 · 低价年付看常青总榜</a>
   <a class="bf-promo" href="cheap-yearly/">💰 低价年付总榜：年化 30 欧元以内、未关闭优惠</a>
   <a class="bf-promo" href="by-region/">🌍 按地区选 VPS：美国 / 欧洲 / 香港 / 新加坡分节清单</a>
   <details class="merchants"><summary class="merchants-title" style="cursor:pointer">已有心仪商家</summary><p style="margin:0;color:var(--muted);font-size:12.5px">以下为长期在用的商家，通过链接下单可享与官网相同的价格。</p><div class="feat">@@MERCHANTS@@</div></details>

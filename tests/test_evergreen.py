@@ -97,3 +97,23 @@ def test_build_site_writes_redirects_and_home_body_link(tmp_path, monkeypatch):
     home = (tmp_path / "index.html").read_text(encoding="utf-8")
     assert home.count('href="cheap-yearly/"') >= 2
     assert "低价年付总榜" in home
+
+
+def test_black_friday_transition_page_and_no_home_hero(tmp_path, monkeypatch):
+    # 2026-12-01 黑五窗口结束：黑五页改过渡页（标题/H1 带已结束、倒计时撤掉、
+    # 正文指回常青页），首页首屏横幅撤掉，置顶推广卡片改成已结束文案。
+    monkeypatch.setattr(config, "SITE_URL", "https://deals.example.com")
+    payload = _payload([_rec("cheap", annual=12, locations=["Dallas"])])
+    render.build_site(payload, str(tmp_path), verbose=False)
+    home = (tmp_path / "index.html").read_text(encoding="utf-8")
+    assert "bf-hero" not in home
+    assert "已公布活动每日更新" not in home
+    assert "黑五 2026 已结束" in home
+    assert 'href="black-friday-2026/"' in home
+    bf = (tmp_path / "black-friday-2026" / "index.html").read_text(
+        encoding="utf-8")
+    assert "2026 黑五便宜 VPS 年付汇总（已结束）" in bf
+    assert "2026 黑五已结束（12 月 1 日）" in bf
+    assert "countdown" not in bf
+    assert 'href="../cheap-yearly/"' in bf
+    assert 'href="../by-region/"' in bf
