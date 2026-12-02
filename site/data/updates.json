@@ -1,91 +1,30 @@
 {
   "latest": {
-    "generated_at": "2026-12-02T04:15:52+00:00",
+    "generated_at": "2026-12-02T05:52:33+00:00",
     "baseline": false,
-    "added": [
-      {
-        "id": "let:224365",
-        "provider": "D4Networks",
-        "title": "D4 Networks, December to Remember, KVM from 28 USD a year, a new deal every day (NYC, Dallas, AMS)",
-        "url": "https://lowendtalk.com/discussion/224365/d4-networks-december-to-remember-kvm-from-28-usd-a-year-a-new-deal-every-day-nyc-dallas-ams",
-        "summary": "黑五 · 到商家查价 · 价格周期待核对 · 售罄"
-      },
-      {
-        "id": "let:224363",
-        "provider": "Sterile Networks: remote DDoS protection",
-        "title": "Sterile Networks: remote DDoS protection | From $30/month or $288/year (AS204874)",
-        "url": "https://lowendtalk.com/discussion/224363/sterile-networks-remote-ddos-protection-from-30-month-or-288-year-as204874",
-        "summary": "黑五 · $288/年 · 帖文报价，未与配置绑定 · 待确认"
-      }
-    ],
+    "added": [],
     "changed": [
       {
         "id": "let:223558",
         "provider": "racknerd.com",
         "title": "RackNerd’s BLACK FRIDAY TAKEOVER! NEW DEALS, NEW TECH, AdminBolt HOSTING + HUNDREDS OF GIVEAWAYS!",
         "url": "https://lowendtalk.com/discussion/223558/racknerd-s-black-friday-takeover-new-deals-new-tech-adminbolt-hosting-hundreds-of-giveaways",
-        "summary": "黑五 · $9.49/年 · 帖文报价，未与配置绑定 · 疑似售罄",
+        "summary": "黑五 · $9.49/年 · 帖文报价，未与配置绑定 · 待确认",
         "changes": {
           "库存": {
-            "before": "UNVERIFIED",
-            "after": "LIKELY_SOLD_OUT"
-          }
-        }
-      },
-      {
-        "id": "let:224160",
-        "provider": "centrixnodes.net",
-        "title": "[US] Black Friday / Cyber Monday | VPS from $0.64/mo | 75% OFF VPS | $10/YR VPS | Dedis from $40/mo",
-        "url": "https://lowendtalk.com/discussion/224160/us-black-friday-cyber-monday-vps-from-0-64-mo-75-off-vps-10-yr-vps-dedis-from-40-mo",
-        "summary": "黑五 · $0.64/月 · 帖文报价，未与配置绑定 · 待确认",
-        "changes": {
-          "库存": {
-            "before": "SOLD_OUT",
+            "before": "LIKELY_SOLD_OUT",
             "after": "UNVERIFIED"
           }
         }
       }
     ],
-    "missing": [
-      {
-        "id": "let:223928",
-        "provider": "SKRIME Black Friday",
-        "title": "SKRIME Black Friday - 25% off AMD EPYC KVM VPS from 3.29€/mo - Eygelshoven, NL",
-        "url": "https://lowendtalk.com/discussion/223928/skrime-black-friday-25-off-amd-epyc-kvm-vps-from-3-29-mo-eygelshoven-nl",
-        "summary": "黑五 · €3.29/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-      }
-    ],
+    "missing": [],
     "restored": [],
-    "expired": [
-      {
-        "id": "let:221991",
-        "provider": "KhanWebHost",
-        "title": "KhanWebHost | Canada KVM 2GB $5/mo | Texas KVM $5/mo | 7+ Global Locations | NAT VPS $5.50/year",
-        "url": "https://lowendtalk.com/discussion/221991/khanwebhost-canada-kvm-2gb-5-mo-texas-kvm-5-mo-7-global-locations-nat-vps-5-50-year",
-        "summary": "常规帖 · $5.5/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
-        "reason": "超出保留窗口；不代表确认停售"
-      },
-      {
-        "id": "let:221711",
-        "provider": "Linceris.com",
-        "title": "Linceris.com - Frankfurt R9 5900X/5950X KVM VPS from €3.99/mo | 1Gbps | DataForest DDoS Protection",
-        "url": "https://lowendtalk.com/discussion/221711/linceris-com-frankfurt-r9-5900x-5950x-kvm-vps-from-3-99-mo-1gbps-dataforest-ddos-protection",
-        "summary": "常规促销 · €3.99/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
-        "reason": "超出保留窗口；不代表确认停售"
-      },
-      {
-        "id": "leb:leb-more-of-racknerd-adminbolt-heres-50-more-free-vps-10-lifetime-licenses",
-        "provider": "More of RackNerd & AdminBolt! Here’s 50 ",
-        "title": "More of RackNerd & AdminBolt! Here’s 50 More FREE VPS + 10 Lifetime Licenses!",
-        "url": "https://lowendbox.com/blog/more-of-racknerd-adminbolt-heres-50-more-free-vps-10-lifetime-licenses/",
-        "summary": "常规帖 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
-        "reason": "超出保留窗口；不代表确认停售"
-      }
-    ]
+    "expired": []
   },
   "history": [
     {
-      "generated_at": "2026-12-02T04:15:52+00:00",
+      "generated_at": "2026-12-02T05:52:33+00:00",
       "baseline": false,
       "added": [
         {
@@ -176,11 +115,11 @@
           "provider": "racknerd.com",
           "title": "RackNerd’s BLACK FRIDAY TAKEOVER! NEW DEALS, NEW TECH, AdminBolt HOSTING + HUNDREDS OF GIVEAWAYS!",
           "url": "https://lowendtalk.com/discussion/223558/racknerd-s-black-friday-takeover-new-deals-new-tech-adminbolt-hosting-hundreds-of-giveaways",
-          "summary": "黑五 · $9.49/年 · 帖文报价，未与配置绑定 · 疑似售罄",
+          "summary": "黑五 · $9.49/年 · 帖文报价，未与配置绑定 · 待确认",
           "changes": {
             "库存": {
               "before": "UNVERIFIED",
-              "after": "LIKELY_SOLD_OUT"
+              "after": "UNVERIFIED"
             }
           }
         }
