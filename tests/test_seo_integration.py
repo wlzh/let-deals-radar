@@ -129,6 +129,16 @@ def test_default_title_keywords_have_no_black_friday():
     assert "低价年付" in config.TITLE_KEYWORDS
 
 
+def test_workflow_site_desc_fallback_has_no_black_friday(tmp_path):
+    # 2026-12-02 教训：流水线 update.yml 里 LDR_SITE_DESC 的硬编码 fallback
+    # 会覆盖 config.py 的默认值，改 config 不改 workflow，线上描述纹丝不动。
+    import pathlib
+    yml = pathlib.Path(__file__).resolve().parent.parent / ".github" / "workflows" / "update.yml"
+    m = re.search(r"LDR_SITE_DESC:.*?\|\|\s*'([^']*)'", yml.read_text(encoding="utf-8"))
+    assert m, "update.yml 里找不到 LDR_SITE_DESC fallback"
+    assert "黑五" not in m.group(1)
+
+
 def test_index_links_feed_and_bf_page(tmp_path):
     html = _build(tmp_path)
     assert 'rel="alternate" type="application/rss+xml"' in html
