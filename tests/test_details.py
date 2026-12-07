@@ -40,6 +40,18 @@ def test_build_details_preserves_aff_and_does_not_invent_product(tmp_path, monke
     assert json.loads((tmp_path / "data/deals.json").read_text())["records"][0]["detail_path"] == r["detail_path"]
 
 
+def test_detail_nav_links_to_cheap_yearly(tmp_path, monkeypatch):
+    # 2026-12-08 内链再推一把：每张详情页导航都给低价年付总榜一条内链，
+    # 让 Google 顺着详情页爬到 /cheap-yearly/（此前详情页 0 条内链指向它）。
+    monkeypatch.setattr(config, "SITE_URL", "https://vps.test")
+    r = record()
+    payload = {"records": [r], "count": 1, "generated_at": "2026-11-02T21:02:07Z"}
+    render.build_site(payload, tmp_path, verbose=False)
+    page = (tmp_path / r["detail_path"].strip("/") / "index.html").read_text()
+    assert '<a href="/cheap-yearly/">低价年付总榜</a>' in page
+    assert '<a href="/">全部优惠</a>' in page
+
+
 def test_service_and_placeholder_provider():
     r = presentation.prepare(record(title="HARDWARE SALE Supermicro", provider="BLACK FRIDAY", vendor_url=None))
     assert r["service_kind"] == "hardware"

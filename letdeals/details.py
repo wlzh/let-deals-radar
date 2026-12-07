@@ -77,7 +77,7 @@ def write_details(payload, out_dir, style):
 <title>{esc(title)} | {esc(config.SITE_TITLE)}</title>
 <meta name="description" content="{esc(description, quote=True)}">{meta}
 <style>{style}</style></head><body><main class="wrap">
-<nav><a href="/">全部优惠</a> · <a href="/black-friday-2026/">黑五专题</a></nav>
+<nav><a href="/">全部优惠</a> · <a href="/cheap-yearly/">低价年付总榜</a> · <a href="/black-friday-2026/">黑五专题</a></nav>
 <h1>{esc(title)}</h1><p>数据整理时间：<time datetime="{esc(generated, quote=True)}">{esc(display_time(generated))}</time></p>
 <table>{rows}</table>{actions}{POLICY}<p>程序版本 {__version__}</p>
 </main>
