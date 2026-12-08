@@ -139,6 +139,13 @@ def test_workflow_site_desc_fallback_has_no_black_friday(tmp_path):
     assert "黑五" not in m.group(1)
 
 
+def test_homepage_faq_has_no_expired_black_friday_question(tmp_path, monkeypatch):
+    # 2026-12-08 用户选 B：首页 FAQ 直接删掉已过期的“黑五什么时候开始？”。
+    monkeypatch.setattr(config, "SITE_URL", "https://deals.example.com")
+    html = _build(tmp_path, monkeypatch)
+    assert "黑五什么时候开始" not in html
+
+
 def test_index_links_feed_and_bf_page(tmp_path):
     html = _build(tmp_path)
     assert 'rel="alternate" type="application/rss+xml"' in html
