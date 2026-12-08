@@ -391,6 +391,62 @@ def _footer_html() -> str:
     return "<div>%s</div>" % linked
 
 
+NOT_FOUND_TEMPLATE = r"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>页面不存在 | @@TITLE@@</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#75ADFB">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<style>
+:root{
+  --bg:#f6f7f9; --card:#fff; --ink:#16181d; --muted:#6b7280; --line:#e5e7eb;
+  --accent:#2563eb;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#0f1115; --card:#171a21; --ink:#e8eaed; --muted:#9aa0a6;
+         --line:#272b34; --accent:#60a5fa; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:640px;margin:0 auto;padding:96px 18px 64px;text-align:center}
+h1{margin:0 0 10px;font-size:28px;letter-spacing:-.3px}
+p{margin:8px 0;color:var(--muted)}
+.links{margin-top:22px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.links a{background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:10px 16px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>404 · 页面不存在</h1>
+<p>这个优惠可能已过期下架（本站只保留当前窗口内的有效优惠），或者地址输入有误。</p>
+<div class="links">
+<a href="/">返回优惠首页</a>
+<a href="/cheap-yearly/">低价年付汇总</a>
+</div>
+</div>
+</body>
+</html>
+"""
+
+
+def _not_found_html() -> str:
+    """渲染 404 页。
+
+    Cloudflare Pages 在产物缺少顶层 404.html 时会按 SPA 兜底，把所有未知
+    路径（包括已过期的 /deals/<id>/）以 200 状态回退成首页副本。补一个
+    noindex 的 404 页后，失效详情恢复为真实 404，避免软 404 和首页重复页
+    淹没 Search Console 报告。"""
+    return NOT_FOUND_TEMPLATE.replace("@@TITLE@@", html.escape(config.SITE_TITLE))
+
+
 SITE_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -1210,6 +1266,12 @@ def build_site(payload: dict, out_dir=None, verbose: bool = True) -> str:
                           for loc in map(lambda value: html.escape(value, quote=True), locs))
                 + '</urlset>\n')
 
+    # ---- 404 页：见 _not_found_html 的说明。必须存在，Cloudflare Pages
+    #      才会对未知路径返回真实 404 而不是 200 的首页副本。----
+    notfound_path = os.path.join(out_dir, "404.html")
+    with open(notfound_path, "w", encoding="utf-8") as f:
+        f.write(_not_found_html())
+
     # 站点图标：从 assets/ 复制到输出目录。
     # 图标是二进制资源，不适合内联进模板；放 assets/ 便于替换品牌素材。
     _copy_icons(out_dir, verbose)
@@ -1221,6 +1283,7 @@ def build_site(payload: dict, out_dir=None, verbose: bool = True) -> str:
         print("  feed.xml        %8.1f KB" % (os.path.getsize(feed_path) / 1024))
         print("  llms.txt        %8.1f KB" % (os.path.getsize(llms_path) / 1024))
         print("  黑五专题页       %8.1f KB" % (os.path.getsize(bf_path) / 1024))
+        print("  404.html        %8.1f KB" % (os.path.getsize(notfound_path) / 1024))
         for p in evergreen_paths:
             print("  常青页 %-12s %8.1f KB" % (
                 os.path.basename(os.path.dirname(p)),

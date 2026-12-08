@@ -245,6 +245,21 @@ def test_site_url_absent_uses_relative(tmp_path, monkeypatch):
     assert "<loc>/</loc>" in sitemap
 
 
+def test_build_site_emits_noindex_404_page(tmp_path, monkeypatch):
+    """Cloudflare Pages 靠顶层 404.html 才会返回真实 404；没有它所有未知
+    路径都被 SPA 兜底成 200 首页副本（软 404）。404 页必须 noindex、
+    不带 canonical，且绝不进入 sitemap。"""
+    monkeypatch.setattr(config, "SITE_URL", "https://vps.869hr.uk")
+    render.build_site(_sample_payload(), str(tmp_path), verbose=False)
+    page = open(os.path.join(tmp_path, "404.html"), encoding="utf-8").read()
+    assert 'name="robots" content="noindex, nofollow"' in page
+    assert 'rel="canonical"' not in page
+    assert 'href="/"' in page
+    assert "404.html" not in open(os.path.join(tmp_path, "sitemap.xml"),
+                                  encoding="utf-8").read()
+    assert "@@TITLE@@" not in page
+
+
 def test_custom_title_injected(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "SITE_TITLE", "我的 VPS 雷达")
     render.build_site(_sample_payload(), str(tmp_path), verbose=False)
