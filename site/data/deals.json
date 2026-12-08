@@ -1,96 +1,14 @@
 {
   "source": "LowEndTalk Offers + LowEndBox",
-  "generated_at": "2026-12-08T13:39:05+00:00",
-  "count": 238,
+  "generated_at": "2026-12-08T21:01:37+00:00",
+  "count": 239,
   "by_source": {
-    "leb": 51,
-    "let": 187
+    "let": 188,
+    "leb": 51
   },
   "deduped": 0,
   "source_failures": [],
   "records": [
-    {
-      "thread_id": "223815",
-      "source": "let",
-      "provider": "hostnamaste",
-      "title": "HostNamaste Black Friday & Cyber Monday 2026 – KVM VPS from $14.99/YEAR + FREE 1GB RAM + FREE VPS",
-      "url": "https://lowendtalk.com/discussion/223815/hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-free-1gb-ram-free-vps",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "hostnamaste",
-      "posted": "Wed, 25 Nov 2026 06:33:14 +0000",
-      "age_days": 13,
-      "age_status": "ACTIVE",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 40,
-        "vendor_reply_count": 0,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:18+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": 1.0,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [
-          1.0
-        ],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 14.99,
-          "currency": "$",
-          "cycle": "year"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.33,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "帖文提及：1 GB 内存",
-      "display_price": "$14.99/年",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 14.99,
-        "currency": "$",
-        "cycle": "year"
-      },
-      "purchase_label": "到商家核对价格与库存",
-      "score": 28,
-      "annual_eur": 13.79,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-26T05:27:35+00:00"
-      },
-      "detail_path": "/deals/dc479b32fceaf18dd044d56c/"
-    },
     {
       "thread_id": "223952",
       "source": "let",
@@ -105,13 +23,13 @@
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 52,
+        "reply_count": 44,
         "vendor_reply_count": 2,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:20+00:00"
+        "fetched_at": "2026-12-08T21:00:12+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -173,32 +91,32 @@
       "annual_eur": 69.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/3abf82100f8e6d9173f863dd/"
     },
     {
-      "thread_id": "223993",
+      "thread_id": "224365",
       "source": "let",
-      "provider": "Antihost",
-      "title": "Antihost | 9950X3D 4GB $49/yr & Xeon 4GB $29/yr, renews same | 3 free VPS up to 16GB + $20 daily",
-      "url": "https://lowendtalk.com/discussion/223993/antihost-9950x3d-4gb-49-yr-xeon-4gb-29-yr-renews-same-3-free-vps-up-to-16gb-20-daily",
+      "provider": "D4Networks",
+      "title": "D4 Networks, December to Remember, KVM from 28 USD a year, a new deal every day (NYC, Dallas, AMS)",
+      "url": "https://lowendtalk.com/discussion/224365/d4-networks-december-to-remember-kvm-from-28-usd-a-year-a-new-deal-every-day-nyc-dallas-ams",
       "vendor_url": null,
       "order_url": null,
-      "author": "dihara",
-      "posted": "Fri, 27 Nov 2026 13:37:05 +0000",
-      "age_days": 11,
-      "age_status": "ACTIVE",
+      "author": "D4Networks",
+      "posted": "Tue, 01 Dec 2026 23:56:04 +0000",
+      "age_days": 6,
+      "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 58,
-        "vendor_reply_count": 2,
+        "reply_count": 19,
+        "vendor_reply_count": 13,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:21+00:00"
+        "fetched_at": "2026-12-08T21:00:13+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -211,190 +129,79 @@
         "extras": []
       },
       "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
+        "vcpu": 1,
+        "ram_gb": 2.0,
+        "storage_gb": 40.0,
+        "storage_type": "NVMe",
         "bandwidth_tb": null
       },
       "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [
-        "Ryzen 9 9950X3D"
-      ],
-      "prices": [
-        {
-          "amount": 29.0,
-          "currency": "$",
-          "cycle": "year"
-        },
-        {
-          "amount": 49.0,
-          "currency": "$",
-          "cycle": "year"
-        }
-      ],
-      "locations": [
-        "Romania"
-      ],
-      "stock_hints": [],
-      "confidence": 0.33,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "$29/年",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 29.0,
-        "currency": "$",
-        "cycle": "year"
-      },
-      "purchase_label": "到商家核对价格与库存",
-      "score": 28,
-      "annual_eur": 26.68,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-27T21:01:47+00:00"
-      },
-      "detail_path": "/deals/b68d121957b35b4026eac3ec/"
-    },
-    {
-      "thread_id": "224384",
-      "source": "let",
-      "provider": "Servitro",
-      "title": "$12/Year EPYC VPS in Frankfurt + $100 Christmas Giveaway (10 Winners) – Servitro",
-      "url": "https://lowendtalk.com/discussion/224384/12-year-epyc-vps-in-frankfurt-100-christmas-giveaway-10-winners-servitro",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "Servitro",
-      "posted": "Wed, 02 Dec 2026 08:24:20 +0000",
-      "age_days": 6,
-      "age_status": "NEW",
-      "availability": "ON_SALE",
-      "replies": {
-        "reply_count": 57,
-        "vendor_reply_count": 1,
-        "status": "ON_SALE",
-        "source": "vendor",
-        "evidence": {
-          "status": "ON_SALE",
-          "author": null,
-          "is_vendor": true,
-          "datetime": "2026-12-07T22:59:44+00:00",
-          "match": "We've restocked",
-          "snippet": "We've restocked our dedicated server plans on our website. Order now",
-          "comment_id": "5002609",
-          "offset": 0
-        },
-        "vendor_signals": [
-          {
-            "status": "ON_SALE",
-            "author": null,
-            "is_vendor": true,
-            "datetime": "2026-12-07T22:59:44+00:00",
-            "match": "We've restocked",
-            "snippet": "We've restocked our dedicated server plans on our website. Order now",
-            "comment_id": "5002609",
-            "offset": 0
-          }
+        "vcpu": [
+          1
         ],
-        "fetched_at": "2026-12-08T13:37:24+00:00"
-      },
-      "event_type": "holiday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
+        "ram_gb": [
+          2.0
+        ],
+        "storage_gb": [
+          40.0
+        ]
       },
       "plans": [],
       "flagship_price": null,
       "cpu_models": [],
-      "prices": [
-        {
-          "amount": 12.0,
-          "currency": "$",
-          "cycle": "year"
-        }
-      ],
+      "prices": [],
       "locations": [
-        "Frankfurt"
+        "Dallas"
       ],
-      "stock_hints": [],
-      "confidence": 0.17,
+      "stock_hints": [
+        "while stock lasts"
+      ],
+      "confidence": 0.5,
       "service_kind": "vps",
       "service_label": "VPS / 综合优惠",
       "affiliate": false,
       "forum_url": null,
       "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "$12/年",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 12.0,
-        "currency": "$",
-        "cycle": "year"
-      },
-      "purchase_label": "查看活动与下单",
-      "score": 17,
-      "annual_eur": 11.04,
+      "display_spec": "帖文提及：1 核 / 2 GB 内存 / 40 GB 存储",
+      "display_price": "到商家查价",
+      "display_price_note": "价格周期待核对",
+      "sort_price": null,
+      "purchase_label": "到商家核对价格与库存",
+      "score": 30,
+      "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-12-02T21:02:10+00:00"
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-12-02T04:15:52+00:00"
       },
-      "detail_path": "/deals/fad00869512f386f353a8dcb/"
+      "detail_path": "/deals/020756ec70aa0190b06cc100/"
     },
     {
-      "thread_id": "224729",
+      "thread_id": "224737",
       "source": "let",
-      "provider": "SmokyHosts",
-      "title": "[SmokyHosts] Anniversary special deals | $11.11/yr | Flash Sales!",
-      "url": "https://lowendtalk.com/discussion/224729/smokyhosts-anniversary-special-deals-11-11-yr-flash-sales",
+      "provider": "NYC Location",
+      "title": "NYC Location | Ryzen 9000 NVMe VPS | 50% OFF SALE | 2GB @ $4/mo | 4GB @ $8/mo | Unmetered Bandwidth",
+      "url": "https://lowendtalk.com/discussion/224737/nyc-location-ryzen-9000-nvme-vps-50-off-sale-2gb-4-mo-4gb-8-mo-unmetered-bandwidth",
       "vendor_url": null,
       "order_url": null,
-      "author": "SmokyHosts",
-      "posted": "Tue, 08 Dec 2026 12:58:01 +0000",
+      "author": "Fourplex",
+      "posted": "Tue, 08 Dec 2026 20:12:24 +0000",
       "age_days": 0,
       "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 1,
+        "reply_count": 0,
         "vendor_reply_count": 0,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:24+00:00"
+        "fetched_at": "2026-12-08T21:00:15+00:00"
       },
-      "event_type": "anniversary",
+      "event_type": "sale",
       "discount": {
-        "strength": "",
-        "percent_max": null,
+        "strength": "最高 50% off",
+        "percent_max": 50,
         "recurring": false,
         "introductory": false,
         "rule_conflict": false,
@@ -406,7 +213,7 @@
         "ram_gb": null,
         "storage_gb": null,
         "storage_type": null,
-        "bandwidth_tb": null
+        "bandwidth_tb": 0.0
       },
       "specs_all": {
         "vcpu": [],
@@ -418,89 +225,12 @@
       "cpu_models": [],
       "prices": [
         {
-          "amount": 11.11,
+          "amount": 4.0,
           "currency": "$",
-          "cycle": "year"
-        }
-      ],
-      "locations": [
-        "India"
-      ],
-      "stock_hints": [],
-      "confidence": 0.17,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "$11.11/年",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 11.11,
-        "currency": "$",
-        "cycle": "year"
-      },
-      "purchase_label": "到商家核对价格与库存",
-      "score": 27,
-      "annual_eur": 10.22,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-12-08T13:39:05+00:00"
-      },
-      "detail_path": "/deals/feb876228d1d0afabb4f6bbb/"
-    },
-    {
-      "thread_id": "223696",
-      "source": "let",
-      "provider": "servury",
-      "title": "[Black Friday Specials] Servury: No-KYC Encrypted VPS from $4.99/mo – 30% OFF + 10x GIVEAWAY!",
-      "url": "https://lowendtalk.com/discussion/223696/black-friday-specials-servury-no-kyc-encrypted-vps-from-4-99-mo-30-off-10x-giveaway",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "servury",
-      "posted": "Sun, 22 Nov 2026 14:52:41 +0000",
-      "age_days": 15,
-      "age_status": "ACTIVE",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 56,
-        "vendor_reply_count": 0,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:25+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "最高 30% off",
-        "percent_max": 30,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
+          "cycle": "month"
+        },
         {
-          "amount": 4.99,
+          "amount": 8.0,
           "currency": "$",
           "cycle": "month"
         }
@@ -514,197 +244,22 @@
       "forum_url": null,
       "price_bound": false,
       "display_spec": "查看原帖核对配置",
-      "display_price": "$4.99/月",
+      "display_price": "$4/月",
       "display_price_note": "帖文报价，未与配置绑定",
       "sort_price": {
-        "amount": 4.99,
+        "amount": 4.0,
         "currency": "$",
         "cycle": "month"
       },
       "purchase_label": "到商家核对价格与库存",
-      "score": 52,
-      "annual_eur": 55.09,
+      "score": 48,
+      "annual_eur": 44.16,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-22T21:01:34+00:00"
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-12-08T21:01:37+00:00"
       },
-      "detail_path": "/deals/402f5618c7bde9b33cd56629/"
-    },
-    {
-      "thread_id": "223872",
-      "source": "let",
-      "provider": "CometVPS Black Friday 2026",
-      "title": "CometVPS Black Friday 2026 - KVM VPS from $12.99/YR | Dedicated Servers from $99.99/YR",
-      "url": "https://lowendtalk.com/discussion/223872/cometvps-black-friday-2026-kvm-vps-from-12-99-yr-dedicated-servers-from-99-99-yr",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "Nexeon",
-      "posted": "Thu, 26 Nov 2026 02:09:49 +0000",
-      "age_days": 12,
-      "age_status": "ACTIVE",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 56,
-        "vendor_reply_count": 0,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:29+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 12.99,
-          "currency": "$",
-          "cycle": "year"
-        },
-        {
-          "amount": 99.99,
-          "currency": "$",
-          "cycle": "year"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.17,
-      "service_kind": "dedicated",
-      "service_label": "独立服务器",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "$12.99/年",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 12.99,
-        "currency": "$",
-        "cycle": "year"
-      },
-      "purchase_label": "到商家核对价格与库存",
-      "score": 27,
-      "annual_eur": 11.95,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-26T05:27:35+00:00"
-      },
-      "detail_path": "/deals/bdabc484f2ffbbfa4648dd4c/"
-    },
-    {
-      "thread_id": "224160",
-      "source": "let",
-      "provider": "Black Friday / Cyber Monday",
-      "title": "[US] Black Friday / Cyber Monday | VPS from $0.64/mo | 75% OFF VPS | $10/YR VPS | Dedis from $40/mo",
-      "url": "https://lowendtalk.com/discussion/224160/us-black-friday-cyber-monday-vps-from-0-64-mo-75-off-vps-10-yr-vps-dedis-from-40-mo",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "tanek",
-      "posted": "Sun, 29 Nov 2026 13:01:02 +0000",
-      "age_days": 9,
-      "age_status": "ACTIVE",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 54,
-        "vendor_reply_count": 10,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:31+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "最高 75% off",
-        "percent_max": 75,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 0.64,
-          "currency": "$",
-          "cycle": "month"
-        },
-        {
-          "amount": 10.0,
-          "currency": "$",
-          "cycle": "year"
-        },
-        {
-          "amount": 40.0,
-          "currency": "$",
-          "cycle": "month"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.33,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "$0.64/月",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 0.64,
-        "currency": "$",
-        "cycle": "month"
-      },
-      "purchase_label": "到商家核对价格与库存",
-      "score": 84,
-      "annual_eur": 7.07,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-29T21:01:51+00:00"
-      },
-      "detail_path": "/deals/d85e1e54c232be32a110b7e6/"
+      "detail_path": "/deals/6c29e0a02b606660e80ba59b/"
     },
     {
       "thread_id": "224275",
@@ -720,8 +275,8 @@
       "age_status": "ACTIVE",
       "availability": "SOLD_OUT",
       "replies": {
-        "reply_count": 37,
-        "vendor_reply_count": 9,
+        "reply_count": 39,
+        "vendor_reply_count": 10,
         "status": "SOLD_OUT",
         "source": "vendor",
         "evidence": {
@@ -746,7 +301,7 @@
             "offset": 16
           }
         ],
-        "fetched_at": "2026-12-08T13:37:32+00:00"
+        "fetched_at": "2026-12-08T21:00:17+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -806,195 +361,10 @@
       "annual_eur": 6.44,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-01T21:01:50+00:00"
       },
       "detail_path": "/deals/0b4357636d16e5097c2b6283/"
-    },
-    {
-      "thread_id": "224167",
-      "source": "let",
-      "provider": "natvps.cc",
-      "title": "natvps.cc | NAT LXC VPS | USA, LT, FI | NVMe, 20 ports + SSH | $7.50/yr, 30% off first year",
-      "url": "https://lowendtalk.com/discussion/224167/natvps-cc-nat-lxc-vps-usa-lt-fi-nvme-20-ports-ssh-7-50-yr-30-off-first-year",
-      "vendor_url": "https://natvps.cc",
-      "order_url": null,
-      "author": "hopbits",
-      "posted": "Sun, 29 Nov 2026 15:27:29 +0000",
-      "age_days": 8,
-      "age_status": "ACTIVE",
-      "availability": "SOLD_OUT",
-      "replies": {
-        "reply_count": 43,
-        "vendor_reply_count": 22,
-        "status": "SOLD_OUT",
-        "source": "vendor",
-        "evidence": {
-          "status": "SOLD_OUT",
-          "author": null,
-          "is_vendor": true,
-          "datetime": "2026-12-02T16:40:18+00:00",
-          "match": "sold out",
-          "snippet": "ixed a dumb open-file-limit bug in our agent on the Helsinki node that made Finland show \"sold out\" earlier today. All 3 locations (US, Lithuania, Finland) have stock again Put up proper d",
-          "comment_id": "4993123",
-          "offset": 1319
-        },
-        "vendor_signals": [
-          {
-            "status": "SOLD_OUT",
-            "author": null,
-            "is_vendor": true,
-            "datetime": "2026-12-02T16:40:18+00:00",
-            "match": "sold out",
-            "snippet": "ixed a dumb open-file-limit bug in our agent on the Helsinki node that made Finland show \"sold out\" earlier today. All 3 locations (US, Lithuania, Finland) have stock again Put up proper d",
-            "comment_id": "4993123",
-            "offset": 1319
-          }
-        ],
-        "fetched_at": "2026-12-08T13:37:34+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "首期优惠，续费待核对 · 最高 30% off · 码 CM30",
-        "percent_max": 30,
-        "recurring": false,
-        "introductory": true,
-        "rule_conflict": false,
-        "codes": [
-          "CM30"
-        ],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 7.5,
-          "currency": "$",
-          "cycle": "year"
-        }
-      ],
-      "locations": [
-        "Lithuania",
-        "Finland"
-      ],
-      "stock_hints": [],
-      "confidence": 0.33,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "$7.5/年",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 7.5,
-        "currency": "$",
-        "cycle": "year"
-      },
-      "purchase_label": "查看补货与替代套餐",
-      "score": 57,
-      "annual_eur": 6.9,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-29T21:01:51+00:00"
-      },
-      "detail_path": "/deals/d2c712009a855295d9025d8a/"
-    },
-    {
-      "thread_id": "222164",
-      "source": "let",
-      "provider": "HostDZire",
-      "title": "[Early Black Friday Sale] VPS & Dedicated Server Deals | Starting at Just €18/Year!",
-      "url": "https://lowendtalk.com/discussion/222164/early-black-friday-sale-vps-dedicated-server-deals-starting-at-just-18-year",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "HostDZire",
-      "posted": "Fri, 16 Oct 2026 18:31:59 +0000",
-      "age_days": 52,
-      "age_status": "STALE",
-      "availability": "UNVERIFIED_STALE",
-      "replies": {
-        "reply_count": 43,
-        "vendor_reply_count": 1,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:38+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 18.0,
-          "currency": "€",
-          "cycle": "year"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.17,
-      "service_kind": "dedicated",
-      "service_label": "独立服务器",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "€18/年",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 18.0,
-        "currency": "€",
-        "cycle": "year"
-      },
-      "purchase_label": "到商家核对价格与库存",
-      "score": 27,
-      "annual_eur": 18.0,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-10-26T07:23:39+00:00"
-      },
-      "detail_path": "/deals/50ab29ed139f9815fa7ce007/"
     },
     {
       "thread_id": "223853",
@@ -1006,17 +376,17 @@
       "order_url": null,
       "author": "tpoll",
       "posted": "Wed, 25 Nov 2026 17:23:39 +0000",
-      "age_days": 12,
+      "age_days": 13,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 44,
+        "reply_count": 47,
         "vendor_reply_count": 1,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:39+00:00"
+        "fetched_at": "2026-12-08T21:00:18+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1082,10 +452,956 @@
       "annual_eur": 6.44,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       },
       "detail_path": "/deals/a353f0d8e75c63c2aea54fa5/"
+    },
+    {
+      "thread_id": "221258",
+      "source": "let",
+      "provider": "EthernetServers",
+      "title": "From $2.25/mo - 10 Gbps KVM VPS – Los Angeles, New Jersey, Miami, London & Frankfurt",
+      "url": "https://lowendtalk.com/discussion/221258/from-2-25-mo-10-gbps-kvm-vps-los-angeles-new-jersey-miami-london-frankfurt",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "EthernetServers",
+      "posted": "Sat, 19 Sep 2026 19:17:54 +0000",
+      "age_days": 80,
+      "age_status": "STALE",
+      "availability": "UNVERIFIED_STALE",
+      "replies": {
+        "reply_count": 44,
+        "vendor_reply_count": 16,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:19+00:00"
+      },
+      "event_type": "sale",
+      "discount": {
+        "strength": "free upgrade",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": [
+          "free upgrade"
+        ]
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 2.25,
+          "currency": "$",
+          "cycle": "month"
+        }
+      ],
+      "locations": [
+        "Los Angeles",
+        "Miami",
+        "London",
+        "Frankfurt"
+      ],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "$2.25/月",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 2.25,
+        "currency": "$",
+        "cycle": "month"
+      },
+      "purchase_label": "到商家核对价格与库存",
+      "score": 18,
+      "annual_eur": 24.84,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-10-26T07:23:39+00:00"
+      },
+      "detail_path": "/deals/7262c43a258948826dd21e73/"
+    },
+    {
+      "thread_id": "224729",
+      "source": "let",
+      "provider": "SmokyHosts",
+      "title": "[SmokyHosts] Anniversary special deals | $11.11/yr | Flash Sales!",
+      "url": "https://lowendtalk.com/discussion/224729/smokyhosts-anniversary-special-deals-11-11-yr-flash-sales",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "SmokyHosts",
+      "posted": "Tue, 08 Dec 2026 12:58:01 +0000",
+      "age_days": 0,
+      "age_status": "NEW",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 7,
+        "vendor_reply_count": 0,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:20+00:00"
+      },
+      "event_type": "anniversary",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 11.11,
+          "currency": "$",
+          "cycle": "year"
+        }
+      ],
+      "locations": [
+        "India"
+      ],
+      "stock_hints": [],
+      "confidence": 0.17,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "$11.11/年",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 11.11,
+        "currency": "$",
+        "cycle": "year"
+      },
+      "purchase_label": "到商家核对价格与库存",
+      "score": 27,
+      "annual_eur": 10.22,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-12-08T13:39:05+00:00"
+      },
+      "detail_path": "/deals/feb876228d1d0afabb4f6bbb/"
+    },
+    {
+      "thread_id": "224167",
+      "source": "let",
+      "provider": "natvps.cc",
+      "title": "natvps.cc | NAT LXC VPS | USA, LT, FI | NVMe, 20 ports + SSH | $7.50/yr, 30% off first year",
+      "url": "https://lowendtalk.com/discussion/224167/natvps-cc-nat-lxc-vps-usa-lt-fi-nvme-20-ports-ssh-7-50-yr-30-off-first-year",
+      "vendor_url": "https://natvps.cc",
+      "order_url": null,
+      "author": "hopbits",
+      "posted": "Sun, 29 Nov 2026 15:27:29 +0000",
+      "age_days": 9,
+      "age_status": "ACTIVE",
+      "availability": "SOLD_OUT",
+      "replies": {
+        "reply_count": 44,
+        "vendor_reply_count": 23,
+        "status": "SOLD_OUT",
+        "source": "vendor",
+        "evidence": {
+          "status": "SOLD_OUT",
+          "author": null,
+          "is_vendor": true,
+          "datetime": "2026-12-02T16:40:18+00:00",
+          "match": "sold out",
+          "snippet": "ixed a dumb open-file-limit bug in our agent on the Helsinki node that made Finland show \"sold out\" earlier today. All 3 locations (US, Lithuania, Finland) have stock again Put up proper d",
+          "comment_id": "4993123",
+          "offset": 1319
+        },
+        "vendor_signals": [
+          {
+            "status": "SOLD_OUT",
+            "author": null,
+            "is_vendor": true,
+            "datetime": "2026-12-02T16:40:18+00:00",
+            "match": "sold out",
+            "snippet": "ixed a dumb open-file-limit bug in our agent on the Helsinki node that made Finland show \"sold out\" earlier today. All 3 locations (US, Lithuania, Finland) have stock again Put up proper d",
+            "comment_id": "4993123",
+            "offset": 1319
+          }
+        ],
+        "fetched_at": "2026-12-08T21:00:23+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "首期优惠，续费待核对 · 最高 30% off · 码 CM30",
+        "percent_max": 30,
+        "recurring": false,
+        "introductory": true,
+        "rule_conflict": false,
+        "codes": [
+          "CM30"
+        ],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 7.5,
+          "currency": "$",
+          "cycle": "year"
+        }
+      ],
+      "locations": [
+        "Lithuania",
+        "Finland"
+      ],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "$7.5/年",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 7.5,
+        "currency": "$",
+        "cycle": "year"
+      },
+      "purchase_label": "查看补货与替代套餐",
+      "score": 57,
+      "annual_eur": 6.9,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-29T21:01:51+00:00"
+      },
+      "detail_path": "/deals/d2c712009a855295d9025d8a/"
+    },
+    {
+      "thread_id": "223815",
+      "source": "let",
+      "provider": "hostnamaste",
+      "title": "HostNamaste Black Friday & Cyber Monday 2026 – KVM VPS from $14.99/YEAR + FREE 1GB RAM + FREE VPS",
+      "url": "https://lowendtalk.com/discussion/223815/hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-free-1gb-ram-free-vps",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "hostnamaste",
+      "posted": "Wed, 25 Nov 2026 06:33:14 +0000",
+      "age_days": 13,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 41,
+        "vendor_reply_count": 0,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:26+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": 1.0,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [
+          1.0
+        ],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 14.99,
+          "currency": "$",
+          "cycle": "year"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "帖文提及：1 GB 内存",
+      "display_price": "$14.99/年",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 14.99,
+        "currency": "$",
+        "cycle": "year"
+      },
+      "purchase_label": "到商家核对价格与库存",
+      "score": 28,
+      "annual_eur": 13.79,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-26T05:27:35+00:00"
+      },
+      "detail_path": "/deals/dc479b32fceaf18dd044d56c/"
+    },
+    {
+      "thread_id": "224384",
+      "source": "let",
+      "provider": "Servitro",
+      "title": "$12/Year EPYC VPS in Frankfurt + $100 Christmas Giveaway (10 Winners) – Servitro",
+      "url": "https://lowendtalk.com/discussion/224384/12-year-epyc-vps-in-frankfurt-100-christmas-giveaway-10-winners-servitro",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "Servitro",
+      "posted": "Wed, 02 Dec 2026 08:24:20 +0000",
+      "age_days": 6,
+      "age_status": "NEW",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 32,
+        "vendor_reply_count": 0,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:28+00:00"
+      },
+      "event_type": "holiday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 12.0,
+          "currency": "$",
+          "cycle": "year"
+        }
+      ],
+      "locations": [
+        "Frankfurt"
+      ],
+      "stock_hints": [],
+      "confidence": 0.17,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "$12/年",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 12.0,
+        "currency": "$",
+        "cycle": "year"
+      },
+      "purchase_label": "到商家核对价格与库存",
+      "score": 17,
+      "annual_eur": 11.04,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-12-02T21:02:10+00:00"
+      },
+      "detail_path": "/deals/fad00869512f386f353a8dcb/"
+    },
+    {
+      "thread_id": "224211",
+      "source": "let",
+      "provider": "RAVNIX",
+      "title": "RAVNIX | Black Friday and Cyber Monday Deals | Starting at $49/yr for High Performance VPS and VDS",
+      "url": "https://lowendtalk.com/discussion/224211/ravnix-black-friday-and-cyber-monday-deals-starting-at-49-yr-for-high-performance-vps-and-vds",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "RAVNIX",
+      "posted": "Mon, 30 Nov 2026 08:16:34 +0000",
+      "age_days": 8,
+      "age_status": "ACTIVE",
+      "availability": "ON_SALE",
+      "replies": {
+        "reply_count": 22,
+        "vendor_reply_count": 2,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:29+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 49.0,
+          "currency": "$",
+          "cycle": "year"
+        }
+      ],
+      "locations": [
+        "Atlanta"
+      ],
+      "stock_hints": [
+        "restocked"
+      ],
+      "confidence": 0.17,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "$49/年",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 49.0,
+        "currency": "$",
+        "cycle": "year"
+      },
+      "purchase_label": "查看活动与下单",
+      "score": 27,
+      "annual_eur": 45.08,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-30T21:01:41+00:00"
+      },
+      "detail_path": "/deals/ce5a01db4835718e9547cfeb/"
+    },
+    {
+      "thread_id": "223696",
+      "source": "let",
+      "provider": "servury",
+      "title": "[Black Friday Specials] Servury: No-KYC Encrypted VPS from $4.99/mo – 30% OFF + 10x GIVEAWAY!",
+      "url": "https://lowendtalk.com/discussion/223696/black-friday-specials-servury-no-kyc-encrypted-vps-from-4-99-mo-30-off-10x-giveaway",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "servury",
+      "posted": "Sun, 22 Nov 2026 14:52:41 +0000",
+      "age_days": 16,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 59,
+        "vendor_reply_count": 0,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:32+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "最高 30% off",
+        "percent_max": 30,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 4.99,
+          "currency": "$",
+          "cycle": "month"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "$4.99/月",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 4.99,
+        "currency": "$",
+        "cycle": "month"
+      },
+      "purchase_label": "到商家核对价格与库存",
+      "score": 52,
+      "annual_eur": 55.09,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-22T21:01:34+00:00"
+      },
+      "detail_path": "/deals/402f5618c7bde9b33cd56629/"
+    },
+    {
+      "thread_id": "223993",
+      "source": "let",
+      "provider": "Antihost",
+      "title": "Antihost | 9950X3D 4GB $49/yr & Xeon 4GB $29/yr, renews same | 3 free VPS up to 16GB + $20 daily",
+      "url": "https://lowendtalk.com/discussion/223993/antihost-9950x3d-4gb-49-yr-xeon-4gb-29-yr-renews-same-3-free-vps-up-to-16gb-20-daily",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "dihara",
+      "posted": "Fri, 27 Nov 2026 13:37:05 +0000",
+      "age_days": 11,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 58,
+        "vendor_reply_count": 2,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:34+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [
+        "Ryzen 9 9950X3D"
+      ],
+      "prices": [
+        {
+          "amount": 29.0,
+          "currency": "$",
+          "cycle": "year"
+        },
+        {
+          "amount": 49.0,
+          "currency": "$",
+          "cycle": "year"
+        }
+      ],
+      "locations": [
+        "Romania"
+      ],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "$29/年",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 29.0,
+        "currency": "$",
+        "cycle": "year"
+      },
+      "purchase_label": "到商家核对价格与库存",
+      "score": 28,
+      "annual_eur": 26.68,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-27T21:01:47+00:00"
+      },
+      "detail_path": "/deals/b68d121957b35b4026eac3ec/"
+    },
+    {
+      "thread_id": "223872",
+      "source": "let",
+      "provider": "CometVPS Black Friday 2026",
+      "title": "CometVPS Black Friday 2026 - KVM VPS from $12.99/YR | Dedicated Servers from $99.99/YR",
+      "url": "https://lowendtalk.com/discussion/223872/cometvps-black-friday-2026-kvm-vps-from-12-99-yr-dedicated-servers-from-99-99-yr",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "Nexeon",
+      "posted": "Thu, 26 Nov 2026 02:09:49 +0000",
+      "age_days": 12,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 56,
+        "vendor_reply_count": 0,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:35+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 12.99,
+          "currency": "$",
+          "cycle": "year"
+        },
+        {
+          "amount": 99.99,
+          "currency": "$",
+          "cycle": "year"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.17,
+      "service_kind": "dedicated",
+      "service_label": "独立服务器",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "$12.99/年",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 12.99,
+        "currency": "$",
+        "cycle": "year"
+      },
+      "purchase_label": "到商家核对价格与库存",
+      "score": 27,
+      "annual_eur": 11.95,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-26T05:27:35+00:00"
+      },
+      "detail_path": "/deals/bdabc484f2ffbbfa4648dd4c/"
+    },
+    {
+      "thread_id": "224160",
+      "source": "let",
+      "provider": "Black Friday / Cyber Monday",
+      "title": "[US] Black Friday / Cyber Monday | VPS from $0.64/mo | 75% OFF VPS | $10/YR VPS | Dedis from $40/mo",
+      "url": "https://lowendtalk.com/discussion/224160/us-black-friday-cyber-monday-vps-from-0-64-mo-75-off-vps-10-yr-vps-dedis-from-40-mo",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "tanek",
+      "posted": "Sun, 29 Nov 2026 13:01:02 +0000",
+      "age_days": 9,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 54,
+        "vendor_reply_count": 10,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:36+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "最高 75% off",
+        "percent_max": 75,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 0.64,
+          "currency": "$",
+          "cycle": "month"
+        },
+        {
+          "amount": 10.0,
+          "currency": "$",
+          "cycle": "year"
+        },
+        {
+          "amount": 40.0,
+          "currency": "$",
+          "cycle": "month"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "$0.64/月",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 0.64,
+        "currency": "$",
+        "cycle": "month"
+      },
+      "purchase_label": "到商家核对价格与库存",
+      "score": 84,
+      "annual_eur": 7.07,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-29T21:01:51+00:00"
+      },
+      "detail_path": "/deals/d85e1e54c232be32a110b7e6/"
+    },
+    {
+      "thread_id": "222164",
+      "source": "let",
+      "provider": "HostDZire",
+      "title": "[Early Black Friday Sale] VPS & Dedicated Server Deals | Starting at Just €18/Year!",
+      "url": "https://lowendtalk.com/discussion/222164/early-black-friday-sale-vps-dedicated-server-deals-starting-at-just-18-year",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "HostDZire",
+      "posted": "Fri, 16 Oct 2026 18:31:59 +0000",
+      "age_days": 53,
+      "age_status": "STALE",
+      "availability": "UNVERIFIED_STALE",
+      "replies": {
+        "reply_count": 43,
+        "vendor_reply_count": 1,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:38+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 18.0,
+          "currency": "€",
+          "cycle": "year"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.17,
+      "service_kind": "dedicated",
+      "service_label": "独立服务器",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "€18/年",
+      "display_price_note": "帖文报价，未与配置绑定",
+      "sort_price": {
+        "amount": 18.0,
+        "currency": "€",
+        "cycle": "year"
+      },
+      "purchase_label": "到商家核对价格与库存",
+      "score": 27,
+      "annual_eur": 18.0,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-10-26T07:23:39+00:00"
+      },
+      "detail_path": "/deals/50ab29ed139f9815fa7ce007/"
     },
     {
       "thread_id": "223241",
@@ -1107,7 +1423,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:44+00:00"
+        "fetched_at": "2026-12-08T21:00:39+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1165,7 +1481,7 @@
       "annual_eur": 599.88,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-13T21:01:48+00:00"
       },
       "detail_path": "/deals/55410011619715127906a325/"
@@ -1180,7 +1496,7 @@
       "order_url": null,
       "author": "Skylight",
       "posted": "Mon, 16 Nov 2026 16:05:24 +0000",
-      "age_days": 21,
+      "age_days": 22,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
@@ -1190,7 +1506,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:44+00:00"
+        "fetched_at": "2026-12-08T21:00:40+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1248,7 +1564,7 @@
       "annual_eur": 58.68,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-16T21:01:39+00:00"
       },
       "detail_path": "/deals/f3bbe36aed8a82bd8e27b8b6/"
@@ -1293,7 +1609,7 @@
             "offset": 16
           }
         ],
-        "fetched_at": "2026-12-08T13:37:47+00:00"
+        "fetched_at": "2026-12-08T21:00:41+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -1353,90 +1669,10 @@
       "annual_eur": 6.62,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       },
       "detail_path": "/deals/cb42c997f6756c29330e9260/"
-    },
-    {
-      "thread_id": "224365",
-      "source": "let",
-      "provider": "D4Networks",
-      "title": "D4 Networks, December to Remember, KVM from 28 USD a year, a new deal every day (NYC, Dallas, AMS)",
-      "url": "https://lowendtalk.com/discussion/224365/d4-networks-december-to-remember-kvm-from-28-usd-a-year-a-new-deal-every-day-nyc-dallas-ams",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "D4Networks",
-      "posted": "Tue, 01 Dec 2026 23:56:04 +0000",
-      "age_days": 6,
-      "age_status": "NEW",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 18,
-        "vendor_reply_count": 12,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:48+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": 1,
-        "ram_gb": 2.0,
-        "storage_gb": 40.0,
-        "storage_type": "NVMe",
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [
-          1
-        ],
-        "ram_gb": [
-          2.0
-        ],
-        "storage_gb": [
-          40.0
-        ]
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [],
-      "locations": [
-        "Dallas"
-      ],
-      "stock_hints": [
-        "while stock lasts"
-      ],
-      "confidence": 0.5,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "帖文提及：1 核 / 2 GB 内存 / 40 GB 存储",
-      "display_price": "到商家查价",
-      "display_price_note": "价格周期待核对",
-      "sort_price": null,
-      "purchase_label": "到商家核对价格与库存",
-      "score": 30,
-      "annual_eur": null,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-12-02T04:15:52+00:00"
-      },
-      "detail_path": "/deals/020756ec70aa0190b06cc100/"
     },
     {
       "thread_id": "224264",
@@ -1448,7 +1684,7 @@
       "order_url": null,
       "author": "DeluxHost",
       "posted": "Mon, 30 Nov 2026 20:00:06 +0000",
-      "age_days": 7,
+      "age_days": 8,
       "age_status": "ACTIVE",
       "availability": "LIKELY_SOLD_OUT",
       "replies": {
@@ -1467,7 +1703,7 @@
           "offset": 40
         },
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:51+00:00"
+        "fetched_at": "2026-12-08T21:00:43+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1522,7 +1758,7 @@
       "annual_eur": 5.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       },
       "detail_path": "/deals/82f1c6298eeeef11fd7ed136/"
@@ -1537,7 +1773,7 @@
       "order_url": null,
       "author": "rarecloud",
       "posted": "Fri, 27 Nov 2026 15:44:20 +0000",
-      "age_days": 10,
+      "age_days": 11,
       "age_status": "ACTIVE",
       "availability": "SOLD_OUT",
       "replies": {
@@ -1567,7 +1803,7 @@
             "offset": 145
           }
         ],
-        "fetched_at": "2026-12-08T13:37:52+00:00"
+        "fetched_at": "2026-12-08T21:00:45+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1622,7 +1858,7 @@
       "annual_eur": 12.5,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/63da031befd7308551bb0d5c/"
@@ -1647,7 +1883,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:55+00:00"
+        "fetched_at": "2026-12-08T21:00:47+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1710,7 +1946,7 @@
       "annual_eur": 44.16,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-16T21:01:39+00:00"
       },
       "detail_path": "/deals/469b5f24876e5f351178dee0/"
@@ -1755,7 +1991,7 @@
             "offset": 48
           }
         ],
-        "fetched_at": "2026-12-08T13:38:01+00:00"
+        "fetched_at": "2026-12-08T21:00:52+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -1820,7 +2056,7 @@
       "annual_eur": 80.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/52dc769f938ec85bce197fd1/"
@@ -1835,7 +2071,7 @@
       "order_url": null,
       "author": "PacketsDecreaser",
       "posted": "Thu, 26 Nov 2026 19:42:51 +0000",
-      "age_days": 11,
+      "age_days": 12,
       "age_status": "ACTIVE",
       "availability": "ON_SALE",
       "replies": {
@@ -1885,7 +2121,7 @@
             "offset": 53
           }
         ],
-        "fetched_at": "2026-12-08T13:38:04+00:00"
+        "fetched_at": "2026-12-08T21:00:53+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -1948,7 +2184,7 @@
       "annual_eur": 60.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-26T21:01:20+00:00"
       },
       "detail_path": "/deals/4eab730f821ce8056ce74e13/"
@@ -2013,7 +2249,7 @@
             "offset": 28
           }
         ],
-        "fetched_at": "2026-12-08T13:38:05+00:00"
+        "fetched_at": "2026-12-08T21:00:54+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2068,7 +2304,7 @@
       "annual_eur": 463.68,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-08T21:01:41+00:00"
       },
       "detail_path": "/deals/5156be4e0245d4bfdc50663c/"
@@ -2093,7 +2329,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:07+00:00"
+        "fetched_at": "2026-12-08T21:00:54+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2158,7 +2394,7 @@
       "annual_eur": 32.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-04T21:02:20+00:00"
       },
       "detail_path": "/deals/96ae1df53c89f3891aac5f5c/"
@@ -2183,7 +2419,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:09+00:00"
+        "fetched_at": "2026-12-08T21:00:57+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2232,7 +2468,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/16c0ad53c5a7506019cc7504/"
@@ -2247,7 +2483,7 @@
       "order_url": null,
       "author": "Lampard",
       "posted": "Fri, 27 Nov 2026 16:33:42 +0000",
-      "age_days": 10,
+      "age_days": 11,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
@@ -2257,7 +2493,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:11+00:00"
+        "fetched_at": "2026-12-08T21:00:58+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -2312,7 +2548,7 @@
       "annual_eur": 6.18,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/3e03eafe2eef28535bba5729/"
@@ -2327,7 +2563,7 @@
       "order_url": null,
       "author": "HostMayo",
       "posted": "Sun, 06 Dec 2026 16:43:39 +0000",
-      "age_days": 1,
+      "age_days": 2,
       "age_status": "NEW",
       "availability": "ON_SALE",
       "replies": {
@@ -2337,7 +2573,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:11+00:00"
+        "fetched_at": "2026-12-08T21:00:58+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2399,7 +2635,7 @@
       "annual_eur": 552.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-06T21:01:34+00:00"
       },
       "detail_path": "/deals/413f61ab93a716af5ab0c25e/"
@@ -2414,7 +2650,7 @@
       "order_url": null,
       "author": "CaliberNode",
       "posted": "Fri, 04 Dec 2026 19:47:16 +0000",
-      "age_days": 3,
+      "age_days": 4,
       "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
@@ -2424,7 +2660,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:11+00:00"
+        "fetched_at": "2026-12-08T21:00:58+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2494,97 +2730,10 @@
       "annual_eur": 4.6,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-04T21:02:20+00:00"
       },
       "detail_path": "/deals/d0254963024052cbf46679ec/"
-    },
-    {
-      "thread_id": "221258",
-      "source": "let",
-      "provider": "EthernetServers",
-      "title": "From $2.25/mo - 10 Gbps KVM VPS – Los Angeles, New Jersey, Miami, London & Frankfurt",
-      "url": "https://lowendtalk.com/discussion/221258/from-2-25-mo-10-gbps-kvm-vps-los-angeles-new-jersey-miami-london-frankfurt",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "EthernetServers",
-      "posted": "Sat, 19 Sep 2026 19:17:54 +0000",
-      "age_days": 79,
-      "age_status": "STALE",
-      "availability": "UNVERIFIED_STALE",
-      "replies": {
-        "reply_count": 42,
-        "vendor_reply_count": 16,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:13+00:00"
-      },
-      "event_type": "sale",
-      "discount": {
-        "strength": "free upgrade",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": [
-          "free upgrade"
-        ]
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 2.25,
-          "currency": "$",
-          "cycle": "month"
-        }
-      ],
-      "locations": [
-        "Los Angeles",
-        "Miami",
-        "London",
-        "Frankfurt"
-      ],
-      "stock_hints": [],
-      "confidence": 0.33,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "$2.25/月",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 2.25,
-        "currency": "$",
-        "cycle": "month"
-      },
-      "purchase_label": "到商家核对价格与库存",
-      "score": 18,
-      "annual_eur": 24.84,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-10-26T07:23:39+00:00"
-      },
-      "detail_path": "/deals/7262c43a258948826dd21e73/"
     },
     {
       "thread_id": "222738",
@@ -2606,7 +2755,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:16+00:00"
+        "fetched_at": "2026-12-08T21:01:00+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -2669,7 +2818,7 @@
       "annual_eur": 11.04,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-10-30T21:02:10+00:00"
       },
       "detail_path": "/deals/c6220e50c8ebf9cd0d2029a3/"
@@ -2694,7 +2843,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:16+00:00"
+        "fetched_at": "2026-12-08T21:01:01+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2761,7 +2910,7 @@
       "annual_eur": 44.16,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-04T21:02:20+00:00"
       },
       "detail_path": "/deals/c22317264bcf97a2fd993505/"
@@ -2776,7 +2925,7 @@
       "order_url": null,
       "author": "SoftShellWeb",
       "posted": "Wed, 16 Sep 2026 16:30:07 +0000",
-      "age_days": 82,
+      "age_days": 83,
       "age_status": "STALE",
       "availability": "UNVERIFIED_STALE",
       "replies": {
@@ -2786,7 +2935,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:17+00:00"
+        "fetched_at": "2026-12-08T21:01:02+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2843,7 +2992,7 @@
       "annual_eur": 9.15,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       },
       "detail_path": "/deals/4cdefef8cda07f182035b2ad/"
@@ -2868,7 +3017,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:18+00:00"
+        "fetched_at": "2026-12-08T21:01:02+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -2923,94 +3072,10 @@
       "annual_eur": 88.92,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-05T21:01:33+00:00"
       },
       "detail_path": "/deals/6f98906bf40372cb935924d2/"
-    },
-    {
-      "thread_id": "224211",
-      "source": "let",
-      "provider": "RAVNIX",
-      "title": "RAVNIX | Black Friday and Cyber Monday Deals | Starting at $49/yr for High Performance VPS and VDS",
-      "url": "https://lowendtalk.com/discussion/224211/ravnix-black-friday-and-cyber-monday-deals-starting-at-49-yr-for-high-performance-vps-and-vds",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "RAVNIX",
-      "posted": "Mon, 30 Nov 2026 08:16:34 +0000",
-      "age_days": 8,
-      "age_status": "ACTIVE",
-      "availability": "ON_SALE",
-      "replies": {
-        "reply_count": 21,
-        "vendor_reply_count": 2,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:19+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 49.0,
-          "currency": "$",
-          "cycle": "year"
-        }
-      ],
-      "locations": [
-        "Atlanta"
-      ],
-      "stock_hints": [
-        "restocked"
-      ],
-      "confidence": 0.17,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "$49/年",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 49.0,
-        "currency": "$",
-        "cycle": "year"
-      },
-      "purchase_label": "查看活动与下单",
-      "score": 27,
-      "annual_eur": 45.08,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-30T21:01:41+00:00"
-      },
-      "detail_path": "/deals/ce5a01db4835718e9547cfeb/"
     },
     {
       "thread_id": "222883",
@@ -3022,7 +3087,7 @@
       "order_url": null,
       "author": "DeluxHost",
       "posted": "Mon, 02 Nov 2026 19:12:22 +0000",
-      "age_days": 35,
+      "age_days": 36,
       "age_status": "STALE",
       "availability": "UNVERIFIED_STALE",
       "replies": {
@@ -3041,7 +3106,7 @@
           "offset": 20
         },
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:24+00:00"
+        "fetched_at": "2026-12-08T21:01:06+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3096,7 +3161,7 @@
       "annual_eur": 6.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-02T21:02:07+00:00"
       },
       "detail_path": "/deals/f69619cff3da794a17ccdce7/"
@@ -3111,7 +3176,7 @@
       "order_url": null,
       "author": "PacketraOliver",
       "posted": "Fri, 04 Dec 2026 15:04:19 +0000",
-      "age_days": 3,
+      "age_days": 4,
       "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
@@ -3121,7 +3186,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:24+00:00"
+        "fetched_at": "2026-12-08T21:01:07+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3186,7 +3251,7 @@
       "annual_eur": 101.04,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-04T21:02:20+00:00"
       },
       "detail_path": "/deals/9efd762f6597f66495f9703f/"
@@ -3201,7 +3266,7 @@
       "order_url": null,
       "author": "cloudserver",
       "posted": "Sat, 28 Nov 2026 16:19:47 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
@@ -3211,7 +3276,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:25+00:00"
+        "fetched_at": "2026-12-08T21:01:08+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3266,7 +3331,7 @@
       "annual_eur": 8.28,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       },
       "detail_path": "/deals/6f71dffc8db23bc2e5486906/"
@@ -3311,7 +3376,7 @@
             "offset": 0
           }
         ],
-        "fetched_at": "2026-12-08T13:38:26+00:00"
+        "fetched_at": "2026-12-08T21:01:08+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3376,7 +3441,7 @@
       "annual_eur": 38.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       },
       "detail_path": "/deals/a7f15fbdfaabc5e10632e3d0/"
@@ -3401,7 +3466,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:27+00:00"
+        "fetched_at": "2026-12-08T21:01:09+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -3464,7 +3529,7 @@
       "annual_eur": 25.76,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       },
       "detail_path": "/deals/0517b326c1d5437b86876894/"
@@ -3479,7 +3544,7 @@
       "order_url": null,
       "author": "ColoCrossing",
       "posted": "Wed, 25 Nov 2026 15:53:03 +0000",
-      "age_days": 12,
+      "age_days": 13,
       "age_status": "ACTIVE",
       "availability": "PARTIAL",
       "replies": {
@@ -3539,7 +3604,7 @@
             "offset": 62
           }
         ],
-        "fetched_at": "2026-12-08T13:38:28+00:00"
+        "fetched_at": "2026-12-08T21:01:10+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3594,7 +3659,7 @@
       "annual_eur": 16.55,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       },
       "detail_path": "/deals/1e81db330b4cde273bfbd9f6/"
@@ -3619,7 +3684,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:30+00:00"
+        "fetched_at": "2026-12-08T21:01:11+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3674,7 +3739,7 @@
       "annual_eur": 33.12,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/f93355ccbaa7ceaaecfa3a4e/"
@@ -3699,7 +3764,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:30+00:00"
+        "fetched_at": "2026-12-08T21:01:11+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3758,7 +3823,7 @@
       "annual_eur": 1380.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       },
       "detail_path": "/deals/a81d407cfe7a26b70d9540ce/"
@@ -3783,7 +3848,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:30+00:00"
+        "fetched_at": "2026-12-08T21:01:12+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -3841,7 +3906,7 @@
       "annual_eur": 1140.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       },
       "detail_path": "/deals/fc8b287492ae9509828ad1be/"
@@ -3860,13 +3925,13 @@
       "age_status": "STALE",
       "availability": "UNVERIFIED_STALE",
       "replies": {
-        "reply_count": 58,
+        "reply_count": 59,
         "vendor_reply_count": 0,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:35+00:00"
+        "fetched_at": "2026-12-08T21:01:15+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -3923,7 +3988,7 @@
       "annual_eur": 662.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-02T21:02:07+00:00"
       },
       "detail_path": "/deals/5009ce99e34502900afb8bd7/"
@@ -3938,7 +4003,7 @@
       "order_url": null,
       "author": "infrawire",
       "posted": "Sat, 21 Nov 2026 18:19:52 +0000",
-      "age_days": 16,
+      "age_days": 17,
       "age_status": "ACTIVE",
       "availability": "SOLD_OUT",
       "replies": {
@@ -3978,7 +4043,7 @@
             "offset": 61
           }
         ],
-        "fetched_at": "2026-12-08T13:38:38+00:00"
+        "fetched_at": "2026-12-08T21:01:17+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -4038,7 +4103,7 @@
       "annual_eur": 105.43,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-21T21:01:43+00:00"
       },
       "detail_path": "/deals/0e7a12c5c4cb7d3b2059ceff/"
@@ -4053,7 +4118,7 @@
       "order_url": null,
       "author": "AK_KWH",
       "posted": "Sun, 08 Nov 2026 18:15:39 +0000",
-      "age_days": 29,
+      "age_days": 30,
       "age_status": "ACTIVE",
       "availability": "PARTIAL",
       "replies": {
@@ -4113,7 +4178,7 @@
             "offset": 44
           }
         ],
-        "fetched_at": "2026-12-08T13:38:39+00:00"
+        "fetched_at": "2026-12-08T21:01:18+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4168,7 +4233,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-08T21:01:41+00:00"
       },
       "detail_path": "/deals/2d03d5288e4ba4e2462b0b5f/"
@@ -4223,7 +4288,7 @@
             "offset": 59
           }
         ],
-        "fetched_at": "2026-12-08T13:38:41+00:00"
+        "fetched_at": "2026-12-08T21:01:19+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4278,7 +4343,7 @@
       "annual_eur": 0.92,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/2826b73d83762c1c2dea6e14/"
@@ -4303,7 +4368,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:42+00:00"
+        "fetched_at": "2026-12-08T21:01:20+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4365,7 +4430,7 @@
       "annual_eur": 35.88,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       },
       "detail_path": "/deals/51e83e4ef6f37b26e098735a/"
@@ -4410,7 +4475,7 @@
             "offset": 15
           }
         ],
-        "fetched_at": "2026-12-08T13:38:44+00:00"
+        "fetched_at": "2026-12-08T21:01:22+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4468,7 +4533,7 @@
       "annual_eur": 12.0,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/9d17362c4751671cc065d231/"
@@ -4493,7 +4558,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:44+00:00"
+        "fetched_at": "2026-12-08T21:01:22+00:00"
       },
       "event_type": "anniversary",
       "discount": {
@@ -4553,7 +4618,7 @@
       "annual_eur": 91.08,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-03T21:02:33+00:00"
       },
       "detail_path": "/deals/798da300f21a0559effb7fd0/"
@@ -4568,7 +4633,7 @@
       "order_url": null,
       "author": "datapasa",
       "posted": "Wed, 02 Dec 2026 16:31:12 +0000",
-      "age_days": 5,
+      "age_days": 6,
       "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
@@ -4578,7 +4643,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:46+00:00"
+        "fetched_at": "2026-12-08T21:01:23+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4641,7 +4706,7 @@
       "annual_eur": 21.97,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-02T21:02:10+00:00"
       },
       "detail_path": "/deals/45f9a9c904aa2b88565f9001/"
@@ -4666,7 +4731,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:51+00:00"
+        "fetched_at": "2026-12-08T21:01:27+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4727,7 +4792,7 @@
       "annual_eur": 18.39,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-01T21:01:50+00:00"
       },
       "detail_path": "/deals/4c59f917c0bd79554efc8e3e/"
@@ -4752,7 +4817,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:54+00:00"
+        "fetched_at": "2026-12-08T21:01:30+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -4812,7 +4877,7 @@
       "annual_eur": 264.96,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-02T04:15:52+00:00"
       },
       "detail_path": "/deals/357b08b1b8f2fecf50a9d17b/"
@@ -4846,7 +4911,7 @@
           "offset": 15
         },
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:39:01+00:00"
+        "fetched_at": "2026-12-08T21:01:36+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -4913,115 +4978,10 @@
       "annual_eur": 58.8,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-13T21:01:48+00:00"
       },
       "detail_path": "/deals/d6697a33f667a0e6d606fa94/"
-    },
-    {
-      "thread_id": "224006",
-      "source": "let",
-      "provider": "Clouvider BF/CM",
-      "title": "Clouvider BF/CM | VPS from £3.15/mo (~$4.13) recurring | 2x traffic | Dedicated from £64/mo (~$84)",
-      "url": "https://lowendtalk.com/discussion/224006/clouvider-bf-cm-vps-from-3-15-mo-4-13-recurring-2x-traffic-dedicated-from-64-mo-84",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "Clouvider",
-      "posted": "Fri, 27 Nov 2026 15:46:11 +0000",
-      "age_days": 10,
-      "age_status": "ACTIVE",
-      "availability": "SOLD_OUT",
-      "replies": {
-        "reply_count": 40,
-        "vendor_reply_count": 4,
-        "status": "SOLD_OUT",
-        "source": "vendor",
-        "evidence": {
-          "status": "SOLD_OUT",
-          "author": null,
-          "is_vendor": true,
-          "datetime": "2026-11-28T02:30:53+00:00",
-          "match": " sold out",
-          "snippet": "Unfortunately they quickly sold out. We are working on getting more capacity for VMs in London! Orders mentioned until now ha",
-          "comment_id": "4962159",
-          "offset": 26
-        },
-        "vendor_signals": [
-          {
-            "status": "SOLD_OUT",
-            "author": null,
-            "is_vendor": true,
-            "datetime": "2026-11-28T02:30:53+00:00",
-            "match": " sold out",
-            "snippet": "Unfortunately they quickly sold out. We are working on getting more capacity for VMs in London! Orders mentioned until now ha",
-            "comment_id": "4962159",
-            "offset": 26
-          }
-        ],
-        "fetched_at": "2026-12-08T13:39:05+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "循环/永久 · 最高 50% off",
-        "percent_max": 50,
-        "recurring": true,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [
-        {
-          "amount": 3.15,
-          "currency": "£",
-          "cycle": "month"
-        },
-        {
-          "amount": 64.0,
-          "currency": "£",
-          "cycle": "month"
-        }
-      ],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.33,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "£3.15/月",
-      "display_price_note": "帖文报价，未与配置绑定",
-      "sort_price": {
-        "amount": 3.15,
-        "currency": "£",
-        "cycle": "month"
-      },
-      "purchase_label": "查看补货与替代套餐",
-      "score": 98,
-      "annual_eur": 44.23,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-27T21:01:47+00:00"
-      },
-      "detail_path": "/deals/54f56c737a3c5ba6e35a0755/"
     },
     {
       "thread_id": "leb-hostcry-4gb-vps-for-only-7-99-month-in-buffalo-ny-big-bandwidth-too",
@@ -5122,7 +5082,7 @@
       "annual_eur": 88.21,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-04T21:02:20+00:00"
       },
       "detail_path": "/deals/6a1bfd1ffb0271c4247dc39b/"
@@ -5137,7 +5097,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Mon, 30 Nov 2026 20:00:57 +0000",
-      "age_days": 7,
+      "age_days": 8,
       "age_status": "ACTIVE",
       "availability": "SOLD_OUT",
       "replies": null,
@@ -5222,7 +5182,7 @@
       "annual_eur": 11.03,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       },
       "detail_path": "/deals/d87d09c8db6d8cbeb2375b4f/"
@@ -5237,7 +5197,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Mon, 30 Nov 2026 19:00:44 +0000",
-      "age_days": 7,
+      "age_days": 8,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": null,
@@ -5303,7 +5263,7 @@
       "annual_eur": 21.53,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       },
       "detail_path": "/deals/4114ed959f9cbcac2d3577f7/"
@@ -5318,7 +5278,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Mon, 30 Nov 2026 17:00:32 +0000",
-      "age_days": 7,
+      "age_days": 8,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": null,
@@ -5406,7 +5366,7 @@
       "annual_eur": 16.56,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       },
       "detail_path": "/deals/ea3e54231cc5fbc116518c21/"
@@ -5421,7 +5381,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Mon, 30 Nov 2026 15:00:13 +0000",
-      "age_days": 7,
+      "age_days": 8,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": null,
@@ -5512,7 +5472,7 @@
       "annual_eur": 8.73,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       },
       "detail_path": "/deals/9c10f385b00b35d5a48e5a25/"
@@ -5527,7 +5487,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Mon, 30 Nov 2026 14:00:38 +0000",
-      "age_days": 7,
+      "age_days": 8,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": null,
@@ -5673,7 +5633,7 @@
       "annual_eur": 13.79,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       },
       "detail_path": "/deals/08e4f75a66fccfc20f9320bd/"
@@ -5775,7 +5735,7 @@
       "annual_eur": 898.56,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-30T21:01:41+00:00"
       },
       "detail_path": "/deals/3ee8feabcee9bec7bbd64ede/"
@@ -5790,7 +5750,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sun, 29 Nov 2026 20:00:45 +0000",
-      "age_days": 8,
+      "age_days": 9,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": null,
@@ -5897,7 +5857,7 @@
       "annual_eur": 80.7,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       },
       "detail_path": "/deals/75de6bf3efca04ce7db53b42/"
@@ -5912,7 +5872,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sun, 29 Nov 2026 18:24:59 +0000",
-      "age_days": 8,
+      "age_days": 9,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": null,
@@ -5991,7 +5951,7 @@
       "annual_eur": 772.25,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       },
       "detail_path": "/deals/10e07537cb9de6e697b618a4/"
@@ -6006,7 +5966,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sun, 29 Nov 2026 17:00:21 +0000",
-      "age_days": 8,
+      "age_days": 9,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": null,
@@ -6090,7 +6050,7 @@
       "annual_eur": 18.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       },
       "detail_path": "/deals/587c0b859d85db447f2c4334/"
@@ -6105,7 +6065,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sun, 29 Nov 2026 16:00:57 +0000",
-      "age_days": 8,
+      "age_days": 9,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": null,
@@ -6182,7 +6142,7 @@
       "annual_eur": 27.6,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       },
       "detail_path": "/deals/89522fc94705a782d8a57b56/"
@@ -6197,7 +6157,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sun, 29 Nov 2026 14:00:12 +0000",
-      "age_days": 8,
+      "age_days": 9,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": null,
@@ -6269,7 +6229,7 @@
       "annual_eur": 11.04,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       },
       "detail_path": "/deals/4565f5531dd098b57ec8aa06/"
@@ -6353,150 +6313,10 @@
       "annual_eur": 18.4,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-29T21:01:51+00:00"
       },
       "detail_path": "/deals/e7b71bf4ca76d02cdf52f3c8/"
-    },
-    {
-      "thread_id": "224205",
-      "source": "let",
-      "provider": "SIZZLING HOT: SMARTHOST",
-      "title": "SIZZLING HOT: SMARTHOST - CYBER WEEK SALE - Ryzen 9900X Blowout - Giveaways!",
-      "url": "https://lowendtalk.com/discussion/224205/sizzling-hot-smarthost-cyber-week-sale-ryzen-9900x-blowout-giveaways",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "SmartHost",
-      "posted": "Mon, 30 Nov 2026 05:40:15 +0000",
-      "age_days": 8,
-      "age_status": "ACTIVE",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 36,
-        "vendor_reply_count": 1,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:15+00:00"
-      },
-      "event_type": "sale",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.0,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "到商家查价",
-      "display_price_note": "价格周期待核对",
-      "sort_price": null,
-      "purchase_label": "到商家核对价格与库存",
-      "score": 5,
-      "annual_eur": null,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-30T21:01:41+00:00"
-      },
-      "detail_path": "/deals/cb65154833677f2b69750f32/"
-    },
-    {
-      "thread_id": "223558",
-      "source": "let",
-      "provider": "dustinc",
-      "title": "RackNerd’s BLACK FRIDAY TAKEOVER! NEW DEALS, NEW TECH, AdminBolt HOSTING + HUNDREDS OF GIVEAWAYS!",
-      "url": "https://lowendtalk.com/discussion/223558/racknerd-s-black-friday-takeover-new-deals-new-tech-adminbolt-hosting-hundreds-of-giveaways",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "dustinc",
-      "posted": "Thu, 19 Nov 2026 17:48:20 +0000",
-      "age_days": 18,
-      "age_status": "ACTIVE",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 55,
-        "vendor_reply_count": 3,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:16+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.0,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "到商家查价",
-      "display_price_note": "价格周期待核对",
-      "sort_price": null,
-      "purchase_label": "到商家核对价格与库存",
-      "score": 25,
-      "annual_eur": null,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-19T21:01:32+00:00"
-      },
-      "detail_path": "/deals/d50a6c350159135c74348220/"
     },
     {
       "thread_id": "223937",
@@ -6512,13 +6332,13 @@
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 38,
+        "reply_count": 57,
         "vendor_reply_count": 0,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:22+00:00"
+        "fetched_at": "2026-12-08T21:00:13+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -6565,7 +6385,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/53d96fa2fad4602579af9763/"
@@ -6584,13 +6404,13 @@
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 56,
+        "reply_count": 59,
         "vendor_reply_count": 1,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:27+00:00"
+        "fetched_at": "2026-12-08T21:00:14+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -6635,10 +6455,150 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/6a124081ce20d89d233b3014/"
+    },
+    {
+      "thread_id": "224205",
+      "source": "let",
+      "provider": "SIZZLING HOT: SMARTHOST",
+      "title": "SIZZLING HOT: SMARTHOST - CYBER WEEK SALE - Ryzen 9900X Blowout - Giveaways!",
+      "url": "https://lowendtalk.com/discussion/224205/sizzling-hot-smarthost-cyber-week-sale-ryzen-9900x-blowout-giveaways",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "SmartHost",
+      "posted": "Mon, 30 Nov 2026 05:40:15 +0000",
+      "age_days": 8,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 44,
+        "vendor_reply_count": 1,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:16+00:00"
+      },
+      "event_type": "sale",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.0,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "到商家查价",
+      "display_price_note": "价格周期待核对",
+      "sort_price": null,
+      "purchase_label": "到商家核对价格与库存",
+      "score": 5,
+      "annual_eur": null,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-30T21:01:41+00:00"
+      },
+      "detail_path": "/deals/cb65154833677f2b69750f32/"
+    },
+    {
+      "thread_id": "223558",
+      "source": "let",
+      "provider": "dustinc",
+      "title": "RackNerd’s BLACK FRIDAY TAKEOVER! NEW DEALS, NEW TECH, AdminBolt HOSTING + HUNDREDS OF GIVEAWAYS!",
+      "url": "https://lowendtalk.com/discussion/223558/racknerd-s-black-friday-takeover-new-deals-new-tech-adminbolt-hosting-hundreds-of-giveaways",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "dustinc",
+      "posted": "Thu, 19 Nov 2026 17:48:20 +0000",
+      "age_days": 19,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 39,
+        "vendor_reply_count": 3,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:20+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.0,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "到商家查价",
+      "display_price_note": "价格周期待核对",
+      "sort_price": null,
+      "purchase_label": "到商家核对价格与库存",
+      "score": 25,
+      "annual_eur": null,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-19T21:01:32+00:00"
+      },
+      "detail_path": "/deals/d50a6c350159135c74348220/"
     },
     {
       "thread_id": "224480",
@@ -6650,17 +6610,17 @@
       "order_url": null,
       "author": "cloudblast",
       "posted": "Thu, 03 Dec 2026 15:14:04 +0000",
-      "age_days": 4,
+      "age_days": 5,
       "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 51,
+        "reply_count": 54,
         "vendor_reply_count": 1,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:28+00:00"
+        "fetched_at": "2026-12-08T21:00:22+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -6705,104 +6665,34 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-03T21:02:33+00:00"
       },
       "detail_path": "/deals/237283faa7a4a69247bd9507/"
     },
     {
-      "thread_id": "223987",
+      "thread_id": "224699",
       "source": "let",
-      "provider": "SMTPDog Black Friday 2026",
-      "title": "SMTPDog Black Friday 2026 | 11,000 Emails for $4 | 1,000 Domains | SMTP & API | 20% OFF + FREE Credi",
-      "url": "https://lowendtalk.com/discussion/223987/smtpdog-black-friday-2026-11-000-emails-for-4-1-000-domains-smtp-api-20-off-free-credi",
+      "provider": "Shakib",
+      "title": "Free ISP IPv6 Proxy (Testing / Feedback) - IPYE.com",
+      "url": "https://lowendtalk.com/discussion/224699/free-isp-ipv6-proxy-testing-feedback-ipye-com",
       "vendor_url": null,
       "order_url": null,
-      "author": "superlow",
-      "posted": "Fri, 27 Nov 2026 11:51:18 +0000",
-      "age_days": 11,
-      "age_status": "ACTIVE",
+      "author": "Shakib",
+      "posted": "Mon, 07 Dec 2026 19:59:37 +0000",
+      "age_days": 1,
+      "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 33,
-        "vendor_reply_count": 14,
+        "reply_count": 20,
+        "vendor_reply_count": 6,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:35+00:00"
+        "fetched_at": "2026-12-08T21:00:24+00:00"
       },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "最高 20% off",
-        "percent_max": 20,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.17,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "到商家查价",
-      "display_price_note": "价格周期待核对",
-      "sort_price": null,
-      "purchase_label": "到商家核对价格与库存",
-      "score": 43,
-      "annual_eur": null,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-27T21:01:47+00:00"
-      },
-      "detail_path": "/deals/409050e35092a495f7cd0f7c/"
-    },
-    {
-      "thread_id": "224003",
-      "source": "let",
-      "provider": "DediRock",
-      "title": "DEDIROCK'S 2ND ANNUAL BLACK FRIDAY DEALS & LET SCAVENGER HUNT™ >> $1000 Cash Prize",
-      "url": "https://lowendtalk.com/discussion/224003/dedirock-039-s-2nd-annual-black-friday-deals-let-scavenger-hunt-1000-cash-prize",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "DediRock",
-      "posted": "Fri, 27 Nov 2026 15:09:44 +0000",
-      "age_days": 10,
-      "age_status": "ACTIVE",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 45,
-        "vendor_reply_count": 9,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:37+00:00"
-      },
-      "event_type": "black_friday",
+      "event_type": "regular",
       "discount": {
         "strength": "",
         "percent_max": null,
@@ -6841,14 +6731,157 @@
       "display_price_note": "价格周期待核对",
       "sort_price": null,
       "purchase_label": "到商家核对价格与库存",
+      "score": 0,
+      "annual_eur": null,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-12-07T21:02:03+00:00"
+      },
+      "detail_path": "/deals/1c43efd9762da75136d3bbc0/"
+    },
+    {
+      "thread_id": "222735",
+      "source": "let",
+      "provider": "NameBig",
+      "title": "[GIVEAWAY] MailBig & HostDzire Special: 25x Mail + 10x VPS (LAX/SFO/SG) – Black-Friday Page Live",
+      "url": "https://lowendtalk.com/discussion/222735/giveaway-mailbig-hostdzire-special-25x-mail-10x-vps-lax-sfo-sg-black-friday-page-live",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "NameBig",
+      "posted": "Fri, 30 Oct 2026 05:48:10 +0000",
+      "age_days": 39,
+      "age_status": "STALE",
+      "availability": "UNVERIFIED_STALE",
+      "replies": {
+        "reply_count": 35,
+        "vendor_reply_count": 0,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:27+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.0,
+      "service_kind": "email",
+      "service_label": "邮箱托管",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "到商家查价",
+      "display_price_note": "价格周期待核对",
+      "sort_price": null,
+      "purchase_label": "到商家核对价格与库存",
       "score": 25,
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-27T21:01:47+00:00"
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-10-30T06:01:56+00:00"
       },
-      "detail_path": "/deals/c77636db79f9bd35997aad00/"
+      "detail_path": "/deals/75f2d36ecfb2b6eded1b9b6e/"
+    },
+    {
+      "thread_id": "221564",
+      "source": "let",
+      "provider": "serverpoint",
+      "title": "New AMD EPYC in Singapore, VAULT storage plans, a 100% CPU option, and our popular plans are back!",
+      "url": "https://lowendtalk.com/discussion/221564/new-amd-epyc-in-singapore-vault-storage-plans-a-100-cpu-option-and-our-popular-plans-are-back",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "serverpoint",
+      "posted": "Mon, 28 Sep 2026 18:44:16 +0000",
+      "age_days": 71,
+      "age_status": "STALE",
+      "availability": "UNVERIFIED_STALE",
+      "replies": {
+        "reply_count": 51,
+        "vendor_reply_count": 17,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:29+00:00"
+      },
+      "event_type": "regular",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [],
+      "locations": [
+        "Singapore",
+        "Milan"
+      ],
+      "stock_hints": [],
+      "confidence": 0.0,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "到商家查价",
+      "display_price_note": "价格周期待核对",
+      "sort_price": null,
+      "purchase_label": "到商家核对价格与库存",
+      "score": 0,
+      "annual_eur": null,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-10-26T07:23:39+00:00"
+      },
+      "detail_path": "/deals/4f825fa68712a49cc327251e/"
     },
     {
       "thread_id": "224481",
@@ -6860,17 +6893,17 @@
       "order_url": null,
       "author": "ThrowRaPest",
       "posted": "Thu, 03 Dec 2026 15:36:50 +0000",
-      "age_days": 4,
+      "age_days": 5,
       "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 7,
-        "vendor_reply_count": 2,
+        "reply_count": 10,
+        "vendor_reply_count": 4,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:38+00:00"
+        "fetched_at": "2026-12-08T21:00:29+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -6921,104 +6954,34 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-03T21:02:33+00:00"
       },
       "detail_path": "/deals/4b20c25fb8246f557a6829fa/"
     },
     {
-      "thread_id": "224699",
+      "thread_id": "223148",
       "source": "let",
-      "provider": "Shakib",
-      "title": "Free ISP IPv6 Proxy (Testing / Feedback) - IPYE.com",
-      "url": "https://lowendtalk.com/discussion/224699/free-isp-ipv6-proxy-testing-feedback-ipye-com",
+      "provider": "SmokyHosts",
+      "title": "11.11 Sale | $11.11 VPS | 11 x $11.11 giveaway | SmokyHosts VPS exclusive sale!",
+      "url": "https://lowendtalk.com/discussion/223148/11-11-sale-11-11-vps-11-x-11-11-giveaway-smokyhosts-vps-exclusive-sale",
       "vendor_url": null,
       "order_url": null,
-      "author": "Shakib",
-      "posted": "Mon, 07 Dec 2026 19:59:37 +0000",
-      "age_days": 0,
-      "age_status": "NEW",
+      "author": "SmokyHosts",
+      "posted": "Tue, 10 Nov 2026 15:54:28 +0000",
+      "age_days": 28,
+      "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
-        "reply_count": 17,
-        "vendor_reply_count": 4,
+        "reply_count": 39,
+        "vendor_reply_count": 0,
         "status": null,
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:40+00:00"
+        "fetched_at": "2026-12-08T21:00:31+00:00"
       },
-      "event_type": "regular",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.0,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "到商家查价",
-      "display_price_note": "价格周期待核对",
-      "sort_price": null,
-      "purchase_label": "到商家核对价格与库存",
-      "score": 0,
-      "annual_eur": null,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-12-07T21:02:03+00:00"
-      },
-      "detail_path": "/deals/1c43efd9762da75136d3bbc0/"
-    },
-    {
-      "thread_id": "221564",
-      "source": "let",
-      "provider": "serverpoint",
-      "title": "New AMD EPYC in Singapore, VAULT storage plans, a 100% CPU option, and our popular plans are back!",
-      "url": "https://lowendtalk.com/discussion/221564/new-amd-epyc-in-singapore-vault-storage-plans-a-100-cpu-option-and-our-popular-plans-are-back",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "serverpoint",
-      "posted": "Mon, 28 Sep 2026 18:44:16 +0000",
-      "age_days": 70,
-      "age_status": "STALE",
-      "availability": "UNVERIFIED_STALE",
-      "replies": {
-        "reply_count": 50,
-        "vendor_reply_count": 16,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:43+00:00"
-      },
-      "event_type": "regular",
+      "event_type": "black_friday",
       "discount": {
         "strength": "",
         "percent_max": null,
@@ -7045,8 +7008,7 @@
       "cpu_models": [],
       "prices": [],
       "locations": [
-        "Singapore",
-        "Milan"
+        "India"
       ],
       "stock_hints": [],
       "confidence": 0.0,
@@ -7060,14 +7022,154 @@
       "display_price_note": "价格周期待核对",
       "sort_price": null,
       "purchase_label": "到商家核对价格与库存",
-      "score": 0,
+      "score": 25,
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-10-26T07:23:39+00:00"
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-10T21:01:35+00:00"
       },
-      "detail_path": "/deals/4f825fa68712a49cc327251e/"
+      "detail_path": "/deals/fa7c00349bbd83311c6e6a09/"
+    },
+    {
+      "thread_id": "224003",
+      "source": "let",
+      "provider": "DediRock",
+      "title": "DEDIROCK'S 2ND ANNUAL BLACK FRIDAY DEALS & LET SCAVENGER HUNT™ >> $1000 Cash Prize",
+      "url": "https://lowendtalk.com/discussion/224003/dedirock-039-s-2nd-annual-black-friday-deals-let-scavenger-hunt-1000-cash-prize",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "DediRock",
+      "posted": "Fri, 27 Nov 2026 15:09:44 +0000",
+      "age_days": 11,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 46,
+        "vendor_reply_count": 10,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:33+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "",
+        "percent_max": null,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.0,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "到商家查价",
+      "display_price_note": "价格周期待核对",
+      "sort_price": null,
+      "purchase_label": "到商家核对价格与库存",
+      "score": 25,
+      "annual_eur": null,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-27T21:01:47+00:00"
+      },
+      "detail_path": "/deals/c77636db79f9bd35997aad00/"
+    },
+    {
+      "thread_id": "223987",
+      "source": "let",
+      "provider": "SMTPDog Black Friday 2026",
+      "title": "SMTPDog Black Friday 2026 | 11,000 Emails for $4 | 1,000 Domains | SMTP & API | 20% OFF + FREE Credi",
+      "url": "https://lowendtalk.com/discussion/223987/smtpdog-black-friday-2026-11-000-emails-for-4-1-000-domains-smtp-api-20-off-free-credi",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "superlow",
+      "posted": "Fri, 27 Nov 2026 11:51:18 +0000",
+      "age_days": 11,
+      "age_status": "ACTIVE",
+      "availability": "UNVERIFIED",
+      "replies": {
+        "reply_count": 33,
+        "vendor_reply_count": 14,
+        "status": null,
+        "source": null,
+        "evidence": null,
+        "vendor_signals": [],
+        "fetched_at": "2026-12-08T21:00:37+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "最高 20% off",
+        "percent_max": 20,
+        "recurring": false,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.17,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "到商家查价",
+      "display_price_note": "价格周期待核对",
+      "sort_price": null,
+      "purchase_label": "到商家核对价格与库存",
+      "score": 43,
+      "annual_eur": null,
+      "tracking": {
+        "state": "observed",
+        "last_seen": "2026-12-08T21:01:37+00:00",
+        "first_seen": "2026-11-27T21:01:47+00:00"
+      },
+      "detail_path": "/deals/409050e35092a495f7cd0f7c/"
     },
     {
       "thread_id": "224444",
@@ -7089,7 +7191,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:46+00:00"
+        "fetched_at": "2026-12-08T21:00:40+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -7134,7 +7236,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-03T21:02:33+00:00"
       },
       "detail_path": "/deals/7cd6e873ab22884195029a4a/"
@@ -7168,7 +7270,7 @@
           "offset": 0
         },
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:49+00:00"
+        "fetched_at": "2026-12-08T21:00:42+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -7213,7 +7315,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-13T21:01:48+00:00"
       },
       "detail_path": "/deals/1846ab27b7e16e27538e58cf/"
@@ -7228,7 +7330,7 @@
       "order_url": null,
       "author": "DeluxHost",
       "posted": "Tue, 06 Oct 2026 16:15:03 +0000",
-      "age_days": 62,
+      "age_days": 63,
       "age_status": "STALE",
       "availability": "ON_SALE",
       "replies": {
@@ -7238,7 +7340,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:53+00:00"
+        "fetched_at": "2026-12-08T21:00:46+00:00"
       },
       "event_type": "restock",
       "discount": {
@@ -7286,7 +7388,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       },
       "detail_path": "/deals/e11ba8532cb51c1ed17b2075/"
@@ -7311,7 +7413,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:56+00:00"
+        "fetched_at": "2026-12-08T21:00:48+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -7356,7 +7458,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-26T05:49:19+00:00"
       },
       "detail_path": "/deals/2ddb2391e1ee539878f845a0/"
@@ -7371,7 +7473,7 @@
       "order_url": null,
       "author": "xgpu",
       "posted": "Wed, 02 Dec 2026 19:55:47 +0000",
-      "age_days": 5,
+      "age_days": 6,
       "age_status": "NEW",
       "availability": "UNVERIFIED",
       "replies": {
@@ -7381,7 +7483,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:37:57+00:00"
+        "fetched_at": "2026-12-08T21:00:48+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -7426,7 +7528,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-02T21:02:10+00:00"
       },
       "detail_path": "/deals/ddbaaf21a6c9f5247332c485/"
@@ -7471,7 +7573,7 @@
             "offset": 34
           }
         ],
-        "fetched_at": "2026-12-08T13:37:58+00:00"
+        "fetched_at": "2026-12-08T21:00:50+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -7520,7 +7622,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       },
       "detail_path": "/deals/6c01ac00ddf1eb11d12ad5d5/"
@@ -7575,7 +7677,7 @@
             "offset": 11
           }
         ],
-        "fetched_at": "2026-12-08T13:37:59+00:00"
+        "fetched_at": "2026-12-08T21:00:51+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -7620,152 +7722,10 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       },
       "detail_path": "/deals/daafdc7bb0bb99123102ca1d/"
-    },
-    {
-      "thread_id": "222735",
-      "source": "let",
-      "provider": "NameBig",
-      "title": "[GIVEAWAY] MailBig & HostDzire Special: 25x Mail + 10x VPS (LAX/SFO/SG) – Black-Friday Page Live",
-      "url": "https://lowendtalk.com/discussion/222735/giveaway-mailbig-hostdzire-special-25x-mail-10x-vps-lax-sfo-sg-black-friday-page-live",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "NameBig",
-      "posted": "Fri, 30 Oct 2026 05:48:10 +0000",
-      "age_days": 39,
-      "age_status": "STALE",
-      "availability": "UNVERIFIED_STALE",
-      "replies": {
-        "reply_count": 34,
-        "vendor_reply_count": 0,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:02+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [],
-      "locations": [],
-      "stock_hints": [],
-      "confidence": 0.0,
-      "service_kind": "email",
-      "service_label": "邮箱托管",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "到商家查价",
-      "display_price_note": "价格周期待核对",
-      "sort_price": null,
-      "purchase_label": "到商家核对价格与库存",
-      "score": 25,
-      "annual_eur": null,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-10-30T06:01:56+00:00"
-      },
-      "detail_path": "/deals/75f2d36ecfb2b6eded1b9b6e/"
-    },
-    {
-      "thread_id": "223148",
-      "source": "let",
-      "provider": "SmokyHosts",
-      "title": "11.11 Sale | $11.11 VPS | 11 x $11.11 giveaway | SmokyHosts VPS exclusive sale!",
-      "url": "https://lowendtalk.com/discussion/223148/11-11-sale-11-11-vps-11-x-11-11-giveaway-smokyhosts-vps-exclusive-sale",
-      "vendor_url": null,
-      "order_url": null,
-      "author": "SmokyHosts",
-      "posted": "Tue, 10 Nov 2026 15:54:28 +0000",
-      "age_days": 27,
-      "age_status": "ACTIVE",
-      "availability": "UNVERIFIED",
-      "replies": {
-        "reply_count": 38,
-        "vendor_reply_count": 0,
-        "status": null,
-        "source": null,
-        "evidence": null,
-        "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:06+00:00"
-      },
-      "event_type": "black_friday",
-      "discount": {
-        "strength": "",
-        "percent_max": null,
-        "recurring": false,
-        "introductory": false,
-        "rule_conflict": false,
-        "codes": [],
-        "extras": []
-      },
-      "specs": {
-        "vcpu": null,
-        "ram_gb": null,
-        "storage_gb": null,
-        "storage_type": null,
-        "bandwidth_tb": null
-      },
-      "specs_all": {
-        "vcpu": [],
-        "ram_gb": [],
-        "storage_gb": []
-      },
-      "plans": [],
-      "flagship_price": null,
-      "cpu_models": [],
-      "prices": [],
-      "locations": [
-        "India"
-      ],
-      "stock_hints": [],
-      "confidence": 0.0,
-      "service_kind": "vps",
-      "service_label": "VPS / 综合优惠",
-      "affiliate": false,
-      "forum_url": null,
-      "price_bound": false,
-      "display_spec": "查看原帖核对配置",
-      "display_price": "到商家查价",
-      "display_price_note": "价格周期待核对",
-      "sort_price": null,
-      "purchase_label": "到商家核对价格与库存",
-      "score": 25,
-      "annual_eur": null,
-      "tracking": {
-        "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
-        "first_seen": "2026-11-10T21:01:35+00:00"
-      },
-      "detail_path": "/deals/fa7c00349bbd83311c6e6a09/"
     },
     {
       "thread_id": "224047",
@@ -7787,7 +7747,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:08+00:00"
+        "fetched_at": "2026-12-08T21:00:55+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -7832,7 +7792,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-28T21:01:42+00:00"
       },
       "detail_path": "/deals/338e4ce9c38b7b6667663f1a/"
@@ -7857,7 +7817,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:22+00:00"
+        "fetched_at": "2026-12-08T21:01:05+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -7902,7 +7862,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-26T21:01:20+00:00"
       },
       "detail_path": "/deals/9f21b480338f28f4f50f85d6/"
@@ -7927,7 +7887,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:33+00:00"
+        "fetched_at": "2026-12-08T21:01:14+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -7972,7 +7932,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-27T21:01:47+00:00"
       },
       "detail_path": "/deals/b283b76aaae9e4cb18af4cdd/"
@@ -7997,7 +7957,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:44+00:00"
+        "fetched_at": "2026-12-08T21:01:22+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -8044,7 +8004,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-01T21:01:50+00:00"
       },
       "detail_path": "/deals/034c9dc613b91876510e20cc/"
@@ -8059,7 +8019,7 @@
       "order_url": null,
       "author": "VM6",
       "posted": "Thu, 26 Nov 2026 19:04:47 +0000",
-      "age_days": 11,
+      "age_days": 12,
       "age_status": "ACTIVE",
       "availability": "UNVERIFIED",
       "replies": {
@@ -8069,7 +8029,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:46+00:00"
+        "fetched_at": "2026-12-08T21:01:23+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -8114,7 +8074,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-26T21:01:20+00:00"
       },
       "detail_path": "/deals/973d8604b2df0c1ed863bbf9/"
@@ -8139,7 +8099,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:49+00:00"
+        "fetched_at": "2026-12-08T21:01:26+00:00"
       },
       "event_type": "launch",
       "discount": {
@@ -8184,7 +8144,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-12-02T21:02:10+00:00"
       },
       "detail_path": "/deals/d3f8394adb896dd3dc85b10c/"
@@ -8249,7 +8209,7 @@
             "offset": 0
           }
         ],
-        "fetched_at": "2026-12-08T13:38:51+00:00"
+        "fetched_at": "2026-12-08T21:01:27+00:00"
       },
       "event_type": "anniversary",
       "discount": {
@@ -8294,7 +8254,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       },
       "detail_path": "/deals/bb540d8fd914ea473d87882a/"
@@ -8319,7 +8279,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:52+00:00"
+        "fetched_at": "2026-12-08T21:01:28+00:00"
       },
       "event_type": "sale",
       "discount": {
@@ -8364,7 +8324,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-08T21:01:41+00:00"
       },
       "detail_path": "/deals/136bbc09fdc7bc677592f524/"
@@ -8389,7 +8349,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:54+00:00"
+        "fetched_at": "2026-12-08T21:01:30+00:00"
       },
       "event_type": "black_friday",
       "discount": {
@@ -8437,7 +8397,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-20T21:01:57+00:00"
       },
       "detail_path": "/deals/da9ccbf4e10ab34b33caf2de/"
@@ -8462,7 +8422,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:38:58+00:00"
+        "fetched_at": "2026-12-08T21:01:33+00:00"
       },
       "event_type": "regular",
       "discount": {
@@ -8507,7 +8467,7 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-11-26T05:27:35+00:00"
       },
       "detail_path": "/deals/f4c853f638c8376682fc7c0f/"
@@ -8532,7 +8492,7 @@
         "source": null,
         "evidence": null,
         "vendor_signals": [],
-        "fetched_at": "2026-12-08T13:39:00+00:00"
+        "fetched_at": "2026-12-08T21:01:35+00:00"
       },
       "event_type": "holiday",
       "discount": {
@@ -8583,10 +8543,117 @@
       "annual_eur": null,
       "tracking": {
         "state": "observed",
-        "last_seen": "2026-12-08T13:39:05+00:00",
+        "last_seen": "2026-12-08T21:01:37+00:00",
         "first_seen": "2026-10-26T07:23:39+00:00"
       },
       "detail_path": "/deals/c83e859ce3865ed27806da25/"
+    },
+    {
+      "thread_id": "224006",
+      "source": "let",
+      "provider": "Clouvider BF/CM",
+      "title": "Clouvider BF/CM | VPS from £3.15/mo (~$4.13) recurring | 2x traffic | Dedicated from £64/mo (~$84)",
+      "url": "https://lowendtalk.com/discussion/224006/clouvider-bf-cm-vps-from-3-15-mo-4-13-recurring-2x-traffic-dedicated-from-64-mo-84",
+      "vendor_url": null,
+      "order_url": null,
+      "author": "Clouvider",
+      "posted": "Fri, 27 Nov 2026 15:46:11 +0000",
+      "age_days": 11,
+      "age_status": "ACTIVE",
+      "availability": "NOT_OBSERVED",
+      "replies": {
+        "reply_count": 40,
+        "vendor_reply_count": 4,
+        "status": "SOLD_OUT",
+        "source": "vendor",
+        "evidence": {
+          "status": "SOLD_OUT",
+          "author": null,
+          "is_vendor": true,
+          "datetime": "2026-11-28T02:30:53+00:00",
+          "match": " sold out",
+          "snippet": "Unfortunately they quickly sold out. We are working on getting more capacity for VMs in London! Orders mentioned until now ha",
+          "comment_id": "4962159",
+          "offset": 26
+        },
+        "vendor_signals": [
+          {
+            "status": "SOLD_OUT",
+            "author": null,
+            "is_vendor": true,
+            "datetime": "2026-11-28T02:30:53+00:00",
+            "match": " sold out",
+            "snippet": "Unfortunately they quickly sold out. We are working on getting more capacity for VMs in London! Orders mentioned until now ha",
+            "comment_id": "4962159",
+            "offset": 26
+          }
+        ],
+        "fetched_at": "2026-12-08T13:39:05+00:00"
+      },
+      "event_type": "black_friday",
+      "discount": {
+        "strength": "循环/永久 · 最高 50% off",
+        "percent_max": 50,
+        "recurring": true,
+        "introductory": false,
+        "rule_conflict": false,
+        "codes": [],
+        "extras": []
+      },
+      "specs": {
+        "vcpu": null,
+        "ram_gb": null,
+        "storage_gb": null,
+        "storage_type": null,
+        "bandwidth_tb": null
+      },
+      "specs_all": {
+        "vcpu": [],
+        "ram_gb": [],
+        "storage_gb": []
+      },
+      "plans": [],
+      "flagship_price": null,
+      "cpu_models": [],
+      "prices": [
+        {
+          "amount": 3.15,
+          "currency": "£",
+          "cycle": "month"
+        },
+        {
+          "amount": 64.0,
+          "currency": "£",
+          "cycle": "month"
+        }
+      ],
+      "locations": [],
+      "stock_hints": [],
+      "confidence": 0.33,
+      "service_kind": "vps",
+      "service_label": "VPS / 综合优惠",
+      "affiliate": false,
+      "forum_url": null,
+      "price_bound": false,
+      "display_spec": "查看原帖核对配置",
+      "display_price": "£3.15/月",
+      "display_price_note": "帖文报价，未与配置绑定；本轮未检出，上次检出 2026-12-08T13:39:05+00:00",
+      "sort_price": {
+        "amount": 3.15,
+        "currency": "£",
+        "cycle": "month"
+      },
+      "purchase_label": "本轮未检出，请到商家核实",
+      "score": 0,
+      "annual_eur": 44.23,
+      "tracking": {
+        "state": "missing",
+        "last_seen": "2026-12-08T13:39:05+00:00",
+        "first_seen": "2026-11-27T21:01:47+00:00",
+        "missing_since": "2026-12-08T21:01:37+00:00"
+      },
+      "last_observed_availability": "SOLD_OUT",
+      "detail_path": "/deals/54f56c737a3c5ba6e35a0755/"
     },
     {
       "thread_id": "223445",
@@ -8732,7 +8799,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sat, 28 Nov 2026 21:00:30 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -8832,7 +8899,7 @@
       "order_url": null,
       "author": "GenixNode",
       "posted": "Sat, 21 Nov 2026 15:49:44 +0000",
-      "age_days": 16,
+      "age_days": 17,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -8916,7 +8983,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sat, 28 Nov 2026 20:25:52 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -9005,7 +9072,7 @@
       "order_url": null,
       "author": "AvaHosting",
       "posted": "Wed, 18 Nov 2026 17:14:12 +0000",
-      "age_days": 19,
+      "age_days": 20,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -9082,7 +9149,7 @@
       "order_url": null,
       "author": "bbmmsvr4u",
       "posted": "Sat, 28 Nov 2026 16:16:08 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -9168,7 +9235,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sat, 28 Nov 2026 18:00:40 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -9259,7 +9326,7 @@
       "order_url": null,
       "author": "RAVNIX",
       "posted": "Sat, 10 Oct 2026 18:35:28 +0000",
-      "age_days": 58,
+      "age_days": 59,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -9363,7 +9430,7 @@
       "order_url": null,
       "author": "DartNode",
       "posted": "Fri, 25 Sep 2026 18:01:14 +0000",
-      "age_days": 73,
+      "age_days": 74,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -9465,7 +9532,7 @@
       "order_url": null,
       "author": "BGPSA",
       "posted": "Fri, 20 Nov 2026 16:30:41 +0000",
-      "age_days": 17,
+      "age_days": 18,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -9573,7 +9640,7 @@
       "order_url": null,
       "author": "greenwebpage",
       "posted": "Fri, 27 Nov 2026 19:09:07 +0000",
-      "age_days": 10,
+      "age_days": 11,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -9694,7 +9761,7 @@
       "order_url": null,
       "author": "VM6",
       "posted": "Fri, 30 Oct 2026 18:17:23 +0000",
-      "age_days": 38,
+      "age_days": 39,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -9813,7 +9880,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sat, 28 Nov 2026 16:00:28 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -10314,7 +10381,7 @@
       "order_url": null,
       "author": "metricserversuk",
       "posted": "Sat, 28 Nov 2026 18:36:47 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -10514,7 +10581,7 @@
       "order_url": null,
       "author": "rogersphhosting",
       "posted": "Sat, 28 Nov 2026 20:12:49 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -10736,7 +10803,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sat, 28 Nov 2026 15:00:11 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -11230,7 +11297,7 @@
       "order_url": null,
       "author": "sthosting",
       "posted": "Thu, 26 Nov 2026 13:39:14 +0000",
-      "age_days": 11,
+      "age_days": 12,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -11345,7 +11412,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Sat, 28 Nov 2026 14:00:46 +0000",
-      "age_days": 9,
+      "age_days": 10,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -12094,7 +12161,7 @@
       "order_url": null,
       "author": "dan_onlyservers",
       "posted": "Fri, 09 Oct 2026 14:24:18 +0000",
-      "age_days": 59,
+      "age_days": 60,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -12208,7 +12275,7 @@
       "order_url": null,
       "author": "NolimitHost",
       "posted": "Fri, 16 Oct 2026 15:14:14 +0000",
-      "age_days": 52,
+      "age_days": 53,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -13021,7 +13088,7 @@
       "order_url": null,
       "author": "LukeRhino",
       "posted": "Wed, 18 Nov 2026 17:50:44 +0000",
-      "age_days": 19,
+      "age_days": 20,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -13093,7 +13160,7 @@
       "order_url": null,
       "author": "CubePath",
       "posted": "Thu, 26 Nov 2026 14:57:46 +0000",
-      "age_days": 11,
+      "age_days": 12,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -13165,7 +13232,7 @@
       "order_url": null,
       "author": "ProHosting24",
       "posted": "Sat, 12 Sep 2026 20:22:40 +0000",
-      "age_days": 86,
+      "age_days": 87,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -13489,7 +13556,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Fri, 27 Nov 2026 21:00:05 +0000",
-      "age_days": 10,
+      "age_days": 11,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -13575,7 +13642,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Fri, 27 Nov 2026 20:00:17 +0000",
-      "age_days": 10,
+      "age_days": 11,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -13688,7 +13755,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Fri, 27 Nov 2026 19:00:19 +0000",
-      "age_days": 10,
+      "age_days": 11,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -13803,7 +13870,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Fri, 27 Nov 2026 18:00:03 +0000",
-      "age_days": 10,
+      "age_days": 11,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -13904,7 +13971,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Fri, 27 Nov 2026 17:00:39 +0000",
-      "age_days": 10,
+      "age_days": 11,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -13992,7 +14059,7 @@
       "order_url": null,
       "author": "raindog308",
       "posted": "Fri, 27 Nov 2026 15:00:19 +0000",
-      "age_days": 10,
+      "age_days": 11,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": null,
@@ -14167,7 +14234,7 @@
       "order_url": null,
       "author": "inet.ws",
       "posted": "Wed, 25 Nov 2026 19:10:19 +0000",
-      "age_days": 12,
+      "age_days": 13,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -14276,7 +14343,7 @@
       "order_url": null,
       "author": "tpoll",
       "posted": "Fri, 16 Oct 2026 20:29:59 +0000",
-      "age_days": 52,
+      "age_days": 53,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -14709,7 +14776,7 @@
       "order_url": null,
       "author": "xHosts",
       "posted": "Mon, 23 Nov 2026 20:25:48 +0000",
-      "age_days": 14,
+      "age_days": 15,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -15625,7 +15692,7 @@
       "order_url": null,
       "author": "LukeRhino",
       "posted": "Mon, 02 Nov 2026 16:58:39 +0000",
-      "age_days": 35,
+      "age_days": 36,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -15721,8 +15788,8 @@
       "order_url": null,
       "author": "pawnhoster",
       "posted": "Sat, 07 Nov 2026 15:48:30 +0000",
-      "age_days": 30,
-      "age_status": "ACTIVE",
+      "age_days": 31,
+      "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
         "reply_count": 27,
@@ -15820,7 +15887,7 @@
       "order_url": null,
       "author": "DewlanceVPS",
       "posted": "Mon, 16 Nov 2026 16:56:50 +0000",
-      "age_days": 21,
+      "age_days": 22,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -16241,7 +16308,7 @@
       "order_url": null,
       "author": "kukara4",
       "posted": "Thu, 22 Oct 2026 14:00:53 +0000",
-      "age_days": 46,
+      "age_days": 47,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -16550,7 +16617,7 @@
       "order_url": null,
       "author": "NameBig",
       "posted": "Sun, 08 Nov 2026 13:56:59 +0000",
-      "age_days": 29,
+      "age_days": 30,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -16736,7 +16803,7 @@
       "order_url": null,
       "author": "leapswitch",
       "posted": "Sat, 21 Nov 2026 18:07:32 +0000",
-      "age_days": 16,
+      "age_days": 17,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -16833,7 +16900,7 @@
       "order_url": null,
       "author": "YassineB",
       "posted": "Mon, 19 Oct 2026 14:38:31 +0000",
-      "age_days": 49,
+      "age_days": 50,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -18346,7 +18413,7 @@
       "order_url": null,
       "author": "HostSailor",
       "posted": "Sat, 31 Oct 2026 20:52:07 +0000",
-      "age_days": 37,
+      "age_days": 38,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -18445,7 +18512,7 @@
       "order_url": null,
       "author": "D4Networks",
       "posted": "Mon, 28 Sep 2026 15:58:40 +0000",
-      "age_days": 70,
+      "age_days": 71,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -18548,7 +18615,7 @@
       "order_url": null,
       "author": "Fourplex",
       "posted": "Fri, 13 Nov 2026 14:28:34 +0000",
-      "age_days": 24,
+      "age_days": 25,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -19012,7 +19079,7 @@
       "order_url": null,
       "author": "tanek",
       "posted": "Thu, 29 Oct 2026 18:32:19 +0000",
-      "age_days": 39,
+      "age_days": 40,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -19299,7 +19366,7 @@
       "order_url": null,
       "author": "rogersphhosting",
       "posted": "Mon, 09 Nov 2026 19:47:50 +0000",
-      "age_days": 28,
+      "age_days": 29,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -19395,7 +19462,7 @@
       "order_url": null,
       "author": "inet.ws",
       "posted": "Tue, 10 Nov 2026 19:10:20 +0000",
-      "age_days": 27,
+      "age_days": 28,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -19504,7 +19571,7 @@
       "order_url": null,
       "author": "infrawire",
       "posted": "Tue, 06 Oct 2026 16:03:46 +0000",
-      "age_days": 62,
+      "age_days": 63,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -19693,7 +19760,7 @@
       "order_url": null,
       "author": "juliahostpapa",
       "posted": "Mon, 09 Nov 2026 13:53:21 +0000",
-      "age_days": 28,
+      "age_days": 29,
       "age_status": "ACTIVE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -19888,7 +19955,7 @@
       "order_url": null,
       "author": "plm",
       "posted": "Thu, 05 Nov 2026 16:04:53 +0000",
-      "age_days": 32,
+      "age_days": 33,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -20180,7 +20247,7 @@
       "order_url": null,
       "author": "LayerOne",
       "posted": "Fri, 02 Oct 2026 16:41:57 +0000",
-      "age_days": 66,
+      "age_days": 67,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -20286,7 +20353,7 @@
       "order_url": null,
       "author": "metricserversuk",
       "posted": "Sat, 03 Oct 2026 16:08:10 +0000",
-      "age_days": 65,
+      "age_days": 66,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -20382,7 +20449,7 @@
       "order_url": null,
       "author": "Hostishere",
       "posted": "Fri, 30 Oct 2026 18:11:06 +0000",
-      "age_days": 38,
+      "age_days": 39,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -20491,7 +20558,7 @@
       "order_url": null,
       "author": "infrawire",
       "posted": "Thu, 05 Nov 2026 19:29:58 +0000",
-      "age_days": 32,
+      "age_days": 33,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -20807,7 +20874,7 @@
       "order_url": null,
       "author": "BGPSA",
       "posted": "Thu, 05 Nov 2026 16:20:30 +0000",
-      "age_days": 32,
+      "age_days": 33,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -21197,7 +21264,7 @@
       "order_url": null,
       "author": "MikeA",
       "posted": "Fri, 30 Oct 2026 20:04:17 +0000",
-      "age_days": 38,
+      "age_days": 39,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -21304,7 +21371,7 @@
       "order_url": null,
       "author": "PrivateByte",
       "posted": "Wed, 07 Oct 2026 15:39:43 +0000",
-      "age_days": 61,
+      "age_days": 62,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -22061,7 +22128,7 @@
       "order_url": null,
       "author": "NameBig",
       "posted": "Thu, 15 Oct 2026 14:25:24 +0000",
-      "age_days": 53,
+      "age_days": 54,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -22356,7 +22423,7 @@
       "order_url": null,
       "author": "CaliberNode",
       "posted": "Tue, 29 Sep 2026 20:01:42 +0000",
-      "age_days": 69,
+      "age_days": 70,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -22682,7 +22749,7 @@
       "order_url": null,
       "author": "AvaHosting",
       "posted": "Tue, 27 Oct 2026 19:02:23 +0000",
-      "age_days": 41,
+      "age_days": 42,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -22766,7 +22833,7 @@
       "order_url": null,
       "author": "alexhost",
       "posted": "Wed, 28 Oct 2026 18:50:29 +0000",
-      "age_days": 40,
+      "age_days": 41,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -22840,8 +22907,8 @@
       "order_url": null,
       "author": "ByteHosty",
       "posted": "Sat, 07 Nov 2026 20:16:43 +0000",
-      "age_days": 30,
-      "age_status": "ACTIVE",
+      "age_days": 31,
+      "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
         "reply_count": 27,
@@ -22936,7 +23003,7 @@
       "order_url": null,
       "author": "quickservers",
       "posted": "Fri, 16 Oct 2026 19:36:09 +0000",
-      "age_days": 52,
+      "age_days": 53,
       "age_status": "STALE",
       "availability": "NOT_OBSERVED",
       "replies": {
@@ -23013,38 +23080,84 @@
     "leb": 13
   },
   "updates": {
-    "generated_at": "2026-12-08T13:39:05+00:00",
+    "generated_at": "2026-12-08T21:01:37+00:00",
     "baseline": false,
     "added": [
       {
-        "id": "let:224729",
-        "provider": "SmokyHosts",
-        "title": "[SmokyHosts] Anniversary special deals | $11.11/yr | Flash Sales!",
-        "url": "https://lowendtalk.com/discussion/224729/smokyhosts-anniversary-special-deals-11-11-yr-flash-sales",
-        "summary": "周年庆 · $11.11/年 · 帖文报价，未与配置绑定 · 待确认"
+        "id": "let:224737",
+        "provider": "NYC Location",
+        "title": "NYC Location | Ryzen 9000 NVMe VPS | 50% OFF SALE | 2GB @ $4/mo | 4GB @ $8/mo | Unmetered Bandwidth",
+        "url": "https://lowendtalk.com/discussion/224737/nyc-location-ryzen-9000-nvme-vps-50-off-sale-2gb-4-mo-4gb-8-mo-unmetered-bandwidth",
+        "summary": "常规促销 · $4/月 · 帖文报价，未与配置绑定 · 待确认"
       }
     ],
-    "changed": [],
+    "changed": [
+      {
+        "id": "let:224384",
+        "provider": "Servitro",
+        "title": "$12/Year EPYC VPS in Frankfurt + $100 Christmas Giveaway (10 Winners) – Servitro",
+        "url": "https://lowendtalk.com/discussion/224384/12-year-epyc-vps-in-frankfurt-100-christmas-giveaway-10-winners-servitro",
+        "summary": "节日促销 · $12/年 · 帖文报价，未与配置绑定 · 待确认",
+        "changes": {
+          "库存": {
+            "before": "ON_SALE",
+            "after": "UNVERIFIED"
+          }
+        }
+      }
+    ],
     "missing": [
       {
-        "id": "let:223445",
-        "provider": "D4 Networks",
-        "title": "D4 Networks | KVM VPS Deals from $69/yr | NVMe, IPv4 + /64 | New York, Dallas, Amsterdam",
-        "url": "https://lowendtalk.com/discussion/223445/d4-networks-kvm-vps-deals-from-69-yr-nvme-ipv4-64-new-york-dallas-amsterdam",
-        "summary": "常规帖 · $69/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-      },
-      {
-        "id": "leb:leb-black-friday-pomelohost-has-great-deals-on-vps-systems-in-boca-raton-florida",
-        "provider": "PomeloHost has Great",
-        "title": "[BLACK FRIDAY] PomeloHost has Great Deals on VPS Systems in Boca Raton, Florida! 8 GB for $5/Month, 16 GB for $8/Month!",
-        "url": "https://lowendbox.com/blog/black-friday-pomelohost-has-great-deals-on-vps-systems-in-boca-raton-florida/",
-        "summary": "黑五 · $5/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        "id": "let:224006",
+        "provider": "Clouvider BF/CM",
+        "title": "Clouvider BF/CM | VPS from £3.15/mo (~$4.13) recurring | 2x traffic | Dedicated from £64/mo (~$84)",
+        "url": "https://lowendtalk.com/discussion/224006/clouvider-bf-cm-vps-from-3-15-mo-4-13-recurring-2x-traffic-dedicated-from-64-mo-84",
+        "summary": "黑五 · £3.15/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
       }
     ],
     "restored": [],
     "expired": []
   },
   "update_history": [
+    {
+      "generated_at": "2026-12-08T21:01:37+00:00",
+      "baseline": false,
+      "added": [
+        {
+          "id": "let:224737",
+          "provider": "NYC Location",
+          "title": "NYC Location | Ryzen 9000 NVMe VPS | 50% OFF SALE | 2GB @ $4/mo | 4GB @ $8/mo | Unmetered Bandwidth",
+          "url": "https://lowendtalk.com/discussion/224737/nyc-location-ryzen-9000-nvme-vps-50-off-sale-2gb-4-mo-4gb-8-mo-unmetered-bandwidth",
+          "summary": "常规促销 · $4/月 · 帖文报价，未与配置绑定 · 待确认"
+        }
+      ],
+      "changed": [
+        {
+          "id": "let:224384",
+          "provider": "Servitro",
+          "title": "$12/Year EPYC VPS in Frankfurt + $100 Christmas Giveaway (10 Winners) – Servitro",
+          "url": "https://lowendtalk.com/discussion/224384/12-year-epyc-vps-in-frankfurt-100-christmas-giveaway-10-winners-servitro",
+          "summary": "节日促销 · $12/年 · 帖文报价，未与配置绑定 · 待确认",
+          "changes": {
+            "库存": {
+              "before": "ON_SALE",
+              "after": "UNVERIFIED"
+            }
+          }
+        }
+      ],
+      "missing": [
+        {
+          "id": "let:224006",
+          "provider": "Clouvider BF/CM",
+          "title": "Clouvider BF/CM | VPS from £3.15/mo (~$4.13) recurring | 2x traffic | Dedicated from £64/mo (~$84)",
+          "url": "https://lowendtalk.com/discussion/224006/clouvider-bf-cm-vps-from-3-15-mo-4-13-recurring-2x-traffic-dedicated-from-64-mo-84",
+          "summary": "黑五 · £3.15/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        }
+      ],
+      "restored": [],
+      "expired": []
+    },
     {
       "generated_at": "2026-12-08T13:39:05+00:00",
       "baseline": false,
@@ -31735,103 +31848,7 @@
           "reason": "超出保留窗口；不代表确认停售"
         }
       ]
-    },
-    {
-      "generated_at": "2026-11-08T21:01:41+00:00",
-      "baseline": false,
-      "added": [
-        {
-          "id": "let:223070",
-          "provider": "MailBig",
-          "title": "MailBig - $5.09/yr for 20 Mailboxes - Diwali Sale - Private Email",
-          "url": "https://lowendtalk.com/discussion/223070/mailbig-5-09-yr-for-20-mailboxes-diwali-sale-private-email",
-          "summary": "常规促销 · $5.09/年 · 帖文报价，未与配置绑定 · 待确认"
-        },
-        {
-          "id": "let:223081",
-          "provider": "KhanWebHost",
-          "title": "KhanWebHost | Brings Exclusive Deals| NZ,SE,SG,JP,TR,IN,USA,UK,CA,SA,HK,SE,NL,DE & FR",
-          "url": "https://lowendtalk.com/discussion/223081/khanwebhost-brings-exclusive-deals-nz-se-sg-jp-tr-in-usa-uk-ca-sa-hk-se-nl-de-fr",
-          "summary": "常规帖 · $5.5/年 · 帖文报价，未与配置绑定 · 待确认"
-        },
-        {
-          "id": "let:223062",
-          "provider": "NetDynamics24",
-          "title": "[NetDynamics LLC Crazy Sales] Dedicated Storage Servers 24 TB up to 168 TB from $42/mo",
-          "url": "https://lowendtalk.com/discussion/223062/netdynamics-llc-crazy-sales-dedicated-storage-servers-24-tb-up-to-168-tb-from-42-mo",
-          "summary": "黑五 · $42/月 · 帖文报价，未与配置绑定 · 待确认"
-        },
-        {
-          "id": "let:223058",
-          "provider": "XeniaHosting.com",
-          "title": "XeniaHosting.com | Optimized Network | New Guarantees | VPS up to 25G | IT",
-          "url": "https://lowendtalk.com/discussion/223058/xeniahosting-com-optimized-network-new-guarantees-vps-up-to-25g-it",
-          "summary": "常规促销 · 到商家查价 · 价格周期待核对 · 待确认"
-        },
-        {
-          "id": "let:221719",
-          "provider": "metricservers.co.uk",
-          "title": "West Midlands | Dedicated Servers | KVM | GPU | Colocation",
-          "url": "https://lowendtalk.com/discussion/221719/west-midlands-dedicated-servers-kvm-gpu-colocation",
-          "summary": "常规促销 · £4/月 · 帖文报价，未与配置绑定 · 待确认(较旧)"
-        }
-      ],
-      "changed": [
-        {
-          "id": "let:222157",
-          "provider": "nolimitcloud.eu",
-          "title": "NolimitHost Budget Sale│Offers from €12.99/year! | NVMe KVM VPS | Freebie | DE",
-          "url": "https://lowendtalk.com/discussion/222157/nolimithost-budget-sale-offers-from-12-99-year-nvme-kvm-vps-freebie-de",
-          "summary": "常规促销 · €12.99/年 · 帖文报价，未与配置绑定 · 售罄",
-          "changes": {
-            "库存": {
-              "before": "UNVERIFIED",
-              "after": "SOLD_OUT"
-            }
-          }
-        }
-      ],
-      "missing": [
-        {
-          "id": "let:222571",
-          "provider": "reliablesite.net",
-          "title": "Our Hardware. Our Network. Our Platform. | Dedicated Servers from $49/mo.",
-          "url": "https://lowendtalk.com/discussion/222571/our-hardware-our-network-our-platform-dedicated-servers-from-49-mo",
-          "summary": "上新/回归 · $49/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:221961",
-          "provider": "VM6",
-          "title": "Only 6: UK Ryzen 5900X 4GB/100GB NVMe £6/mo | 9950X from £6 | Gold 6230 from £1.75 | Win £50 credit!",
-          "url": "https://lowendtalk.com/discussion/221961/only-6-uk-ryzen-5900x-4gb-100gb-nvme-6-mo-9950x-from-6-gold-6230-from-1-75-win-50-credit",
-          "summary": "常规帖 · £6/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:222569",
-          "provider": "INET.WS",
-          "title": "INET.WS – KVM VPS | 14 locations USA/CA/EU | from $3/mo | 25% off 3 months | Paris NEW",
-          "url": "https://lowendtalk.com/discussion/222569/inet-ws-kvm-vps-14-locations-usa-ca-eu-from-3-mo-25-off-3-months-paris-new",
-          "summary": "常规促销 · $3/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:221980",
-          "provider": "商家待核实",
-          "title": "[UK] INTEL | SSD | RDNS | Arbor Anti DDOS | IPv4 & IPv6 /64 | UNMETERED BW",
-          "url": "https://lowendtalk.com/discussion/221980/uk-intel-ssd-rdns-arbor-anti-ddos-ipv4-ipv6-64-unmetered-bw",
-          "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
-        }
-      ],
-      "restored": [
-        {
-          "id": "let:221896",
-          "provider": "onlyservers.com",
-          "title": "25G Unmetered 30% lifetime discount - Dedicated Servers",
-          "url": "https://lowendtalk.com/discussion/221896/25g-unmetered-30-lifetime-discount-dedicated-servers",
-          "summary": "常规促销 · $150.5/月 · 帖文报价，未与配置绑定 · 售罄"
-        }
-      ],
-      "expired": []
     }
   ],
-  "last_change_at": "2026-12-08T13:39:05+00:00"
+  "last_change_at": "2026-12-08T21:01:37+00:00"
 }
