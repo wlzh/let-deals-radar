@@ -1,40 +1,10 @@
 {
   "latest": {
-    "generated_at": "2026-12-13T22:41:52+00:00",
+    "generated_at": "2026-12-13T22:47:12+00:00",
     "baseline": false,
-    "added": [
-      {
-        "id": "let:225004",
-        "provider": "VM6",
-        "title": "VM6 Winter VPS Sale | EPYC 7642 | Ryzen 9950X | Virtfusion | Snapshot Backs | Anti DDoS from £2/m",
-        "url": "https://lowendtalk.com/discussion/225004/vm6-winter-vps-sale-epyc-7642-ryzen-9950x-virtfusion-snapshot-backs-anti-ddos-from-2-m",
-        "summary": "常规促销 · 到商家查价 · 价格周期待核对 · 待确认"
-      }
-    ],
-    "changed": [
-      {
-        "id": "let:223241",
-        "provider": "Netzdachs",
-        "title": "[Netzdachs] DE Dedicated Servers from 49.99 €/mo | Instant Ryzen 7700 & 7800X3D | 1 Gbps | No Setup",
-        "url": "https://lowendtalk.com/discussion/223241/netzdachs-de-dedicated-servers-from-49-99-mo-instant-ryzen-7700-7800x3d-1-gbps-no-setup",
-        "summary": "常规帖 · €49.99/月 · 帖文报价，未与配置绑定 · 待确认(较旧)",
-        "changes": {
-          "库存": {
-            "before": "UNVERIFIED",
-            "after": "UNVERIFIED_STALE"
-          }
-        }
-      }
-    ],
-    "missing": [
-      {
-        "id": "let:223934",
-        "provider": "商家待核实",
-        "title": "[NL] Black Friday || Ryzen 9950X • NVME • SSD • Storage VPS | Web/Reseller | UNMETERED up to 10Gbps",
-        "url": "https://lowendtalk.com/discussion/223934/nl-black-friday-ryzen-9950x-nvme-ssd-storage-vps-web-reseller-unmetered-up-to-10gbps",
-        "summary": "黑五 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
-      }
-    ],
+    "added": [],
+    "changed": [],
+    "missing": [],
     "restored": [],
     "expired": []
   },
