@@ -347,12 +347,13 @@ def test_header_links_rendered(tmp_path):
     assert 'rel="noopener"' in html
 
 
-def test_header_telegram_channel_precedes_blog():
+def test_header_wechat_group_precedes_telegram_channel():
     links = render.config.HEADER_LINKS
-    assert links[0] == ("📢 TG频道", "https://t.me/tgmShareAI")
-    assert links[1] == ("📖 博客", "https://869hr.uk/")
+    assert links[0] == ("💬 微信群", "https://qr.869hr.uk/aitech")
+    assert links[1] == ("📢 TG频道", "https://t.me/tgmShareAI")
+    assert links[2] == ("📖 博客", "https://869hr.uk/")
     output = render._header_links_html()
-    assert output.index("TG频道") < output.index("博客")
+    assert output.index("微信群") < output.index("TG频道") < output.index("博客")
 
 
 def test_header_links_empty_is_safe(tmp_path):
