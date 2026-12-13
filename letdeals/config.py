@@ -68,7 +68,7 @@ TITLE_KEYWORDS = _env(
 # 例：https://deals.example.com  （末尾不要带 /）
 SITE_URL = _env("LDR_SITE_URL", "").rstrip("/")
 SITE_FOOTER = (
-    "大坝家族站点：<a href='https://869hr.uk/'>📖 技术博客</a> · <a href='https://doc.869hr.uk/'>📚 资源收集站</a> · <a href='https://t.me/tgmShareAI'>📢 TG频道</a>"
+    "大坝家族站点：<a href='https://869hr.uk/'>📖 技术博客</a> · <a href='https://doc.869hr.uk/'>📚 资源收集站</a> · <a href='https://t.me/tgmShareAI'>📢 TG频道</a> · <a href='https://qr.869hr.uk/aitech'>💬 微信群</a>"
 )  # 站点矩阵固定页脚，不受部署环境变量覆盖
 
 # 页头的附加链接，格式 "名称|地址"，多项用逗号分隔。
@@ -77,7 +77,8 @@ SITE_FOOTER = (
 HEADER_LINKS_RAW = (
     "📢 TG频道|https://t.me/tgmShareAI,"
     " 📖 博客|https://869hr.uk/,"
-    " 📚 资源站|https://doc.869hr.uk/"
+    " 📚 资源站|https://doc.869hr.uk/,"
+    " 💬 微信群|https://qr.869hr.uk/aitech"
 )  # 站点矩阵固定入口，不受部署环境变量覆盖
 
 
