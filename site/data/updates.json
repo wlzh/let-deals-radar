@@ -1,29 +1,12 @@
 {
   "latest": {
-    "generated_at": "2026-12-17T00:24:37+00:00",
+    "generated_at": "2026-12-17T00:50:25+00:00",
     "baseline": false,
     "added": [],
     "changed": [],
     "missing": [],
     "restored": [],
-    "expired": [
-      {
-        "id": "let:222415",
-        "provider": "Halloween VPS @ Frankfurt Equinix",
-        "title": "Halloween VPS @ Frankfurt Equinix | from €7.26/mo | IPv6 EPYC €31/year and more",
-        "url": "https://lowendtalk.com/discussion/222415/halloween-vps-frankfurt-equinix-from-7-26-mo-ipv6-epyc-31-year-and-more",
-        "summary": "节日促销 · €31/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-16T21:01:39+00:00 · 本轮未检出（非确认停售）",
-        "reason": "超出保留窗口；不代表确认停售"
-      },
-      {
-        "id": "let:222143",
-        "provider": "wlx.hk",
-        "title": "WLX HK Dedicated Servers Oct Promo | Ryzen 9955HX & EPYC · Instant Setup",
-        "url": "https://lowendtalk.com/discussion/222143/wlx-hk-dedicated-servers-oct-promo-ryzen-9955hx-epyc-instant-setup",
-        "summary": "常规促销 · $181.37/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-16T21:01:39+00:00 · 本轮未检出（非确认停售）",
-        "reason": "超出保留窗口；不代表确认停售"
-      }
-    ]
+    "expired": []
   },
   "history": [
     {
