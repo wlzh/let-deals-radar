@@ -1,16 +1,30 @@
 {
   "latest": {
-    "generated_at": "2026-12-17T00:50:25+00:00",
+    "generated_at": "2026-12-17T03:41:09+00:00",
     "baseline": false,
     "added": [],
-    "changed": [],
+    "changed": [
+      {
+        "id": "let:224796",
+        "provider": "tinydedi.com",
+        "title": "Micro Ryzen Servers $29.99/m*! - Spring (Houston) Texas!",
+        "url": "https://lowendtalk.com/discussion/224796/micro-ryzen-servers-29-99-m-spring-houston-texas",
+        "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 在售",
+        "changes": {
+          "库存": {
+            "before": "LIKELY_SOLD_OUT",
+            "after": "ON_SALE"
+          }
+        }
+      }
+    ],
     "missing": [],
     "restored": [],
     "expired": []
   },
   "history": [
     {
-      "generated_at": "2026-12-17T00:24:37+00:00",
+      "generated_at": "2026-12-17T03:41:09+00:00",
       "baseline": false,
       "added": [
         {
@@ -113,6 +127,19 @@
                 "Frankfurt",
                 "London"
               ]
+            }
+          }
+        },
+        {
+          "id": "let:224796",
+          "provider": "tinydedi.com",
+          "title": "Micro Ryzen Servers $29.99/m*! - Spring (Houston) Texas!",
+          "url": "https://lowendtalk.com/discussion/224796/micro-ryzen-servers-29-99-m-spring-houston-texas",
+          "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 在售",
+          "changes": {
+            "库存": {
+              "before": "LIKELY_SOLD_OUT",
+              "after": "ON_SALE"
             }
           }
         }
