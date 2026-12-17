@@ -1,151 +1,33 @@
 {
   "latest": {
-    "generated_at": "2026-12-16T21:01:23+00:00",
+    "generated_at": "2026-12-17T00:24:37+00:00",
     "baseline": false,
-    "added": [
-      {
-        "id": "let:225086",
-        "provider": "Christmas Offers",
-        "title": "[UK] Christmas Offers | VPS | Dedicated | Storage VPS | Unmetered | Est 2016",
-        "url": "https://lowendtalk.com/discussion/225086/uk-christmas-offers-vps-dedicated-storage-vps-unmetered-est-2016",
-        "summary": "节日促销 · 到商家查价 · 价格周期待核对 · 待确认"
-      },
-      {
-        "id": "let:225096",
-        "provider": "Tencent Cloud Lighthouse",
-        "title": "Tencent Cloud Lighthouse | Singapore 2 vCPU, 2 GB RAM VPS | US$35.40 first year with code",
-        "url": "https://lowendtalk.com/discussion/225096/tencent-cloud-lighthouse-singapore-2-vcpu-2-gb-ram-vps-us-35-40-first-year-with-code",
-        "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 待确认"
-      },
-      {
-        "id": "let:225117",
-        "provider": "Paradise Hosting",
-        "title": "Paradise Hosting | 64GB Dedicated from $74.99 | 10Gbps | 25% OFF Christmas Sale",
-        "url": "https://lowendtalk.com/discussion/225117/paradise-hosting-64gb-dedicated-from-74-99-10gbps-25-off-christmas-sale",
-        "summary": "节日促销 · 到商家查价 · 价格周期待核对 · 待确认"
-      }
-    ],
-    "changed": [
-      {
-        "id": "let:224500",
-        "provider": "MAM-JAHN",
-        "title": "MAM-JAHN | Frankfurt DE | EPYC KVM €32/yr ($37.76) | VPS 4GB €8.46/mo ($9.98) | code LET10 | own ASN",
-        "url": "https://lowendtalk.com/discussion/224500/mam-jahn-frankfurt-de-epyc-kvm-32-yr-37-76-vps-4gb-8-46-mo-9-98-code-let10-own-asn",
-        "summary": "常规帖 · €32/年 · 帖文报价，未与配置绑定 · 在售",
-        "changes": {
-          "库存": {
-            "before": "SOLD_OUT",
-            "after": "ON_SALE"
-          }
-        }
-      },
-      {
-        "id": "let:221949",
-        "provider": "Meet Arct Cloud",
-        "title": "Meet Arct Cloud | AMD EPYC KVM VPS from $3.89/mo | NVMe, IPv4 & Custom Control Panel",
-        "url": "https://lowendtalk.com/discussion/221949/meet-arct-cloud-amd-epyc-kvm-vps-from-3-89-mo-nvme-ipv4-custom-control-panel",
-        "summary": "常规帖 · $3.89/月 · 帖文报价，未与配置绑定 · 在售",
-        "changes": {
-          "配置": {
-            "before": "帖文提及：1–2 核 / 1–4 GB 内存 / 15–40 GB 存储",
-            "after": "查看原帖核对配置"
-          },
-          "库存": {
-            "before": "UNVERIFIED_STALE",
-            "after": "ON_SALE"
-          },
-          "优惠规则": {
-            "before": {
-              "recurring": true,
-              "introductory": false,
-              "rule_conflict": false,
-              "percent_max": 10,
-              "codes": [],
-              "extras": []
-            },
-            "after": {
-              "recurring": false,
-              "introductory": false,
-              "rule_conflict": false,
-              "percent_max": null,
-              "codes": [],
-              "extras": []
-            }
-          },
-          "帖文报价列表": {
-            "before": [
-              {
-                "amount": 3.89,
-                "currency": "$",
-                "cycle": "month"
-              },
-              {
-                "amount": 7.99,
-                "currency": "$",
-                "cycle": "month"
-              }
-            ],
-            "after": [
-              {
-                "amount": 3.89,
-                "currency": "$",
-                "cycle": "month"
-              }
-            ]
-          },
-          "机房地区": {
-            "before": [
-              "Frankfurt",
-              "London",
-              "Milan"
-            ],
-            "after": [
-              "Frankfurt",
-              "London"
-            ]
-          }
-        }
-      }
-    ],
-    "missing": [
-      {
-        "id": "let:222738",
-        "provider": "Servitro",
-        "title": "Frankfurt VPS at $12/Year + $50 Giveaway – Another Servitro LET Deal!",
-        "url": "https://lowendtalk.com/discussion/222738/frankfurt-vps-at-12-year-50-giveaway-another-servitro-let-deal",
-        "summary": "常规促销 · $12/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-      },
-      {
-        "id": "leb:leb-cyber-monday-hostnamaste-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram",
-        "provider": "HostNamaste Cyber Monday 2026",
-        "title": "[CYBER MONDAY] HostNamaste Cyber Monday 2026 – KVM VPS from $14.99/YEAR + PERMANENT FREE 1GB RAM!",
-        "url": "https://lowendbox.com/blog/cyber-monday-hostnamaste-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram/",
-        "summary": "黑五 · $14.99/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-      }
-    ],
-    "restored": [
-      {
-        "id": "let:221949",
-        "provider": "Meet Arct Cloud",
-        "title": "Meet Arct Cloud | AMD EPYC KVM VPS from $3.89/mo | NVMe, IPv4 & Custom Control Panel",
-        "url": "https://lowendtalk.com/discussion/221949/meet-arct-cloud-amd-epyc-kvm-vps-from-3-89-mo-nvme-ipv4-custom-control-panel",
-        "summary": "常规帖 · $3.89/月 · 帖文报价，未与配置绑定 · 在售"
-      }
-    ],
+    "added": [],
+    "changed": [],
+    "missing": [],
+    "restored": [],
     "expired": [
       {
-        "id": "let:221165",
-        "provider": "SoftShellWeb",
-        "title": "[SoftShellWeb] From $9.95/yr - NVMe · 10 Gbps · DDoS Protection · 2× bandwidth",
-        "url": "https://lowendtalk.com/discussion/221165/softshellweb-from-9-95-yr-nvme-10-gbps-ddos-protection-2-bandwidth",
-        "summary": "常规帖 · $9.95/年 · 帖文报价，未与配置绑定 · 待确认(较旧)",
+        "id": "let:222415",
+        "provider": "Halloween VPS @ Frankfurt Equinix",
+        "title": "Halloween VPS @ Frankfurt Equinix | from €7.26/mo | IPv6 EPYC €31/year and more",
+        "url": "https://lowendtalk.com/discussion/222415/halloween-vps-frankfurt-equinix-from-7-26-mo-ipv6-epyc-31-year-and-more",
+        "summary": "节日促销 · €31/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-16T21:01:39+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "let:222143",
+        "provider": "wlx.hk",
+        "title": "WLX HK Dedicated Servers Oct Promo | Ryzen 9955HX & EPYC · Instant Setup",
+        "url": "https://lowendtalk.com/discussion/222143/wlx-hk-dedicated-servers-oct-promo-ryzen-9955hx-epyc-instant-setup",
+        "summary": "常规促销 · $181.37/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-16T21:01:39+00:00 · 本轮未检出（非确认停售）",
         "reason": "超出保留窗口；不代表确认停售"
       }
     ]
   },
   "history": [
     {
-      "generated_at": "2026-12-16T21:01:23+00:00",
+      "generated_at": "2026-12-17T00:24:37+00:00",
       "baseline": false,
       "added": [
         {
@@ -284,6 +166,22 @@
           "title": "[SoftShellWeb] From $9.95/yr - NVMe · 10 Gbps · DDoS Protection · 2× bandwidth",
           "url": "https://lowendtalk.com/discussion/221165/softshellweb-from-9-95-yr-nvme-10-gbps-ddos-protection-2-bandwidth",
           "summary": "常规帖 · $9.95/年 · 帖文报价，未与配置绑定 · 待确认(较旧)",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "let:222415",
+          "provider": "Halloween VPS @ Frankfurt Equinix",
+          "title": "Halloween VPS @ Frankfurt Equinix | from €7.26/mo | IPv6 EPYC €31/year and more",
+          "url": "https://lowendtalk.com/discussion/222415/halloween-vps-frankfurt-equinix-from-7-26-mo-ipv6-epyc-31-year-and-more",
+          "summary": "节日促销 · €31/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-16T21:01:39+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "let:222143",
+          "provider": "wlx.hk",
+          "title": "WLX HK Dedicated Servers Oct Promo | Ryzen 9955HX & EPYC · Instant Setup",
+          "url": "https://lowendtalk.com/discussion/222143/wlx-hk-dedicated-servers-oct-promo-ryzen-9955hx-epyc-instant-setup",
+          "summary": "常规促销 · $181.37/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-16T21:01:39+00:00 · 本轮未检出（非确认停售）",
           "reason": "超出保留窗口；不代表确认停售"
         }
       ]
