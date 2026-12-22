@@ -359,10 +359,15 @@ def _updates_html(payload):
 
 
 def _affiliate_shortcuts_html():
+    # 2026-12-22 用户定：按钮只放续费也返佣（lifetime recurring）且比例高的商家；
+    # Nodemach 落地机移出按钮（商家目录与推广参数保留）。
+    # 搬瓦工 22% 终身循环、RackNerd VPS 15% 终身循环、GreenCloud 10%–15% 续费循环。
     links = []
     for name, url in (("丽萨主机", "https://lisahost.com/"),
                       ("DMIT 套餐", "https://www.dmit.io/"),
-                      ("Nodemach 落地机", "https://www.nodemach.com/welcome")):
+                      ("搬瓦工", "https://bandwagonhost.com/"),
+                      ("RackNerd 年付", "https://racknerd.com/"),
+                      ("GreenCloud", "https://greencloudvps.com/billing/aff.php")):
         target = safe_url(affiliate.rewrite(url))
         if target:
             links.append('<a class="purchase" href="%s" target="_blank" rel="noopener nofollow sponsored">%s</a>' %

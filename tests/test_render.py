@@ -161,15 +161,17 @@ def test_affiliate_shortcuts_use_selected_merchants_in_order(monkeypatch):
     expected = [
         ("丽萨主机", "https://lisahost.com/aff.php?aff=9424"),
         ("DMIT 套餐", "https://www.dmit.io/aff.php?aff=21728"),
-        ("Nodemach 落地机", "https://www.nodemach.com/welcome?vcd=61a4aae4"),
+        ("搬瓦工", "https://bandwagonhost.com/aff.php?aff=84775"),
+        ("RackNerd 年付", "https://my.racknerd.com/aff.php?aff=15809"),
+        ("GreenCloud", "https://greencloudvps.com/billing/aff.php?aff=10419"),
     ]
-    assert output.count('<a class="purchase"') == 3
+    assert output.count('<a class="purchase"') == 5
     positions = []
     for name, url in expected:
         assert f'href="{url}"' in output
         positions.append(output.index(f'>{name}</a>'))
     assert positions == sorted(positions)
-    assert "RackNerd" not in output
+    assert "Nodemach" not in output
     assert "DeluxHost" not in output
 
 
