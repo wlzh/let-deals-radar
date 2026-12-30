@@ -1,112 +1,547 @@
 {
   "latest": {
-    "generated_at": "2026-12-29T21:01:31+00:00",
+    "generated_at": "2026-12-30T21:01:49+00:00",
     "baseline": false,
     "added": [
       {
-        "id": "let:225679",
-        "provider": "KhanWebHost",
-        "title": "KhanWebHost | Christmas & New Year 2027: Mega Deals from $5/Year",
-        "url": "https://lowendtalk.com/discussion/225679/khanwebhost-christmas-new-year-2027-mega-deals-from-5-year",
-        "summary": "节日促销 · $5/年 · 帖文报价，未与配置绑定 · 待确认"
-      },
-      {
-        "id": "let:225678",
-        "provider": "rustelekom",
-        "title": "★ RoboVPS® offers: Full h/w KVM VPS, AMD Ryzen 9 9950X based plans; Russia, USA, Europe locations ★",
-        "url": "https://lowendtalk.com/discussion/225678/robovps-offers-full-h-w-kvm-vps-amd-ryzen-9-9950x-based-plans-russia-usa-europe-locations",
+        "id": "let:225742",
+        "provider": "Tencent Cloud VPS",
+        "title": "[SG/JP] Tencent Cloud VPS | New users: 2GB $10.08, 4GB $28.80 first year | $35 off $70+",
+        "url": "https://lowendtalk.com/discussion/225742/sg-jp-tencent-cloud-vps-new-users-2gb-10-08-4gb-28-80-first-year-35-off-70",
         "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 待确认"
       },
       {
-        "id": "let:225698",
-        "provider": "VM6 UK VPS",
-        "title": "VM6 UK VPS | From £1.75/m | Gold 6230 | EPYC 7642 | Ryzen 9950X | VirtFusion | Snapshot Backups",
-        "url": "https://lowendtalk.com/discussion/225698/vm6-uk-vps-from-1-75-m-gold-6230-epyc-7642-ryzen-9950x-virtfusion-snapshot-backups",
-        "summary": "节日促销 · 到商家查价 · 价格周期待核对 · 在售"
+        "id": "let:225720",
+        "provider": "worldbus",
+        "title": "[WORLDBUS] .GE $8.99 | .COM.GE & more $4.49 for the first year | Free DNSSEC & WHOIS Privacy",
+        "url": "https://lowendtalk.com/discussion/225720/worldbus-ge-8-99-com-ge-more-4-49-for-the-first-year-free-dnssec-whois-privacy",
+        "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 待确认"
       }
     ],
     "changed": [
       {
-        "id": "let:223853",
-        "provider": "ServerHost Black Friday",
-        "title": "ServerHost Black Friday | $7/yr Linux VPS | $19.99/yr Ryzen/i9 | $1000+ in Prizes",
-        "url": "https://lowendtalk.com/discussion/223853/serverhost-black-friday-7-yr-linux-vps-19-99-yr-ryzen-i9-1000-in-prizes",
-        "summary": "黑五 · $7/年 · 帖文报价，未与配置绑定 · 待确认(较旧)",
+        "id": "let:222926",
+        "provider": "D4Networks",
+        "title": "D4 Networks Dedicated Deals | Dallas 2x Platinum 8173M, 128 GB, 10 Gbps | 175 USD/mo, no setup",
+        "url": "https://lowendtalk.com/discussion/222926/d4-networks-dedicated-deals-dallas-2x-platinum-8173m-128-gb-10-gbps-175-usd-mo-no-setup",
+        "summary": "常规帖 · $175/月 · 帖文报价，未与配置绑定 · 在售",
         "changes": {
+          "配置": {
+            "before": "帖文提及：56 核 / 1966.08 GB 存储",
+            "after": "帖文提及：56 核"
+          },
           "库存": {
-            "before": "ON_SALE",
-            "after": "UNVERIFIED_STALE"
+            "before": "SOLD_OUT",
+            "after": "ON_SALE"
           }
         }
       },
       {
-        "id": "let:223952",
-        "provider": "PureVoltage",
-        "title": "[PureVoltage] BLACK FRIDAY ϟ WIN A MACBOOK NEO ϟ Dedicated from $60/mo ϟ 16GB VPS $75/yr",
-        "url": "https://lowendtalk.com/discussion/223952/purevoltage-black-friday-%CF%9F-win-a-macbook-neo-%CF%9F-dedicated-from-60-mo-%CF%9F-16gb-vps-75-yr",
-        "summary": "黑五 · $75/年 · 帖文报价，未与配置绑定 · 补货中",
-        "changes": {
-          "库存": {
-            "before": "UNVERIFIED_STALE",
-            "after": "RESTOCKING"
-          }
-        }
-      },
-      {
-        "id": "let:224047",
-        "provider": "NameCrane",
-        "title": "NameCrane Crates Have Set Sail! SCP/FTP/Rsync/Borg/Restic/WebDAV Storage starting at $75 LIFETIME!",
-        "url": "https://lowendtalk.com/discussion/224047/namecrane-crates-have-set-sail-scp-ftp-rsync-borg-restic-webdav-storage-starting-at-75-lifetime",
-        "summary": "黑五 · 到商家查价 · 价格周期待核对 · 待确认(较旧)",
+        "id": "let:225555",
+        "provider": "EnderHost",
+        "title": "[CHRISTMAS SALE] EnderHost | NY KVM VPS | 4GB $29.38/YR | 59.2% OFF Recurring | FREE Offsite Backups",
+        "url": "https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups",
+        "summary": "黑五 · $29.38/年 · 帖文报价，未与配置绑定 · 售罄",
         "changes": {
           "库存": {
             "before": "UNVERIFIED",
-            "after": "UNVERIFIED_STALE"
+            "after": "SOLD_OUT"
+          }
+        }
+      },
+      {
+        "id": "let:221896",
+        "provider": "25G Unmetered 30% lifetime discount",
+        "title": "25G Unmetered 30% lifetime discount - Dedicated Servers",
+        "url": "https://lowendtalk.com/discussion/221896/25g-unmetered-30-lifetime-discount-dedicated-servers",
+        "summary": "常规促销 · 到商家查价 · 价格周期待核对 · 疑似售罄",
+        "changes": {
+          "报价": {
+            "before": "$150.5/月",
+            "after": "到商家查价"
+          },
+          "配置": {
+            "before": "帖文提及：96–384 GB 内存",
+            "after": "查看原帖核对配置"
+          },
+          "库存": {
+            "before": "SOLD_OUT",
+            "after": "LIKELY_SOLD_OUT"
+          },
+          "帖文报价列表": {
+            "before": [
+              {
+                "amount": 150.5,
+                "currency": "$",
+                "cycle": "month"
+              },
+              {
+                "amount": 296.1,
+                "currency": "$",
+                "cycle": "month"
+              },
+              {
+                "amount": 304.85,
+                "currency": "$",
+                "cycle": "month"
+              },
+              {
+                "amount": 399.0,
+                "currency": "$",
+                "cycle": "month"
+              }
+            ],
+            "after": []
           }
         }
       }
     ],
     "missing": [
       {
-        "id": "let:223243",
-        "provider": "Pre-BF Frankfurt EPYC KVM",
-        "title": "[Prepaid-Host] Pre-BF Frankfurt EPYC KVM | 8GB €58.80/yr | 16GB €7.99/mo",
-        "url": "https://lowendtalk.com/discussion/223243/prepaid-host-pre-bf-frankfurt-epyc-kvm-8gb-58-80-yr-16gb-7-99-mo",
-        "summary": "常规帖 · €58.8/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        "id": "let:224988",
+        "provider": "NAT VPS",
+        "title": "NAT VPS - Spain -20 Ports + SSH | Port Mapping | 30+ Apps & 10 OS | $11/Year Giveaway - Dewlance",
+        "url": "https://lowendtalk.com/discussion/224988/nat-vps-spain-20-ports-ssh-port-mapping-30-apps-10-os-11-year-giveaway-dewlance",
+        "summary": "常规帖 · $11/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
       },
+      {
+        "id": "let:224796",
+        "provider": "tinydedi.com",
+        "title": "Micro Ryzen Servers $29.99/m*! - Spring (Houston) Texas!",
+        "url": "https://lowendtalk.com/discussion/224796/micro-ryzen-servers-29-99-m-spring-houston-texas",
+        "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
+      },
+      {
+        "id": "let:222883",
+        "provider": "DeluxHost.net",
+        "title": "DeluxHost.net | Pre-Black Friday | X Series back from €6/yr | Storage VPS & Storage Boxes! | NL",
+        "url": "https://lowendtalk.com/discussion/222883/deluxhost-net-pre-black-friday-x-series-back-from-6-yr-storage-vps-storage-boxes-nl",
+        "summary": "黑五 · €6/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+      },
+      {
+        "id": "let:225041",
+        "provider": "SysLock Agent",
+        "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
+        "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
+        "summary": "常规帖 · $0/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+      },
+      {
+        "id": "leb:leb-dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany",
+        "provider": "dataforest.net",
+        "title": "Dataforest has GPU Hosting at Great Hourly Prices in Frankfurt, Germany!",
+        "url": "https://lowendbox.com/blog/dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany/",
+        "summary": "常规帖 · $20/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+      },
+      {
+        "id": "let:222878",
+        "provider": "LukeRhino",
+        "title": "HARDWARE SALE Supermicro AS-4124GQ-TNMI, 4x AMD Instinct MI250 128GB OAM GPU Server (73x available)",
+        "url": "https://lowendtalk.com/discussion/222878/hardware-sale-supermicro-as-4124gq-tnmi-4x-amd-instinct-mi250-128gb-oam-gpu-server-73x-available",
+        "summary": "常规促销 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
+      }
+    ],
+    "restored": [
       {
         "id": "let:223872",
         "provider": "CometVPS Black Friday 2026",
         "title": "CometVPS Black Friday 2026 - KVM VPS from $12.99/YR | Dedicated Servers from $99.99/YR",
         "url": "https://lowendtalk.com/discussion/223872/cometvps-black-friday-2026-kvm-vps-from-12-99-yr-dedicated-servers-from-99-99-yr",
-        "summary": "黑五 · $12.99/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        "summary": "黑五 · $12.99/年 · 帖文报价，未与配置绑定 · 待确认(较旧)"
       },
       {
-        "id": "let:224808",
-        "provider": "enderhost",
-        "title": "[BLACK FRIDAY FLASH SALE RETURNS] EnderHost | NY KVM VPS from $30.60/YR | DOUBLE NVMe | Free BGP",
-        "url": "https://lowendtalk.com/discussion/224808/black-friday-flash-sale-returns-enderhost-ny-kvm-vps-from-30-60-yr-double-nvme-free-bgp",
-        "summary": "黑五 · $30.6/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        "id": "let:222926",
+        "provider": "D4Networks",
+        "title": "D4 Networks Dedicated Deals | Dallas 2x Platinum 8173M, 128 GB, 10 Gbps | 175 USD/mo, no setup",
+        "url": "https://lowendtalk.com/discussion/222926/d4-networks-dedicated-deals-dallas-2x-platinum-8173m-128-gb-10-gbps-175-usd-mo-no-setup",
+        "summary": "常规帖 · $175/月 · 帖文报价，未与配置绑定 · 在售"
       },
       {
-        "id": "let:223815",
-        "provider": "hostnamaste",
-        "title": "HostNamaste Black Friday & Cyber Monday 2026 – KVM VPS from $14.99/YEAR + FREE 1GB RAM + FREE VPS",
-        "url": "https://lowendtalk.com/discussion/223815/hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-free-1gb-ram-free-vps",
-        "summary": "黑五 · $14.99/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-      },
-      {
-        "id": "let:225117",
-        "provider": "Paradise Hosting",
-        "title": "Paradise Hosting | 64GB Dedicated from $74.99 | 10Gbps | 25% OFF Christmas Sale",
-        "url": "https://lowendtalk.com/discussion/225117/paradise-hosting-64gb-dedicated-from-74-99-10gbps-25-off-christmas-sale",
-        "summary": "节日促销 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
+        "id": "let:221896",
+        "provider": "25G Unmetered 30% lifetime discount",
+        "title": "25G Unmetered 30% lifetime discount - Dedicated Servers",
+        "url": "https://lowendtalk.com/discussion/221896/25g-unmetered-30-lifetime-discount-dedicated-servers",
+        "summary": "常规促销 · 到商家查价 · 价格周期待核对 · 疑似售罄"
       }
     ],
-    "restored": [],
-    "expired": []
+    "expired": [
+      {
+        "id": "let:221924",
+        "provider": "SmokyHosts",
+        "title": "SmokyHosts - 10.10 Deal - 10GB VPS @ $10/month | 10 Locations",
+        "url": "https://lowendtalk.com/discussion/221924/smokyhosts-10-10-deal-10gb-vps-10-month-10-locations",
+        "summary": "常规促销 · $10/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-30T21:01:41+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "let:221869",
+        "provider": "orangevps.com",
+        "title": "VPS Promo 10.10 50% OFF - Claim your bonus vCPU, RAM, or Double Transfer Data!",
+        "url": "https://lowendtalk.com/discussion/221869/vps-promo-10-10-50-off-claim-your-bonus-vcpu-ram-or-double-transfer-data",
+        "summary": "常规促销 · $19.2/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-30T21:01:41+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "leb:leb-black-friday-cloudserver-has-dollar-a-month-vps-deals-in-la-and-ny-with-5tb-of-bandwidth",
+        "provider": "CloudServer Has Dollar-a-Month VPS",
+        "title": "[BLACK FRIDAY] CloudServer Has Dollar-a-Month VPS Deals in LA and NY! With 5TB of Bandwidth!",
+        "url": "https://lowendbox.com/blog/black-friday-cloudserver-has-dollar-a-month-vps-deals-in-la-and-ny-with-5tb-of-bandwidth/",
+        "summary": "黑五 · $11.99/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-30T21:01:41+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "let:222534",
+        "provider": "greencloudvps.com",
+        "title": "GreenCloud is Turning 13! | Exclusive Deals, Giveaways, Quizzes & Games!",
+        "url": "https://lowendtalk.com/discussion/222534/greencloud-is-turning-13-exclusive-deals-giveaways-quizzes-games",
+        "summary": "周年庆 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "let:222157",
+        "provider": "nolimitcloud.eu",
+        "title": "NolimitHost Budget Sale│Offers from €12.99/year! | NVMe KVM VPS | Freebie | DE",
+        "url": "https://lowendtalk.com/discussion/222157/nolimithost-budget-sale-offers-from-12-99-year-nvme-kvm-vps-freebie-de",
+        "summary": "常规促销 · €12.99/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "leb:leb-black-friday-flipperhost-has-cheap-vps-deals-in-atlanta-los-angeles-and-new-york",
+        "provider": "FlipperHost has Cheap VPS",
+        "title": "[BLACK FRIDAY] FlipperHost has Cheap VPS Deals in Atlanta, Los Angeles, and New York!",
+        "url": "https://lowendbox.com/blog/black-friday-flipperhost-has-cheap-vps-deals-in-atlanta-los-angeles-and-new-york/",
+        "summary": "黑五 · $39.99/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "leb:leb-black-friday-2gb-vps-for-18-48-per-year-clouviders-octopus-has-released-its-grip-on-fantastic-deals-in-10-cities-in-north-america-and-europe",
+        "provider": "clouvider.com",
+        "title": "[BLACK FRIDAY] 2GB VPS for £18.48 per YEAR! Clouvider’s Octopus has Released its Grip on Fantastic Deals in 10 Cities in North America and Europe!",
+        "url": "https://lowendbox.com/blog/black-friday-2gb-vps-for-18-48-per-year-clouviders-octopus-has-released-its-grip-on-fantastic-deals-in-10-cities-in-north-america-and-europe/",
+        "summary": "黑五 · £18.48/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "leb:leb-black-friday-the-venus-host-shared-hosting-done-right-great-deals-on-great-hosting",
+        "provider": "The Venus Host: Shared Hosting Done Righ",
+        "title": "[BLACK FRIDAY] The Venus Host: Shared Hosting Done Right – Great Deals on Great Hosting!",
+        "url": "https://lowendbox.com/blog/black-friday-the-venus-host-shared-hosting-done-right-great-deals-on-great-hosting/",
+        "summary": "黑五 · $23.4/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "leb:leb-black-friday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too",
+        "provider": "hostsailor.com",
+        "title": "[BLACK FRIDAY] Get a 1GB for Less Than $18/Year from HostSailor! Tons of Other Awesome Deals, Too!",
+        "url": "https://lowendbox.com/blog/black-friday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too/",
+        "summary": "黑五 · $18/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "leb:leb-black-friday-hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram",
+        "provider": "HostNamaste Black Friday 2026",
+        "title": "[BLACK FRIDAY] HostNamaste Black Friday 2026 – KVM VPS from $14.99/YEAR + PERMANENT FREE 1GB RAM!",
+        "url": "https://lowendbox.com/blog/black-friday-hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram/",
+        "summary": "黑五 · $14.99/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "leb:leb-black-friday-dollar-a-month-vps-offers-and-deeply-discounted-dedis-from-servitro",
+        "provider": "servitro.com",
+        "title": "[BLACK FRIDAY] Dollar-a-Month VPS Offers and Deeply Discounted Dedis from Servitro!",
+        "url": "https://lowendbox.com/blog/black-friday-dollar-a-month-vps-offers-and-deeply-discounted-dedis-from-servitro/",
+        "summary": "黑五 · $12/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "let:223494",
+        "provider": "LukeRhino",
+        "title": "HARDWARE SALE 11x Supermicro 4029GP-TVRT, 8x V100 16GB SXM2, 128GB VRAM per server",
+        "url": "https://lowendtalk.com/discussion/223494/hardware-sale-11x-supermicro-4029gp-tvrt-8x-v100-16gb-sxm2-128gb-vram-per-server",
+        "summary": "常规促销 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      },
+      {
+        "id": "let:223909",
+        "provider": "CubePath Black Friday 2026",
+        "title": "CubePath Black Friday 2026 | Double your first top-up + 3 months of free S3",
+        "url": "https://lowendtalk.com/discussion/223909/cubepath-black-friday-2026-double-your-first-top-up-3-months-of-free-s3",
+        "summary": "黑五 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+        "reason": "超出保留窗口；不代表确认停售"
+      }
+    ]
   },
   "history": [
+    {
+      "generated_at": "2026-12-30T21:01:49+00:00",
+      "baseline": false,
+      "added": [
+        {
+          "id": "let:225742",
+          "provider": "Tencent Cloud VPS",
+          "title": "[SG/JP] Tencent Cloud VPS | New users: 2GB $10.08, 4GB $28.80 first year | $35 off $70+",
+          "url": "https://lowendtalk.com/discussion/225742/sg-jp-tencent-cloud-vps-new-users-2gb-10-08-4gb-28-80-first-year-35-off-70",
+          "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 待确认"
+        },
+        {
+          "id": "let:225720",
+          "provider": "worldbus",
+          "title": "[WORLDBUS] .GE $8.99 | .COM.GE & more $4.49 for the first year | Free DNSSEC & WHOIS Privacy",
+          "url": "https://lowendtalk.com/discussion/225720/worldbus-ge-8-99-com-ge-more-4-49-for-the-first-year-free-dnssec-whois-privacy",
+          "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 待确认"
+        }
+      ],
+      "changed": [
+        {
+          "id": "let:222926",
+          "provider": "D4Networks",
+          "title": "D4 Networks Dedicated Deals | Dallas 2x Platinum 8173M, 128 GB, 10 Gbps | 175 USD/mo, no setup",
+          "url": "https://lowendtalk.com/discussion/222926/d4-networks-dedicated-deals-dallas-2x-platinum-8173m-128-gb-10-gbps-175-usd-mo-no-setup",
+          "summary": "常规帖 · $175/月 · 帖文报价，未与配置绑定 · 在售",
+          "changes": {
+            "配置": {
+              "before": "帖文提及：56 核 / 1966.08 GB 存储",
+              "after": "帖文提及：56 核"
+            },
+            "库存": {
+              "before": "SOLD_OUT",
+              "after": "ON_SALE"
+            }
+          }
+        },
+        {
+          "id": "let:225555",
+          "provider": "EnderHost",
+          "title": "[CHRISTMAS SALE] EnderHost | NY KVM VPS | 4GB $29.38/YR | 59.2% OFF Recurring | FREE Offsite Backups",
+          "url": "https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups",
+          "summary": "黑五 · $29.38/年 · 帖文报价，未与配置绑定 · 售罄",
+          "changes": {
+            "库存": {
+              "before": "UNVERIFIED",
+              "after": "SOLD_OUT"
+            }
+          }
+        },
+        {
+          "id": "let:221896",
+          "provider": "25G Unmetered 30% lifetime discount",
+          "title": "25G Unmetered 30% lifetime discount - Dedicated Servers",
+          "url": "https://lowendtalk.com/discussion/221896/25g-unmetered-30-lifetime-discount-dedicated-servers",
+          "summary": "常规促销 · 到商家查价 · 价格周期待核对 · 疑似售罄",
+          "changes": {
+            "报价": {
+              "before": "$150.5/月",
+              "after": "到商家查价"
+            },
+            "配置": {
+              "before": "帖文提及：96–384 GB 内存",
+              "after": "查看原帖核对配置"
+            },
+            "库存": {
+              "before": "SOLD_OUT",
+              "after": "LIKELY_SOLD_OUT"
+            },
+            "帖文报价列表": {
+              "before": [
+                {
+                  "amount": 150.5,
+                  "currency": "$",
+                  "cycle": "month"
+                },
+                {
+                  "amount": 296.1,
+                  "currency": "$",
+                  "cycle": "month"
+                },
+                {
+                  "amount": 304.85,
+                  "currency": "$",
+                  "cycle": "month"
+                },
+                {
+                  "amount": 399.0,
+                  "currency": "$",
+                  "cycle": "month"
+                }
+              ],
+              "after": []
+            }
+          }
+        }
+      ],
+      "missing": [
+        {
+          "id": "let:224988",
+          "provider": "NAT VPS",
+          "title": "NAT VPS - Spain -20 Ports + SSH | Port Mapping | 30+ Apps & 10 OS | $11/Year Giveaway - Dewlance",
+          "url": "https://lowendtalk.com/discussion/224988/nat-vps-spain-20-ports-ssh-port-mapping-30-apps-10-os-11-year-giveaway-dewlance",
+          "summary": "常规帖 · $11/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        },
+        {
+          "id": "let:224796",
+          "provider": "tinydedi.com",
+          "title": "Micro Ryzen Servers $29.99/m*! - Spring (Houston) Texas!",
+          "url": "https://lowendtalk.com/discussion/224796/micro-ryzen-servers-29-99-m-spring-houston-texas",
+          "summary": "常规帖 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
+        },
+        {
+          "id": "let:222883",
+          "provider": "DeluxHost.net",
+          "title": "DeluxHost.net | Pre-Black Friday | X Series back from €6/yr | Storage VPS & Storage Boxes! | NL",
+          "url": "https://lowendtalk.com/discussion/222883/deluxhost-net-pre-black-friday-x-series-back-from-6-yr-storage-vps-storage-boxes-nl",
+          "summary": "黑五 · €6/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        },
+        {
+          "id": "let:225041",
+          "provider": "SysLock Agent",
+          "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
+          "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
+          "summary": "常规帖 · $0/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        },
+        {
+          "id": "leb:leb-dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany",
+          "provider": "dataforest.net",
+          "title": "Dataforest has GPU Hosting at Great Hourly Prices in Frankfurt, Germany!",
+          "url": "https://lowendbox.com/blog/dataforest-has-gpu-hosting-at-great-hourly-prices-in-frankfurt-germany/",
+          "summary": "常规帖 · $20/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
+        },
+        {
+          "id": "let:222878",
+          "provider": "LukeRhino",
+          "title": "HARDWARE SALE Supermicro AS-4124GQ-TNMI, 4x AMD Instinct MI250 128GB OAM GPU Server (73x available)",
+          "url": "https://lowendtalk.com/discussion/222878/hardware-sale-supermicro-as-4124gq-tnmi-4x-amd-instinct-mi250-128gb-oam-gpu-server-73x-available",
+          "summary": "常规促销 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
+        }
+      ],
+      "restored": [
+        {
+          "id": "let:223872",
+          "provider": "CometVPS Black Friday 2026",
+          "title": "CometVPS Black Friday 2026 - KVM VPS from $12.99/YR | Dedicated Servers from $99.99/YR",
+          "url": "https://lowendtalk.com/discussion/223872/cometvps-black-friday-2026-kvm-vps-from-12-99-yr-dedicated-servers-from-99-99-yr",
+          "summary": "黑五 · $12.99/年 · 帖文报价，未与配置绑定 · 待确认(较旧)"
+        },
+        {
+          "id": "let:222926",
+          "provider": "D4Networks",
+          "title": "D4 Networks Dedicated Deals | Dallas 2x Platinum 8173M, 128 GB, 10 Gbps | 175 USD/mo, no setup",
+          "url": "https://lowendtalk.com/discussion/222926/d4-networks-dedicated-deals-dallas-2x-platinum-8173m-128-gb-10-gbps-175-usd-mo-no-setup",
+          "summary": "常规帖 · $175/月 · 帖文报价，未与配置绑定 · 在售"
+        },
+        {
+          "id": "let:221896",
+          "provider": "25G Unmetered 30% lifetime discount",
+          "title": "25G Unmetered 30% lifetime discount - Dedicated Servers",
+          "url": "https://lowendtalk.com/discussion/221896/25g-unmetered-30-lifetime-discount-dedicated-servers",
+          "summary": "常规促销 · 到商家查价 · 价格周期待核对 · 疑似售罄"
+        }
+      ],
+      "expired": [
+        {
+          "id": "let:221924",
+          "provider": "SmokyHosts",
+          "title": "SmokyHosts - 10.10 Deal - 10GB VPS @ $10/month | 10 Locations",
+          "url": "https://lowendtalk.com/discussion/221924/smokyhosts-10-10-deal-10gb-vps-10-month-10-locations",
+          "summary": "常规促销 · $10/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-30T21:01:41+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "let:221869",
+          "provider": "orangevps.com",
+          "title": "VPS Promo 10.10 50% OFF - Claim your bonus vCPU, RAM, or Double Transfer Data!",
+          "url": "https://lowendtalk.com/discussion/221869/vps-promo-10-10-50-off-claim-your-bonus-vcpu-ram-or-double-transfer-data",
+          "summary": "常规促销 · $19.2/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-30T21:01:41+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "leb:leb-black-friday-cloudserver-has-dollar-a-month-vps-deals-in-la-and-ny-with-5tb-of-bandwidth",
+          "provider": "CloudServer Has Dollar-a-Month VPS",
+          "title": "[BLACK FRIDAY] CloudServer Has Dollar-a-Month VPS Deals in LA and NY! With 5TB of Bandwidth!",
+          "url": "https://lowendbox.com/blog/black-friday-cloudserver-has-dollar-a-month-vps-deals-in-la-and-ny-with-5tb-of-bandwidth/",
+          "summary": "黑五 · $11.99/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-30T21:01:41+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "let:222534",
+          "provider": "greencloudvps.com",
+          "title": "GreenCloud is Turning 13! | Exclusive Deals, Giveaways, Quizzes & Games!",
+          "url": "https://lowendtalk.com/discussion/222534/greencloud-is-turning-13-exclusive-deals-giveaways-quizzes-games",
+          "summary": "周年庆 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "let:222157",
+          "provider": "nolimitcloud.eu",
+          "title": "NolimitHost Budget Sale│Offers from €12.99/year! | NVMe KVM VPS | Freebie | DE",
+          "url": "https://lowendtalk.com/discussion/222157/nolimithost-budget-sale-offers-from-12-99-year-nvme-kvm-vps-freebie-de",
+          "summary": "常规促销 · €12.99/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "leb:leb-black-friday-flipperhost-has-cheap-vps-deals-in-atlanta-los-angeles-and-new-york",
+          "provider": "FlipperHost has Cheap VPS",
+          "title": "[BLACK FRIDAY] FlipperHost has Cheap VPS Deals in Atlanta, Los Angeles, and New York!",
+          "url": "https://lowendbox.com/blog/black-friday-flipperhost-has-cheap-vps-deals-in-atlanta-los-angeles-and-new-york/",
+          "summary": "黑五 · $39.99/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "leb:leb-black-friday-2gb-vps-for-18-48-per-year-clouviders-octopus-has-released-its-grip-on-fantastic-deals-in-10-cities-in-north-america-and-europe",
+          "provider": "clouvider.com",
+          "title": "[BLACK FRIDAY] 2GB VPS for £18.48 per YEAR! Clouvider’s Octopus has Released its Grip on Fantastic Deals in 10 Cities in North America and Europe!",
+          "url": "https://lowendbox.com/blog/black-friday-2gb-vps-for-18-48-per-year-clouviders-octopus-has-released-its-grip-on-fantastic-deals-in-10-cities-in-north-america-and-europe/",
+          "summary": "黑五 · £18.48/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "leb:leb-black-friday-the-venus-host-shared-hosting-done-right-great-deals-on-great-hosting",
+          "provider": "The Venus Host: Shared Hosting Done Righ",
+          "title": "[BLACK FRIDAY] The Venus Host: Shared Hosting Done Right – Great Deals on Great Hosting!",
+          "url": "https://lowendbox.com/blog/black-friday-the-venus-host-shared-hosting-done-right-great-deals-on-great-hosting/",
+          "summary": "黑五 · $23.4/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "leb:leb-black-friday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too",
+          "provider": "hostsailor.com",
+          "title": "[BLACK FRIDAY] Get a 1GB for Less Than $18/Year from HostSailor! Tons of Other Awesome Deals, Too!",
+          "url": "https://lowendbox.com/blog/black-friday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too/",
+          "summary": "黑五 · $18/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "leb:leb-black-friday-hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram",
+          "provider": "HostNamaste Black Friday 2026",
+          "title": "[BLACK FRIDAY] HostNamaste Black Friday 2026 – KVM VPS from $14.99/YEAR + PERMANENT FREE 1GB RAM!",
+          "url": "https://lowendbox.com/blog/black-friday-hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram/",
+          "summary": "黑五 · $14.99/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "leb:leb-black-friday-dollar-a-month-vps-offers-and-deeply-discounted-dedis-from-servitro",
+          "provider": "servitro.com",
+          "title": "[BLACK FRIDAY] Dollar-a-Month VPS Offers and Deeply Discounted Dedis from Servitro!",
+          "url": "https://lowendbox.com/blog/black-friday-dollar-a-month-vps-offers-and-deeply-discounted-dedis-from-servitro/",
+          "summary": "黑五 · $12/年 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "let:223494",
+          "provider": "LukeRhino",
+          "title": "HARDWARE SALE 11x Supermicro 4029GP-TVRT, 8x V100 16GB SXM2, 128GB VRAM per server",
+          "url": "https://lowendtalk.com/discussion/223494/hardware-sale-11x-supermicro-4029gp-tvrt-8x-v100-16gb-sxm2-128gb-vram-per-server",
+          "summary": "常规促销 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        },
+        {
+          "id": "let:223909",
+          "provider": "CubePath Black Friday 2026",
+          "title": "CubePath Black Friday 2026 | Double your first top-up + 3 months of free S3",
+          "url": "https://lowendtalk.com/discussion/223909/cubepath-black-friday-2026-double-your-first-top-up-3-months-of-free-s3",
+          "summary": "黑五 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-29T21:01:51+00:00 · 本轮未检出（非确认停售）",
+          "reason": "超出保留窗口；不代表确认停售"
+        }
+      ]
+    },
     {
       "generated_at": "2026-12-29T21:01:31+00:00",
       "baseline": false,
@@ -8426,311 +8861,6 @@
           "title": "More of RackNerd & AdminBolt! Here’s 50 More FREE VPS + 10 Lifetime Licenses!",
           "url": "https://lowendbox.com/blog/more-of-racknerd-adminbolt-heres-50-more-free-vps-10-lifetime-licenses/",
           "summary": "常规帖 · 到商家查价 · 价格周期待核对；本轮未检出，上次检出 2026-11-01T21:02:05+00:00 · 本轮未检出（非确认停售）",
-          "reason": "超出保留窗口；不代表确认停售"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-11-30T21:01:41+00:00",
-      "baseline": false,
-      "added": [
-        {
-          "id": "let:224205",
-          "provider": "SIZZLING HOT: SMARTHOST",
-          "title": "SIZZLING HOT: SMARTHOST - CYBER WEEK SALE - Ryzen 9900X Blowout - Giveaways!",
-          "url": "https://lowendtalk.com/discussion/224205/sizzling-hot-smarthost-cyber-week-sale-ryzen-9900x-blowout-giveaways",
-          "summary": "黑五 · $10.95/年 · 帖文报价，未与配置绑定 · 待确认"
-        },
-        {
-          "id": "let:224264",
-          "provider": "DeluxHost",
-          "title": "DeluxHost | Cyber Monday IS HERE | 4 NEW VPS Series | From €5/year | Ryzen 7950X & Intel Xeon | NL",
-          "url": "https://lowendtalk.com/discussion/224264/deluxhost-cyber-monday-is-here-4-new-vps-series-from-5-year-ryzen-7950x-intel-xeon-nl",
-          "summary": "黑五 · €5/年 · 帖文报价，未与配置绑定 · 售罄"
-        },
-        {
-          "id": "let:224206",
-          "provider": "Netfront BF 2026 Thread",
-          "title": "Netfront BF 2026 Thread — $28/yr 1GB KVM VPS in Hong Kong | 4 snapshots | AS4658, direct HKIX",
-          "url": "https://lowendtalk.com/discussion/224206/netfront-bf-2026-thread-28-yr-1gb-kvm-vps-in-hong-kong-4-snapshots-as4658-direct-hkix",
-          "summary": "常规促销 · $28/年 · 帖文报价，未与配置绑定 · 待确认"
-        },
-        {
-          "id": "let:224211",
-          "provider": "RAVNIX",
-          "title": "RAVNIX | Black Friday and Cyber Monday Deals | Starting at $49/yr for High Performance VPS and VDS",
-          "url": "https://lowendtalk.com/discussion/224211/ravnix-black-friday-and-cyber-monday-deals-starting-at-49-yr-for-high-performance-vps-and-vds",
-          "summary": "黑五 · $49/年 · 帖文报价，未与配置绑定 · 在售"
-        },
-        {
-          "id": "leb:leb-cyber-monday-cloudservers-dollar-a-month-vps-deals-in-la-and-ny-are-still-available-but-for-how-much-longer",
-          "provider": "CloudServer’s Dollar-a-Month VPS",
-          "title": "[CYBER MONDAY] CloudServer’s Dollar-a-Month VPS Deals in LA and NY are Still Available…But For How Much Longer?!?",
-          "url": "https://lowendbox.com/blog/cyber-monday-cloudservers-dollar-a-month-vps-deals-in-la-and-ny-are-still-available-but-for-how-much-longer/",
-          "summary": "黑五 · $11.99/年 · 帖文报价，未与配置绑定 · 售罄"
-        },
-        {
-          "id": "leb:leb-cybert-monday-the-venus-hosts-crystal-clear-deal-is-still-available-great-deal-on-shared-hosting",
-          "provider": "The Venus Host’s Crystal Clear",
-          "title": "[CYBERT MONDAY] The Venus Host’s Crystal Clear Deal is Still Available! Great Deal on Shared Hosting!",
-          "url": "https://lowendbox.com/blog/cybert-monday-the-venus-hosts-crystal-clear-deal-is-still-available-great-deal-on-shared-hosting/",
-          "summary": "黑五 · $23.4/年 · 帖文报价，未与配置绑定 · 待确认"
-        },
-        {
-          "id": "leb:leb-cyber-monday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too",
-          "provider": "hostsailor.com",
-          "title": "[CYBER MONDAY] Get a 1GB for Less Than $18/Year from HostSailor! Tons of Other Awesome Deals, Too!",
-          "url": "https://lowendbox.com/blog/cyber-monday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too/",
-          "summary": "黑五 · $18/年 · 帖文报价，未与配置绑定 · 待确认"
-        },
-        {
-          "id": "leb:leb-cyber-monday-racknerd-deals-still-available-kvm-vps-from-15-98-year-adminbolt-hosting-from-9-49-year-the-new-ctrl-panel-and-hundreds-of-giveaways",
-          "provider": "RackNerd",
-          "title": "[CYBER MONDAY] RackNerd Deals Still Available!! KVM VPS from $15.98/Year, AdminBolt Hosting from $9.49/Year, the New ctrl Panel, and Hundreds of Giveaways!",
-          "url": "https://lowendbox.com/blog/cyber-monday-racknerd-deals-still-available-kvm-vps-from-15-98-year-adminbolt-hosting-from-9-49-year-the-new-ctrl-panel-and-hundreds-of-giveaways/",
-          "summary": "黑五 · $9.49/年 · 帖文报价，未与配置绑定 · 待确认"
-        },
-        {
-          "id": "leb:leb-cyber-monday-hostnamaste-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram",
-          "provider": "HostNamaste Cyber Monday 2026",
-          "title": "[CYBER MONDAY] HostNamaste Cyber Monday 2026 – KVM VPS from $14.99/YEAR + PERMANENT FREE 1GB RAM!",
-          "url": "https://lowendbox.com/blog/cyber-monday-hostnamaste-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram/",
-          "summary": "黑五 · $14.99/年 · 帖文报价，未与配置绑定 · 待确认"
-        },
-        {
-          "id": "leb:leb-cyber-monday-we-told-you-this-would-be-good-clouvider-has-dirt-cheap-dedicated-servers-to-get-this-party-started",
-          "provider": "clouvider.com",
-          "title": "[CYBER MONDAY] We Told You This Would Be Good: Clouvider has Dirt Cheap Dedicated Servers to Get This Party Started!",
-          "url": "https://lowendbox.com/blog/cyber-monday-we-told-you-this-would-be-good-clouvider-has-dirt-cheap-dedicated-servers-to-get-this-party-started/",
-          "summary": "黑五 · £64/月 · 帖文报价，未与配置绑定 · 待确认"
-        }
-      ],
-      "changed": [
-        {
-          "id": "let:223948",
-          "provider": "DartNode Black Friday 2026",
-          "title": "DartNode Black Friday 2026 | 32 Flash Drops | 9950X, Legion Go 2 & Switch 2 Giveaway | Live Stream",
-          "url": "https://lowendtalk.com/discussion/223948/dartnode-black-friday-2026-32-flash-drops-9950x-legion-go-2-switch-2-giveaway-live-stream",
-          "summary": "黑五 · $2/年 · 帖文报价，未与配置绑定 · 待确认",
-          "changes": {
-            "库存": {
-              "before": "LIKELY_SOLD_OUT",
-              "after": "UNVERIFIED"
-            }
-          }
-        },
-        {
-          "id": "let:223445",
-          "provider": "D4 Networks",
-          "title": "D4 Networks | KVM VPS Deals from $69/yr | NVMe, IPv4 + /64 | New York, Dallas, Amsterdam",
-          "url": "https://lowendtalk.com/discussion/223445/d4-networks-kvm-vps-deals-from-69-yr-nvme-ipv4-64-new-york-dallas-amsterdam",
-          "summary": "常规帖 · $69/年 · 帖文报价，未与配置绑定 · 在售",
-          "changes": {
-            "库存": {
-              "before": "SOLD_OUT",
-              "after": "ON_SALE"
-            }
-          }
-        },
-        {
-          "id": "let:222738",
-          "provider": "servitro.com",
-          "title": "Frankfurt VPS at $12/Year + $50 Giveaway – Another Servitro LET Deal!",
-          "url": "https://lowendtalk.com/discussion/222738/frankfurt-vps-at-12-year-50-giveaway-another-servitro-let-deal",
-          "summary": "常规促销 · $12/年 · 帖文报价，未与配置绑定 · 待确认(较旧)",
-          "changes": {
-            "库存": {
-              "before": "UNVERIFIED",
-              "after": "UNVERIFIED_STALE"
-            }
-          }
-        },
-        {
-          "id": "let:223081",
-          "provider": "KhanWebHost",
-          "title": "KhanWebHost | Brings Exclusive Deals| NZ, SE, SG, ETC",
-          "url": "https://lowendtalk.com/discussion/223081/khanwebhost-brings-exclusive-deals-nz-se-sg-etc",
-          "summary": "常规帖 · $5.5/年 · 帖文报价，未与配置绑定 · 待确认",
-          "changes": {
-            "库存": {
-              "before": "ON_SALE",
-              "after": "UNVERIFIED"
-            }
-          }
-        },
-        {
-          "id": "let:222765",
-          "provider": "商家待核实",
-          "title": "BLACK FRIDAY | UK VPS | EPYC 7642 up to 60% OFF | Ryzen 9950X | Xeon Gold | + 9 EPYC VPS GIVEAWAYS!",
-          "url": "https://lowendtalk.com/discussion/222765/black-friday-uk-vps-epyc-7642-up-to-60-off-ryzen-9950x-xeon-gold-9-epyc-vps-giveaways",
-          "summary": "黑五 · £1.75/月 · 帖文报价，未与配置绑定 · 待确认(较旧)",
-          "changes": {
-            "库存": {
-              "before": "UNVERIFIED",
-              "after": "UNVERIFIED_STALE"
-            }
-          }
-        },
-        {
-          "id": "let:222735",
-          "provider": "mailbig.net",
-          "title": "[GIVEAWAY] MailBig & HostDzire Special: 25x Mail + 10x VPS (LAX/SFO/SG) – Black-Friday Page Live",
-          "url": "https://lowendtalk.com/discussion/222735/giveaway-mailbig-hostdzire-special-25x-mail-10x-vps-lax-sfo-sg-black-friday-page-live",
-          "summary": "黑五 · 到商家查价 · 价格周期待核对 · 待确认(较旧)",
-          "changes": {
-            "库存": {
-              "before": "UNVERIFIED",
-              "after": "UNVERIFIED_STALE"
-            }
-          }
-        }
-      ],
-      "missing": [
-        {
-          "id": "let:222534",
-          "provider": "greencloudvps.com",
-          "title": "GreenCloud is Turning 13! | Exclusive Deals, Giveaways, Quizzes & Games!",
-          "url": "https://lowendtalk.com/discussion/222534/greencloud-is-turning-13-exclusive-deals-giveaways-quizzes-games",
-          "summary": "周年庆 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:223921",
-          "provider": "WebDeck",
-          "title": "WebDeck - A hosting control panel built around isolation, now in free open beta for everyone!",
-          "url": "https://lowendtalk.com/discussion/223921/webdeck-a-hosting-control-panel-built-around-isolation-now-in-free-open-beta-for-everyone",
-          "summary": "常规帖 · £1.75/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:221896",
-          "provider": "onlyservers.com",
-          "title": "25G Unmetered 30% lifetime discount - Dedicated Servers",
-          "url": "https://lowendtalk.com/discussion/221896/25g-unmetered-30-lifetime-discount-dedicated-servers",
-          "summary": "常规促销 · $150.5/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:223377",
-          "provider": "petrosky.io",
-          "title": "PetroSky Black Friday Sale | 30% OFF KVM VPS in Canada & France | From €4.89/mo",
-          "url": "https://lowendtalk.com/discussion/223377/petrosky-black-friday-sale-30-off-kvm-vps-in-canada-france-from-4-89-mo",
-          "summary": "黑五 · €4.89/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:223370",
-          "provider": "godlike.host",
-          "title": "Godlike.host KVM VPS from $4/mo | 50% off your first payment, any billing term | EPYC 75F3 / Ryzen 9",
-          "url": "https://lowendtalk.com/discussion/223370/godlike-host-kvm-vps-from-4-mo-50-off-your-first-payment-any-billing-term-epyc-75f3-ryzen-9",
-          "summary": "常规帖 · $4/月 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:222157",
-          "provider": "nolimitcloud.eu",
-          "title": "NolimitHost Budget Sale│Offers from €12.99/year! | NVMe KVM VPS | Freebie | DE",
-          "url": "https://lowendtalk.com/discussion/222157/nolimithost-budget-sale-offers-from-12-99-year-nvme-kvm-vps-freebie-de",
-          "summary": "常规促销 · €12.99/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "leb:leb-black-friday-flipperhost-has-cheap-vps-deals-in-atlanta-los-angeles-and-new-york",
-          "provider": "FlipperHost has Cheap VPS",
-          "title": "[BLACK FRIDAY] FlipperHost has Cheap VPS Deals in Atlanta, Los Angeles, and New York!",
-          "url": "https://lowendbox.com/blog/black-friday-flipperhost-has-cheap-vps-deals-in-atlanta-los-angeles-and-new-york/",
-          "summary": "黑五 · $39.99/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "leb:leb-black-friday-2gb-vps-for-18-48-per-year-clouviders-octopus-has-released-its-grip-on-fantastic-deals-in-10-cities-in-north-america-and-europe",
-          "provider": "clouvider.com",
-          "title": "[BLACK FRIDAY] 2GB VPS for £18.48 per YEAR! Clouvider’s Octopus has Released its Grip on Fantastic Deals in 10 Cities in North America and Europe!",
-          "url": "https://lowendbox.com/blog/black-friday-2gb-vps-for-18-48-per-year-clouviders-octopus-has-released-its-grip-on-fantastic-deals-in-10-cities-in-north-america-and-europe/",
-          "summary": "黑五 · £18.48/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "leb:leb-black-friday-the-venus-host-shared-hosting-done-right-great-deals-on-great-hosting",
-          "provider": "The Venus Host: Shared Hosting Done Righ",
-          "title": "[BLACK FRIDAY] The Venus Host: Shared Hosting Done Right – Great Deals on Great Hosting!",
-          "url": "https://lowendbox.com/blog/black-friday-the-venus-host-shared-hosting-done-right-great-deals-on-great-hosting/",
-          "summary": "黑五 · $23.4/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "leb:leb-black-friday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too",
-          "provider": "hostsailor.com",
-          "title": "[BLACK FRIDAY] Get a 1GB for Less Than $18/Year from HostSailor! Tons of Other Awesome Deals, Too!",
-          "url": "https://lowendbox.com/blog/black-friday-get-a-1gb-for-less-than-18-year-from-hostsailor-tons-of-other-awesome-deals-too/",
-          "summary": "黑五 · $18/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "leb:leb-black-friday-hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram",
-          "provider": "HostNamaste Black Friday 2026",
-          "title": "[BLACK FRIDAY] HostNamaste Black Friday 2026 – KVM VPS from $14.99/YEAR + PERMANENT FREE 1GB RAM!",
-          "url": "https://lowendbox.com/blog/black-friday-hostnamaste-black-friday-cyber-monday-2026-kvm-vps-from-14-99-year-permanent-free-1gb-ram/",
-          "summary": "黑五 · $14.99/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "leb:leb-black-friday-dollar-a-month-vps-offers-and-deeply-discounted-dedis-from-servitro",
-          "provider": "servitro.com",
-          "title": "[BLACK FRIDAY] Dollar-a-Month VPS Offers and Deeply Discounted Dedis from Servitro!",
-          "url": "https://lowendbox.com/blog/black-friday-dollar-a-month-vps-offers-and-deeply-discounted-dedis-from-servitro/",
-          "summary": "黑五 · $12/年 · 帖文报价，未与配置绑定 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:223494",
-          "provider": "LukeRhino",
-          "title": "HARDWARE SALE 11x Supermicro 4029GP-TVRT, 8x V100 16GB SXM2, 128GB VRAM per server",
-          "url": "https://lowendtalk.com/discussion/223494/hardware-sale-11x-supermicro-4029gp-tvrt-8x-v100-16gb-sxm2-128gb-vram-per-server",
-          "summary": "常规促销 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
-        },
-        {
-          "id": "let:223909",
-          "provider": "CubePath Black Friday 2026",
-          "title": "CubePath Black Friday 2026 | Double your first top-up + 3 months of free S3",
-          "url": "https://lowendtalk.com/discussion/223909/cubepath-black-friday-2026-double-your-first-top-up-3-months-of-free-s3",
-          "summary": "黑五 · 到商家查价 · 价格周期待核对 · 本轮未检出（非确认停售）"
-        }
-      ],
-      "restored": [
-        {
-          "id": "let:223597",
-          "provider": "bgp.sa",
-          "title": "[Kansas City] BGP VPS – $9.99/mo | 1Gbps Unmetered | NO FUP | BYOASN + BYOIP | Automated BGP",
-          "url": "https://lowendtalk.com/discussion/223597/kansas-city-bgp-vps-9-99-mo-1gbps-unmetered-no-fup-byoasn-byoip-automated-bgp",
-          "summary": "常规帖 · $9.99/月 · 帖文报价，未与配置绑定 · 在售"
-        },
-        {
-          "id": "let:222894",
-          "provider": "aaPanel Black Friday 2026",
-          "title": "aaPanel Black Friday 2026 | Starts Nov 13 | Pro from $98 | Lifetime from $174.95/License",
-          "url": "https://lowendtalk.com/discussion/222894/aapanel-black-friday-2026-starts-nov-13-pro-from-98-lifetime-from-174-95-license",
-          "summary": "黑五 · 到商家查价 · 价格周期待核对 · 待确认"
-        },
-        {
-          "id": "let:223509",
-          "provider": "aaPanel_team",
-          "title": "Looking for a cPanel alternative? Get aaPanel Pro for $98 for one year and save $190",
-          "url": "https://lowendtalk.com/discussion/223509/looking-for-a-cpanel-alternative-get-aapanel-pro-for-98-for-one-year-and-save-190",
-          "summary": "黑五 · 到商家查价 · 价格周期待核对 · 待确认"
-        }
-      ],
-      "expired": [
-        {
-          "id": "let:220717",
-          "provider": "LayerOne",
-          "title": "[LayerOne] More Capacity + New Features - VPS from $1.89/mo | 1GB–8GB RAM",
-          "url": "https://lowendtalk.com/discussion/220717/layerone-more-capacity-new-features-vps-from-1-89-mo-1gb-8gb-ram",
-          "summary": "常规促销 · $1.89/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-10-31T15:20:06+00:00 · 本轮未检出（非确认停售）",
-          "reason": "超出保留窗口；不代表确认停售"
-        },
-        {
-          "id": "let:220957",
-          "provider": "TierNet",
-          "title": "Tier.Net Dedis Starting $45/mo - No Bait-and-Switch, Multiple US Locations",
-          "url": "https://lowendtalk.com/discussion/220957/tier-net-dedis-starting-45-mo-no-bait-and-switch-multiple-us-locations",
-          "summary": "常规促销 · $45/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-10-31T10:57:18+00:00 · 本轮未检出（非确认停售）",
-          "reason": "超出保留窗口；不代表确认停售"
-        },
-        {
-          "id": "let:221735",
-          "provider": "packetra.com",
-          "title": "[Switzerland] Dual Xeon E5 Dedicated | 56 Threads, 64GB | No KYC, BTC/XMR | €164.61/mo (~$187)",
-          "url": "https://lowendtalk.com/discussion/221735/switzerland-dual-xeon-e5-dedicated-56-threads-64gb-no-kyc-btc-xmr-164-61-mo-187",
-          "summary": "上新/回归 · €164.61/月 · 帖文报价，未与配置绑定；本轮未检出，上次检出 2026-10-30T21:02:10+00:00 · 本轮未检出（非确认停售）",
           "reason": "超出保留窗口；不代表确认停售"
         }
       ]
